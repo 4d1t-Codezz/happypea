@@ -1,0 +1,17 @@
+---
+type: "chapter"
+title: "Bellaire Chapter"
+archived: true
+place: "Bellaire, TX"
+email: "pea.bellairechapter@gmail.com"
+instagram: "pea.bellairechapter"
+badge: "13957b761c74"
+portraits: ["bfc2cd070e54"]
+events: [{"title": "Cocoa & Stroll", "when": "November 21, 2025 5-6 pm @ Slowpokes", "text": "", "photos": ["ebf3a0ea5eab", "dbdc25843d7b"]}, {"title": "Laser Tag", "when": "June 12th, 2025 6-7 pm @ Speedy's Fast Track", "text": "", "photos": ["6d8db6a133da", "d370c8d2b106", "c147c9b7fdc6", "7852a3950509", "d817b8c48a97"]}, {"title": "Nerf Battle", "when": "April 25th, 2025 5-7 pm @ Mary Ann Francklow Park", "text": "", "photos": ["f0f1b68bee21", "d315b010698b", "8dda6cb4f122", "79031a37df67"]}, {"title": "Nature Walk with Plant & Animal Bingo", "when": "March 22nd 5 - 6 PM @ Houston Arboretum & Nature Center", "text": "", "photos": ["224f749851c4", "11308416ffa0", "da73125fa816", "a9b991fb18f2", "9aa7275809c2", "2a2b37a99b52", "91783bf02de4"]}, {"title": "Scavenger Hunt!", "when": "February 22nd 11 AM - 12:30 PM @ Levy Park", "text": "", "photos": ["cc6828359f1a", "d129dcca8535", "30bc7a1ea1f6", "ca806573bf0c", "fa3f369525f0", "8d0e752ce7e3", "b1763c57f759", "347919180846", "09e3ba7f8ee7", "8eb2ea6d3c3b", "e5369dec9661", "eb40f36209c2"]}, {"title": "Memorial Chapter & Bellaire Chapter Present... Capture the Flag", "when": "December 21st 2-4 pm @ 1300 Seagler Rd. Houston, TX 77042", "text": "", "photos": ["9ff690408214", "c5341ce5c9be", "045503bc55fb", "0f9ea781d914", "d53306b2ec63"]}, {"title": "Memorial Chapter and Bellaire Chapter Collaboration! Light Up Volleyball", "when": "November 15th 6:30-8:30 pm @ 1101 E Memorial Loop Dr, Houston TX 77007", "text": "", "photos": ["3d7b65cdcdb3", "3d88faa39b7c", "d7f810041974"]}, {"title": "SUMMER SPORTS SERIES!", "when": "Sports every other week at parks around Bellaire", "text": "All summer long sports series coming soon! We’ll be playing sports every other week starting on the 6th! They’ll be sports like basketball, soccer, tennis, etc. Can’t wait to see y’all there! ", "photos": []}, {"title": "Last in Summer Sports Series: Pickleball", "when": "September 27th 6-8 pm @ Feld Park", "text": "", "photos": ["b4c3ea932541", "dcd25bcadcef"]}, {"title": "3rd in Summer Sports Series: Laughing Yoga w/Bellaire Chapter", "when": "August 24th 6-8 pm @ Evelyn's Park", "text": "", "photos": ["a65f4e581d96", "bd331f0ed909"]}, {"title": "2nd in Summer Sports Series: Summer Evening Basketball Game", "when": "July 6th 6:30-8:30 pm @ Condit Elementary School Event-recap reel^", "text": "", "photos": ["bd4b774092a7"]}, {"title": "1st in Summer Sports Series", "when": "June 6th 5:30-7:30 pm @ Feld Park", "text": "", "photos": ["ea3df69426e8"]}, {"title": "Evening Walk", "when": "May 3rd 5-7 pm @ 4004 S Braeswood Blvd", "text": "", "photos": []}]
+---
+
+Ran by: Chloe Lewin
+
+## Who runs it
+
+Hey! I'm Chloe, new chapter leader for the Bellaire chapter at PEA! I've always had a passion for doing numerous sports including, lax, volleyball, basketball, soccer, tennis, etc. At the moment I'm participating in two sports at the AAU level, volleyball and basketball. I also enjoying being an Evelyn's Park Teen Ambassador as well as helping people through being a blood donor, making cards regularly for hospitalized people, and volunteering at Houston Food Bank. My goal is to help reduce teens' anxiety through doing physical activities that strengthen our Bellaire community as a whole.
