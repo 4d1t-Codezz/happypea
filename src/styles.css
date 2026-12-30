@@ -137,13 +137,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 main { position: relative; }
 .vine { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .vine svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.vine__under path, .vine__stem path, .vine__twist path { display: none; } .vine path.on { display: inline; }
-.vine__under { stroke: #2b5a36; stroke-width: calc(var(--wide) + 3.5px); } .vine__stem { stroke: #74a963; stroke-width: var(--wide); } .vine__twist { stroke: #a9cf92; stroke-width: 1.6px; }
-.sprout { stroke: #2b5a36; stroke-width: 2.6px; transform: scale(0) rotate(-40deg); transition: transform .3s ease-in; }
-.sprout.on { transform: none; transition: transform .6s cubic-bezier(.3, 1.6, .5, 1); }
-.leaf { fill: #7db266; } .line { stroke-width: 1.6px; } .stalk { stroke: #4b8147; stroke-width: 3.4px; }
-.pod { fill: #5c9a4e; } .inside { fill: #cfe5a4; stroke-width: 1.6px; } .sprout circle { fill: #92c46c; stroke-width: 2px; } .petal { fill: #fffaf0; } .keel { fill: #ecc0b4; }
-.vine__pea { position: absolute; left: 0; top: 0; max-width: none; will-change: transform, translate; }
+.vine path { display: none; } .vine path.on { display: inline; }
+/* Four strokes on top of each other, dark edge to bright streak, make the stem look round. */
+.vine__under { stroke: #4a7823; stroke-width: calc(var(--wide) + 1.6px); } .vine__stem { stroke: #76a83a; stroke-width: var(--wide); }
+.vine__light { stroke: #97c456; stroke-width: calc(var(--wide) * .55); transform: translate(-.6px, -.8px); } .vine__shine { stroke: #d6eca9; stroke-width: calc(var(--wide) * .17); transform: translate(-1.1px, -1.4px); }
+.sprout { transform: scale(0) rotate(-35deg); transition: transform .3s ease-in; }
+.sprout.on { transform: none; transition: transform .75s cubic-bezier(.3, 1.4, .5, 1); }
+.vine__pea { position: absolute; left: 0; top: 0; width: 0; max-width: none; will-change: transform, translate; }
 .has-vine .givehome figure img { visibility: hidden; } /* the rolling pea takes this one's place */
 @keyframes nudge { 0%, 60%, 100% { rotate: 0deg; } 70%, 90% { rotate: 14deg; } 80% { rotate: -12deg; } }
 .vine__pea.waiting { animation: nudge 3.2s ease-in-out infinite; }
@@ -153,14 +153,22 @@ main { position: relative; }
 /* Home: hero */
 .hero { position: relative; display: flex; align-items: flex-end; min-height: min(100svh, 900px); color: #fff; background: var(--deep); overflow: hidden; }
 .hero__bg { position: absolute; inset: 0; isolation: isolate; }
-.hero__bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; opacity: 0; transition: opacity 0s 1.5s; }
-/* The new photo fades in on top; the old one stays put underneath until that is done. */
-.hero__bg img.on { z-index: 1; opacity: 1; transition: opacity 1.5s ease; }
+.hero__bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; transition: transform .95s cubic-bezier(.6, 0, .15, 1); }
+.hero__bg img.still { transition: none; }
 .hero__bg::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgb(8 26 16 / 0) 30%, rgb(8 26 16 / .55) 62%, rgb(8 26 16 / .86) 100%); }
-.hero__pause { position: absolute; right: var(--side); bottom: 48px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 2px solid rgb(255 255 255 / .6); border-radius: 50%; background: rgb(8 26 16 / .4); color: #fff; } .hero__pause[hidden] { display: none; } .hero__pause:hover { background: rgb(8 26 16 / .8); }
-.hero__pause::before { content: ""; width: 12px; height: 14px; border: solid currentColor; border-width: 0 4px; } .hero__pause.paused::before { width: 0; height: 0; margin-left: 4px; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent currentColor; }
+/* The carousel's lines, in a capsule of clear glass: blurred photo behind, light caught along the top and bottom rims */
+.glass { position: absolute; left: 50%; bottom: 40px; z-index: 3; display: flex; align-items: center; height: 38px; padding: 0 13px; border-radius: 99px; background: linear-gradient(180deg, rgb(255 255 255 / .26), rgb(255 255 255 / .07) 55%, rgb(255 255 255 / .16)); -webkit-backdrop-filter: blur(9px) saturate(1.9) brightness(1.12); backdrop-filter: blur(9px) saturate(1.9) brightness(1.12); box-shadow: inset 0 0 10px rgb(255 255 255 / .14), 0 10px 28px -6px rgb(0 0 0 / .45); transform: translateX(-50%); }
+.glass::before { content: ""; position: absolute; inset: 0; padding: 1.2px; border-radius: inherit; background: linear-gradient(165deg, rgb(255 255 255 / .95), rgb(255 255 255 / .18) 32%, rgb(255 255 255 / .1) 62%, rgb(255 255 255 / .7)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; }
+.glass button { position: relative; display: grid; place-items: center; height: 100%; padding: 0 5px; border: 0; background: none; } .glass button::after { content: ""; position: absolute; inset: -4px 0; }
+.glass button::before { content: ""; width: 26px; height: 4px; border-radius: 9px; background: rgb(255 255 255 / .5); transition: width .5s cubic-bezier(.3, 1.45, .5, 1), height .5s cubic-bezier(.3, 1.45, .5, 1), background-color .3s; }
+.glass button:hover::before { background: rgb(255 255 255 / .85); }
+.glass button[aria-current]::before { width: 58px; height: 10px; background: #fff; box-shadow: 0 1px 5px rgb(0 0 0 / .3); }
+.glass button:focus-visible { outline-color: #fff; outline-offset: -2px; border-radius: 99px; }
+@media (max-width: 560px) { .glass { bottom: 34px; height: 34px; padding: 0 9px; } .glass button { padding: 0 4px; } .glass button::before { width: 18px; } .glass button[aria-current]::before { width: 40px; height: 9px; } }
+@media (prefers-reduced-motion: reduce) { .glass button::before { transition: none; } }
+.hero { touch-action: pan-y pinch-zoom; }
 .hero .btns { align-items: center; } .hero .btns .more { margin-left: 8px; color: #fff; }
-.hero__in { position: relative; padding-block: 200px clamp(76px, 8vw, 104px); }
+.hero__in { position: relative; padding-block: 200px 104px; }
 .hero h1 { max-width: 19ch; font-size: clamp(40px, 5.6vw, 76px); line-height: 1.06; }
 .hero p:not(.btns) { max-width: 54ch; margin: 20px 0 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; }
 @media (prefers-reduced-motion: no-preference) {

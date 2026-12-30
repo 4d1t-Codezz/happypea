@@ -31,11 +31,11 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 **The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shows three at a time and deals out the next three on every pick, so add as many as you like (keep it a multiple of three). The peas are photos of PEA's crocheted stress balls (`assets/img/mood-*.webp`). Happy and Sad are real ones; Stressed, Tired and Angry are the real peas with the face restitched in a photo editor.
 
-**The rotating photos behind the headline.** `heroPhotos` in `content/site.json`. Use wide, sharp ones (at least 1,300 pixels across), describe each in `alt`, and keep the faces in the top half, because the headline covers the rest.
+**The rotating photos behind the headline.** `heroPhotos` in `content/site.json`. Use wide, sharp ones (at least 1,300 pixels across), describe each in `alt`, and keep the faces in the top half, because the headline covers the rest. The glass lines at the bottom are made from this list, one per photo.
 
 **The brochures.** `brochures` in `content/site.json`. `inside` and `outside` are the pictures shown on the page; the PDF is what people download.
 
-**The pea plant on the home page.** Drawn by `src/main.js` from wherever the sections happen to be, so it adjusts itself when you add or remove one. It ends at the pea in the Donate section.
+**The pea plant on the home page.** Drawn by `src/main.js` from wherever the sections happen to be, so it adjusts itself when you add or remove one. It ends at the pea in the Donate section. The leaves, flower and pods are the six `assets/img/vine-*.webp` pictures (AI-generated, transparent). To change one, keep its stalk pointing left and update its line in `PIECES`.
 
 **Photos in frames** always show the whole picture, whatever its shape.
 

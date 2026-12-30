@@ -270,8 +270,8 @@ function home() {
   const next = site.nextEvent && new Date(`${site.nextEvent.date}T23:59:59-06:00`) > new Date() ? site.nextEvent : null;
   const shell = pod();
   return `<section class="hero">
-  <div class="hero__bg"><img src="${u('/hero.webp')}" srcset="${u('/hero-s.webp')} 900w, ${u('/hero.webp')} 2400w" sizes="100vw" alt="Four PEA members stretching on yoga mats under a live oak in a Houston park" width="2400" height="1799" fetchpriority="high" class="on"><template>${site.heroPhotos.map((p) => img(p.id, p.alt, { sizes: '100vw' })).join('')}</template></div>
-  <button class="hero__pause" data-pause hidden aria-label="Pause the photos"></button>
+  <div class="hero__bg"><img src="${u('/hero.webp')}" srcset="${u('/hero-s.webp')} 900w, ${u('/hero.webp')} 2400w" sizes="100vw" alt="Four PEA members stretching on yoga mats under a live oak in a Houston park" width="2400" height="1799" fetchpriority="high"><template>${site.heroPhotos.map((p) => img(p.id, p.alt, { sizes: '100vw' })).join('')}</template></div>
+  <div class="glass" data-lines role="group" aria-label="Choose a photo" hidden></div>
   <div class="wrap hero__in">
     <h1>Runs, Yoga and Real Talk for <span class="nb">Stressed-Out</span> Teens</h1>
     <p>PEA is a student-run nonprofit that started in Houston. We get outside, move around, then sit down together and talk about how we're actually doing.</p>
