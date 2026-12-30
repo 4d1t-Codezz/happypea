@@ -79,7 +79,7 @@ This chart shows the increase of reported sleep deprivation in teenagers, just i
 - finish doing work an hour before bedtime
 - only sleep in bed (i.e. do not do work in bed)
 - get in bed 30 min-1 hour before you want to go to bed
-- get up the same time EVERY DAY (even weekends) for circadian rhythm
+- get up the same time *every day* (even weekends) for circadian rhythm
 
 ## Sleep deprivation is dangerous.
 

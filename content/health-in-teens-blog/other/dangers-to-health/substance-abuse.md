@@ -8,7 +8,7 @@ image: "ec0f1b1160c5"
 
 Substance abuse plagues teenage social groups around America. Here are the stats on tobacco, drugs, alcohol, and vapes.
 
-Warning: participating in any of the listed activities is STRONGLY inadvisable and often illegal. This is information is meant for educational purposes, not a diagnosis; please see a medical professional if needed.
+Warning: participating in any of the listed activities is *strongly* inadvisable and often illegal. This is information is meant for educational purposes, not a diagnosis; please see a medical professional if needed.
 
 {{post b48eb76f7666 https://www.instagram.com/reel/C3SakFstyAb/}}
 

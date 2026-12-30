@@ -34,7 +34,7 @@ CAUSES:
 
 SOLUTIONS:
 
-- drink [WATER](/health-in-teens-blog/nutrition/all-about-your-food/water-liquid-gold) (very important!)
+- drink [water](/health-in-teens-blog/nutrition/all-about-your-food/water-liquid-gold) (very important!)
 - increase fiber intake: flax seeds, vegetables, fruits, seeded bread, whole grains such as oats, supplements
 - insoluble fibers are ideal as it adds "bulk" to the stool, speeding up the excretion process and helping alleviate constipation ([read more](https://www.everydayhealth.com/ibs/soluble-vs-insoluble-fiber-for-ibs.aspx#))
 - stool softener medications (last resort)
@@ -58,7 +58,7 @@ CAUSES:
 
 SOLUTIONS:
 
-- drink WATER (very important!)
+- drink water (very important!)
 - increase fiber intake: flax seeds, vegetables, fruits, seeded bread, whole grains such as oats, supplements
 - stool softener medications (last resort)
 - increase physical activity even if for you that means a 30 minute walk every other day
@@ -83,7 +83,7 @@ HOW TO GET:
 - certain nuts
 - cauliflower
 - green beans
-- WATER
+- Water
 - bathroom posture: (source: [bladderandbowel.org](https://www.bladderandbowel.org/help-information/resources/toilet-positions/))
 - lean forward with straight spine and place elbows on knees
 - do not sit on toilet for extended periods of time

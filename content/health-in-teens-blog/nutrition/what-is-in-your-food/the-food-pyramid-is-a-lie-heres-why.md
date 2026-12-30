@@ -6,7 +6,7 @@ summary: "I’m half-certain every kid born in the 2000s has this image floating
 image: "e411c00b4c4e"
 ---
 
-I’m half-certain every kid born in the 2000s has this image floating around in the back of their brain. It’s like a sleeper agent lying in wait; something you forget about until you see it for the first time in a decade and all the terrible memories of elementary school P.E. class come flooding back. The musty room, the pacer test, your glasses falling off your face and having another kid step on them while everyone’s doing burpees; I’ve never forgiven you all these years Ryan, you wretch. I don’t CARE if you’re “sorry” or if it “was an accident”; I’ll take my revenge one of these days, just you wait.
+I’m half-certain every kid born in the 2000s has this image floating around in the back of their brain. It’s like a sleeper agent lying in wait; something you forget about until you see it for the first time in a decade and all the terrible memories of elementary school P.E. class come flooding back. The musty room, the pacer test, your glasses falling off your face and having another kid step on them while everyone’s doing burpees; I’ve never forgiven you all these years Ryan, you wretch. I don’t *care* if you’re “sorry” or if it “was an accident”; I’ll take my revenge one of these days, just you wait.
 
 ![](/img/593eed5d7481.webp)
 

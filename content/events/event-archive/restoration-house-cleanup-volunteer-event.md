@@ -8,6 +8,6 @@ photos: ["aa39fb5d170b", "22b25000c03c", "1f8d87e4b884", "25c798e3014e", "a6c0f0
 
 {{button https://m.facebook.com/BringingRestoration888/ Restoration House Facebook}}
 
-You can earn **15 VOLUNTEER HOURS** by participating in this cleanup event! More information in form below; if you are interested, fill out form so we can give you your hours.
+You can earn **15 volunteer hours** by participating in this cleanup event! More information in form below; if you are interested, fill out form so we can give you your hours.
 
 {{embed https://docs.google.com/forms/d/e/1FAIpQLSfN49cz6qAFX6Fuo3UoNkf_u3oHVOwunhpEeVT85vfeAbwV1Q/viewform?embedded=true}}

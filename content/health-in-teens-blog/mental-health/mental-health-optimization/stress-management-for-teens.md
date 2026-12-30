@@ -10,7 +10,7 @@ For teens, stress is often a huge part of our lives. It can be difficult to mana
 
 1. Identify your stressor- Is it school, relationships, family, or something else?
 
-1. Have a balanced and healthy lifestyle- Eat well, sleep well, and exercise often. (HINT: use our other blogs to help manage this ;))
+1. Have a balanced and healthy lifestyle- Eat well, sleep well, and exercise often. (Hint: use our other blogs to help manage this ;))
 
 1. Manage your time wisely- Make a task list! Prioritize the most important tasks. Set realistic goals in order to achieve them, and break big tasks down into more manageable pieces. Set alarms, and even early “fake” deadlines in order to get everything done on time.
 

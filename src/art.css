@@ -16,7 +16,6 @@
 .doodle--squiggle { display: block; width: 100%; height: .8rem; }
 
 .pea__all { transform-box: fill-box; transform-origin: 50% 100%; }
-.pea__stem { transform-box: fill-box; transform-origin: 30% 100%; }
 .pea__scribble, .pea__sweat, .pea__z, .pea__tear, .pea__puff { transform-box: fill-box; transform-origin: center; }
 
 @media (max-width: 40rem) {
@@ -28,7 +27,6 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--happy .pea__all { animation: pea-bounce .8s cubic-bezier(.3, 0, .4, 1) infinite; }
-  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--happy .pea__stem { animation: pea-stem .8s ease-in-out infinite; }
 
   .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--stressed .pea__all { animation: pea-jitter .36s linear infinite; }
   .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--stressed .pea__scribble { animation: pea-scribble .9s steps(4) infinite; }
@@ -52,10 +50,6 @@
 @keyframes pea-bounce {
   0%, 100% { transform: scale(1.04, .95); }
   45% { transform: translateY(-7%) scale(.98, 1.03); }
-}
-@keyframes pea-stem {
-  0%, 100% { transform: rotate(-5deg); }
-  50% { transform: rotate(7deg); }
 }
 @keyframes pea-jitter {
   0%, 100% { transform: translate(0, 0); }

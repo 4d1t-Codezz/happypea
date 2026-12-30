@@ -34,7 +34,7 @@ time: 15 mins
 4. Cook for 1-2 minutes or until your onions start to turn translucent if you are using them.
 5. Add the rest of your spices, and if you are going to add ginger garlic paste or onion, do so as well.
 6. Stir and then add your bananas and water to the pan.
-7. Stir occasionally for 3-4 minutes, making sure it doesn’t stick to the bottom of the pan— DO NOT OVER STIR— if you over stir, your bananas will turn very mushy.
+7. Stir occasionally for 3-4 minutes, making sure it doesn’t stick to the bottom of the pan— *do not over stir*— if you over stir, your bananas will turn very mushy.
 8. Cover and cook for 2-3 more minutes if it is too wet for your liking, and serve!
 9. Eat it with roti or tortillas
 

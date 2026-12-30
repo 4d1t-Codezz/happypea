@@ -26,7 +26,7 @@ Having a workout buddy means you’re less likely to skip a session. When you kn
 
 ## Social Connection
 
-Exercise is a great way to bond with friends. Whether you’re jogging together, playing a sport, or participating in a fitness class, physical activity provides an opportunity to connect and have fun. The social aspect of working out with friends can make exercise feel less like a chore and more like a social event, ESPECIALLY AT PEA EVENTS. Building social connections through group-hosted fitness events also allows you to meet new people and strengthen existing bonds.
+Exercise is a great way to bond with friends. Whether you’re jogging together, playing a sport, or participating in a fitness class, physical activity provides an opportunity to connect and have fun. The social aspect of working out with friends can make exercise feel less like a chore and more like a social event, *especially at PEA events*. Building social connections through group-hosted fitness events also allows you to meet new people and strengthen existing bonds.
 
 ![](/img/50da27e77654.webp)
 

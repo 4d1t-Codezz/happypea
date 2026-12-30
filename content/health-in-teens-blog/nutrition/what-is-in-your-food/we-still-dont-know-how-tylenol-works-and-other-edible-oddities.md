@@ -6,7 +6,7 @@ summary: "I’m going to be honest with this one- this article isn’t urgent or
 image: "8a1c7ed7d60c"
 ---
 
-I’m going to be honest with this one- this article isn’t urgent or pressing in the slightest. Why did I write it, then? Well, because it’s fun to know things! For all the doom and gloom surrounding health and wellness, it’s nice to read about something that’s NOT life-threatening for a change. This article was originally just meant to be about Tylenol, but I ended up finding some other weird tidbits in my research, and I couldn’t just leave them out of my writing. Also, if I don’t meet my word quota, my boss will throw me into the sun and make me write about lead for all eternity. So, consider this a series of “mini-articles” that aren’t deep or urgent enough to suit a full write-up, but still fun to bring up at the dinner table.
+I’m going to be honest with this one- this article isn’t urgent or pressing in the slightest. Why did I write it, then? Well, because it’s fun to know things! For all the doom and gloom surrounding health and wellness, it’s nice to read about something that’s *not* life-threatening for a change. This article was originally just meant to be about Tylenol, but I ended up finding some other weird tidbits in my research, and I couldn’t just leave them out of my writing. Also, if I don’t meet my word quota, my boss will throw me into the sun and make me write about lead for all eternity. So, consider this a series of “mini-articles” that aren’t deep or urgent enough to suit a full write-up, but still fun to bring up at the dinner table.
 
 ![](/img/b521a3f1f7b4.webp)
 
@@ -38,7 +38,7 @@ Maybe best to file this under “weird trivia” and not “logistics thought ex
 
 **What? No.**
 
-If you’re a dishwasher fanatic like I am, you’re well acquainted with the distinct heat that comes from one. This is to help aid the soap in getting the grime out, but what if it could be used to aid in something… different? What if you need to quickly\* prepare a meal AND need some clean plates to serve it on? Well, have no fear, because a new method acclaimed by many some a few critics has just the answer for you. Just wrap a salmon in foil, toss it in with your regular load of dishes, and wait for the result! Some party poopers (doctors) mention how cooking a salmon this way doesn’t fully heat it and can lead to food poisoning, but who cares what they think, right?
+If you’re a dishwasher fanatic like I am, you’re well acquainted with the distinct heat that comes from one. This is to help aid the soap in getting the grime out, but what if it could be used to aid in something… different? What if you need to quickly\* prepare a meal *and* need some clean plates to serve it on? Well, have no fear, because a new method acclaimed by many some a few critics has just the answer for you. Just wrap a salmon in foil, toss it in with your regular load of dishes, and wait for the result! Some party poopers (doctors) mention how cooking a salmon this way doesn’t fully heat it and can lead to food poisoning, but who cares what they think, right?
 
 \*Cooking a salmon by traditional means takes about twelve to fifteen minutes, while the dishwasher clocks in at a cool one to four hours for a full cycle. I can’t believe I’m seriously analyzing the logistics of this. Anyways, post’s over, go home.
 

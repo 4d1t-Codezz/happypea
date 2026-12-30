@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
-import { titleCase, tidyTime, tidyWhen } from './text.mjs';
+import { titleCase, titleLabels, tidyTime, tidyWhen } from './text.mjs';
 import { pea, pod, cassette, doodle } from './art.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -122,14 +122,14 @@ function render(md, title = '') {
       out.push(`<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="${esc(title)} video" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>`);
     } else if ((m = c.match(/^\{\{embed (\S+)\}\}$/))) {
       const form = /forms/.test(m[1]);
-      out.push(`<div class="embed${form ? ' embed--form' : ''}"><iframe src="${esc(m[1])}" title="${esc(title)}" loading="lazy"></iframe></div><p>${a(m[1].replace(/\/(preview|embed)(\?.*)?$/, '/view').replace('?embedded=true', ''), form ? 'Open the form in a new tab' : 'Open it in a new tab')}</p>`);
+      out.push(`<div class="embed${form ? ' embed--form' : ''}"><iframe src="${esc(m[1])}" title="${esc(title)}" loading="lazy"></iframe></div><p>${a(m[1].replace(/\/(preview|embed)(\?.*)?$/, '/view').replace('?embedded=true', ''), form ? 'Open the Form in a New Tab' : 'Open in a New Tab')}</p>`);
     } else if ((m = c.match(/^\{\{opinionstage (\S+) (\S+)\}\}$/))) {
       out.push(`<div class="os_widget" data-path="/pea1/${m[1]}" data-of="pea1" data-opinionstage-widget="${m[2]}"></div><script async src="https://www.opinionstage.com/assets/loader.js"></script><noscript><p>This quiz needs JavaScript.</p></noscript>`);
     } else if ((m = c.match(/^\{\{button (\S+) (.+)\}\}$/))) {
       const group = [];
       do { group.push(a(m[1], tc(m[2]), 'btn btn--line')); m = chunks[i + 1]?.trim().match(/^\{\{button (\S+) (.+)\}\}$/); if (m) i++; } while (m);
       out.push(`<p class="btns">${group.join('')}</p>`);
-    } else out.push(marked.parse(c.replace(/^(#{1,6}) (.+)$/gm, (_, h, t) => `${h} ${titleCase(t)}`)));
+    } else out.push(marked.parse(titleLabels(c).replace(/^(#{1,6}) (.+)$/gm, (_, h, t) => `${h} ${titleCase(t)}`)));
   }
   return out.join('\n')
     .replace(/(href|src)="(\/[^"]*)"/g, (_, k, p) => (BASE && p.startsWith(`${BASE}/`) ? `${k}="${p}"` : `${k}="${u(p)}"`))
@@ -178,7 +178,7 @@ ${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ''}<meta 
 <script src="${u('/main.js')}?v=${version}" defer></script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ''}</head>
 <body class="tone-${toneOf(path)}${cls ? ` ${cls}` : ''}">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to Content</a>
 <header class="nav">
   <div class="wrap nav__in">
     <a class="brand" href="${u('/')}"><img src="${u('/logo.webp')}" alt="" width="48" height="48"><span>PEA<small>Personal Effectiveness Association</small></span></a>
@@ -198,7 +198,7 @@ ${body}
 </main>
 <footer class="foot sheet">
   <div class="wrap">
-    ${path === '/' ? '' : `<div class="foot__social"><p class="hand">Follow along</p><ul>${Object.entries(site.social).map(([l, h]) => `<li>${a(h, `${icon(l)}<span>${l}</span>`)}</li>`).join('')}</ul></div>`}
+    ${path === '/' ? '' : `<div class="foot__social"><p class="hand">Follow Along</p><ul>${Object.entries(site.social).map(([l, h]) => `<li>${a(h, `${icon(l)}<span>${l}</span>`)}</li>`).join('')}</ul></div>`}
     <p class="foot__help"><strong>Need to talk to someone right now?</strong> In the US you can call or text <a href="tel:988">988</a> at any hour. It's free and confidential. PEA is run by students, not medical professionals.</p>
     <div class="foot__grid">
       <div>
@@ -236,8 +236,8 @@ const join_ = (title, text) => `<section class="join band">
 // Pen marks around a heading: a wavy underline, or a doodle beside it.
 const scrawl = (text) => `<span class="scrawl">${text}${doodle('squiggle')}</span>`;
 // A small paper tab that sticks up from the next section, so you can see what's coming before you reach it.
-const tab = (label, at) => `<span class="tab" style="--at:${at}" aria-hidden="true">${label}</span>`;
-const polaroid = (id, alt, caption = '', opts = {}) => `<figure class="pola">${img(id, alt, opts)}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
+const tab = (label, at) => `<span class="tab" style="--at:${at}" aria-hidden="true">${tc(label)}</span>`;
+const polaroid = (id, alt, caption = '', opts = {}) => `<figure class="pola">${img(id, alt, opts)}${caption ? `<figcaption>${tc(caption)}</figcaption>` : ''}</figure>`;
 const INKS = ['pea', 'rust', 'slate', 'ochre', 'plum'];
 const inkOf = (chapter) => (chapter ? INKS[chapters.findIndex((c) => short(c) === chapter) % INKS.length] : 'deep');
 const eventTile = (e, photo = cover(e)) => `<li class="snap" data-topic="${esc(e.chapter || 'pea')}" data-find="${esc(`${e.title} ${e.chapter || ''} ${e.place || ''} ${fmt(e.date)}`.toLowerCase())}"><a href="${u(e.href || '/events/event-archive')}">
@@ -279,10 +279,10 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
 <section class="moods sheet" aria-labelledby="moods-t">
   <div class="wrap">
     <div class="moods__head"><h2 id="moods-t">Which Pea Are You ${scrawl('Today?')}</h2>
-    <p class="lead">Pick a pea and we'll find you something to read. Every article is written by a student.</p><p class="hand poke" aria-hidden="true">go on, poke one${doodle('arrow')}</p></div>
+    <p class="lead">Pick a pea and we'll find you something to read. Every article is written by a student.</p><p class="hand poke" aria-hidden="true">Go On, Poke One${doodle('arrow')}</p></div>
     <div class="podrow">${shell.back}
       <div class="moods__row" role="group" aria-label="Moods">
-        ${site.moods.map((m, i) => `<button class="mood" data-mood="${m.id}" aria-pressed="${i === 0}" aria-controls="mood-${m.id}">${pea(m.id)}<span>${m.name}</span></button>`).join('\n        ')}
+        ${site.moods.map((m, i) => `<button class="mood" data-mood="${m.id}" aria-pressed="${i === 0}" aria-controls="mood-${m.id}">${pea(m.id, u(`/img/mood-${m.id}.webp`))}<span>${m.name}</span></button>`).join('\n        ')}
       </div>${shell.front}
     </div>
     ${site.moods.map((m, i) => `<div class="mood__panel" id="mood-${m.id}"${i ? ' hidden' : ''}>
@@ -296,7 +296,7 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
 <section class="what sheet" aria-labelledby="what-t">
   ${tab('what we do', '64%')}
   <div class="wrap what__grid">
-    <div class="pile">${polaroid('d4e4fd014b7d', 'PEA members sitting in a circle on the grass with the Houston skyline behind them', 'the talking part', { sizes: '(max-width: 900px) 100vw, 50vw' })}${polaroid('1ed3d54c1b98', 'PEA members stretching their arms on yoga mats in a park', 'the moving part', { sizes: '(max-width: 900px) 50vw, 25vw' })}</div>
+    <div class="pile">${polaroid('d4e4fd014b7d', 'PEA members sitting in a circle on the grass with the Houston skyline behind them', 'The Talking Part', { sizes: '(max-width: 900px) 100vw, 50vw' })}${polaroid('1ed3d54c1b98', 'PEA members stretching their arms on yoga mats in a park', 'The Moving Part', { sizes: '(max-width: 900px) 50vw, 25vw' })}</div>
     <div class="notepad">
       <h2 id="what-t">What a PEA Event Is Like</h2>
       <p>We meet at a park and do something active. It might be a run, yoga, pickup basketball or capture the flag. You don't need experience and you don't need to be good at it.</p>
@@ -305,10 +305,10 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
     </div>
   </div>
   <dl class="wrap stats">
-    <div><dt>students in our chapters</dt><dd>${site.students}</dd></div>
-    <div><dt>events since September 2023</dt><dd>${eventCount}+</dd></div>
-    <div><dt>articles and recipes by students</dt><dd>${articles.length}</dd></div>
-    <div><dt>active chapters in Texas</dt><dd>${active.length}</dd></div>
+    <div><dt>Students in Our Chapters</dt><dd>${site.students}</dd></div>
+    <div><dt>Events Since September 2023</dt><dd>${eventCount}+</dd></div>
+    <div><dt>Articles and Recipes by Students</dt><dd>${articles.length}</dd></div>
+    <div><dt>Active Chapters in Texas</dt><dd>${active.length}</dd></div>
   </dl>
 </section>
 <section class="recent sheet" aria-labelledby="recent-t">
@@ -339,7 +339,7 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
   ${tab('our story', '20%')}
   <div class="wrap">
     <h2 id="why-t" class="starred">${doodle('heart')}Why Siena and Mahika Started PEA</h2>
-    <div class="why__grid">${site.founders.map((f) => `<figure>${img(f.photo, `Portrait of ${f.name}`, { small: true })}<blockquote>${esc(f.quote)}</blockquote><figcaption><b>${f.name}</b>, co-founder</figcaption></figure>`).join('')}</div>
+    <div class="why__grid">${site.founders.map((f) => `<figure>${img(f.photo, `Portrait of ${f.name}`, { small: true })}<blockquote>${esc(f.quote)}</blockquote><figcaption><b>${f.name}</b>, Co-Founder</figcaption></figure>`).join('')}</div>
     ${a('/about-us', 'Read Both of Their Stories', 'more')}
   </div>
 </section>
@@ -369,7 +369,7 @@ cpSync(join(ROOT, 'src/main.js'), join(OUT, 'main.js'));
 write('/styles.css', ['styles.css', 'art.css'].map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n'));
 
 page('/', {
-  title: 'Runs, yoga and real talk for teens in Houston', desc: `PEA is a student-run nonprofit that helps teens handle stress through exercise and honest conversation. ${active.length} chapters, ${eventCount}+ events and ${articles.length} articles by students.`,
+  title: 'Runs, Yoga and Real Talk for Teens in Houston', desc: `PEA is a student-run nonprofit that helps teens handle stress through exercise and honest conversation. ${active.length} chapters, ${eventCount}+ events and ${articles.length} articles by students.`,
   cls: 'home over', body: home(),
   ld: { '@context': 'https://schema.org', '@type': 'NGO', name: 'Personal Effectiveness Association', alternateName: 'PEA', url: site.url, logo: `${site.url}/logo.webp`, email: 'info@happypea.org', nonprofitStatus: 'Nonprofit501c3', foundingDate: '2023-08-23', founder: site.founders.map((f) => ({ '@type': 'Person', name: f.name })), sameAs: Object.values(site.social) },
 });
@@ -384,7 +384,7 @@ const finderEnd = '<p class="none" hidden>Nothing matches that. Try a shorter wo
   const collage = site.eventCollage.map((id) => {
     const e = events.find((x) => x.photos?.includes(id));
     if (!e) throw new Error(`eventCollage: no event contains the photo ${id}`);
-    return polaroid(id, `PEA members at ${e.title}`, esc(e.title.split(/[:!]/)[0].replace(/ (Event|Fundraiser)$/, '').toLowerCase().replace(/pea/g, 'PEA').replace('hiit', 'HIIT')), { eager: true, sizes: '(max-width: 900px) 60vw, 240px' });
+    return polaroid(id, `PEA members at ${e.title}`, e.title.split(/[:!]/)[0].replace(/ (Event|Fundraiser)$/, ''), { eager: true, sizes: '(max-width: 900px) 60vw, 240px' });
   });
   const next = site.nextEvent && new Date(`${site.nextEvent.date}T23:59:59-06:00`) > new Date() ? site.nextEvent : null;
   const held = [...new Set(events.map((e) => e.chapter).filter(Boolean))].sort();
@@ -396,7 +396,7 @@ ${next ? `<div class="ticket" data-until="${next.date}"><div><h3>${tc(next.title
 <ul class="stickies"><li><h3>Watch Our Instagram</h3><p>New events get posted on ${a(site.social.Instagram, '@happypea.official')}.</p></li><li><h3>Ask Your Chapter</h3><p>Every chapter plans its own. ${a('/chapters', 'Find the one closest to you')}.</p></li><li><h3>Get the Emails</h3><p>Fill out ${a(site.joinForm, 'the join form')} to get on our email list.</p></li></ul></section>
 <section class="mix sheet" id="playlist"><div class="wrap mix__grid"><a class="mix__tape" href="https://open.spotify.com/playlist/3ScNfInWmcetNI8u41sHdH" target="_blank" rel="noopener">${cassette()}</a><div><h2>The PEA ${scrawl('Playlist')}</h2><p>Our workout playlist lives on Spotify. Put it on for your next run, or add a song you want to hear at the next event.</p><p class="btns">${a('https://open.spotify.com/playlist/3ScNfInWmcetNI8u41sHdH', 'Listen on Spotify', 'btn btn--pea')}</p></div></div></section>
 <section class="past-events sheet" id="past"><div class="wrap"><div class="split"><h2>What We've Done So Far</h2>${a('/events/event-archive', 'Browse All the Photos', 'more')}</div>
-${finder({ label: 'Search events', hint: 'Try "yoga" or "soccer"', chips: [['pea', 'All of PEA'], ...held.map((c) => [c, c])], count: events.length, noun: 'events' })}
+${finder({ label: 'Search Events', hint: 'Try "yoga" or "soccer"', chips: [['pea', 'All of PEA'], ...held.map((c) => [c, c])], count: events.length, noun: 'events' })}
 <ul class="snaps" data-cards data-step="12">${events.map((e) => eventTile(e)).join('')}</ul>${finderEnd}</div></section>
 ${join_('Come to the Next One', 'Tell us where you are and we will let you know what is coming up.')}`,
   });
@@ -430,9 +430,9 @@ page('/chapters', {
   title: 'Chapters', desc: `PEA has ${active.length} active chapters: ${list(active.map(short))}.`, image: '04571c9c0bd6',
   body: `${head('Chapters', 'Every chapter is run by students. Pick the closest one to see its events and get in touch.')}
 <div class="wrap chpage"><ul class="snaps snaps--chapters">${active.map(chapterTile).join('')}</ul></div>
-<section class="start sheet"><div class="wrap start__grid"><div><p class="hand">No chapter near you?</p><h2>Start Your Own</h2><p>You can open a PEA chapter at your school or in your city, and plan events for the people around you.</p>
+<section class="start sheet"><div class="wrap start__grid"><div><p class="hand">No Chapter Near You?</p><h2>Start Your Own</h2><p>You can open a PEA chapter at your school or in your city, and plan events for the people around you.</p>
 <ol><li>Fill out the chapter application</li><li>Complete the waiver</li><li>Ask an adult to be your reference</li><li>Email it all to us</li></ol>
-<p class="btns">${a('/about-us/create-a-chapter', 'Start a Chapter', 'btn btn--pod btn--big')}</p></div>${polaroid('14dec9417c55', 'Two teams playing tug of war at PEA’s Spooky Field Day in Levy Park', 'spooky field day', { sizes: '(max-width: 900px) 100vw, 50vw' })}</div></section>
+<p class="btns">${a('/about-us/create-a-chapter', 'Start a Chapter', 'btn btn--pod btn--big')}</p></div>${polaroid('14dec9417c55', 'Two teams playing tug of war at PEA’s Spooky Field Day in Levy Park', 'Spooky Field Day', { sizes: '(max-width: 900px) 100vw, 50vw' })}</div></section>
 <section class="pastch sheet"><div class="wrap"><h2>Past Chapters</h2><p>These chapters aren't running right now, but their photos and event history are still here.</p><ul class="plain">${chapters.filter((c) => c.archived).map((c) => `<li>${a(c.path, `<b>${esc(short(c))}</b> ${esc(c.place)}`)}</li>`).join('')}</ul></div></section>`,
 });
 redirect('/chapters/archived-chapters', '/chapters');
@@ -458,7 +458,7 @@ const mixed = (arr) => {
 page(BLOG, {
   title: 'Articles by Students', desc: `${articles.length} articles and recipes about mental health, fitness and nutrition, written by teens for teens.`, image: 'd082f225174d',
   body: `${head('Articles', `${articles.length} pieces on mental health, fitness, food and getting through school, all written by students.`)}
-<div class="wrap">${finder({ label: 'Search articles', hint: 'Try "sleep" or "exams"', chips: Object.entries(TOPICS), count: articles.length, noun: 'articles' })}<div class="cards" data-cards>${mixed(articles).map((p) => card(p, 'h2')).join('')}</div>${finderEnd}
+<div class="wrap">${finder({ label: 'Search Articles', hint: 'Try "sleep" or "exams"', chips: Object.entries(TOPICS), count: articles.length, noun: 'articles' })}<div class="cards" data-cards>${mixed(articles).map((p) => card(p, 'h2')).join('')}</div>${finderEnd}
 <p class="note">We're students, not medical professionals. These articles are for learning and aren't medical, psychological or nutritional advice.</p></div>`,
 });
 const crumbs = (path) => {
@@ -487,7 +487,7 @@ for (const p of articles) {
   page(p.path, {
     title: p.title, desc: p.summary || `${p.title}, by PEA's student writers.`, image: p.image, type: 'article',
     ld: { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, ...(p.author ? { author: { '@type': 'Person', name: p.author } } : {}), ...(p.image ? { image: `${site.url}/img/${p.image}.webp` } : {}), publisher: { '@type': 'Organization', name: 'Personal Effectiveness Association' } },
-    body: `<article class="art"><header class="art__top"><div class="wrap art__head"><p class="crumb">${crumbs(p.path)}</p><h1>${esc(p.title)}</h1><p class="art__by">${p.author ? `By ${esc(p.author)}` : 'By PEA’s student writers'}${recipe ? '' : `<span>${mins} min read</span>`}</p></div></header>
+    body: `<article class="art"><header class="art__top"><div class="wrap art__head"><p class="crumb">${crumbs(p.path)}</p><h1>${esc(p.title)}</h1><p class="art__by">${p.author ? `By ${esc(p.author)}` : 'By PEA’s Student Writers'}${recipe ? '' : `<span>${mins} Min Read</span>`}</p></div></header>
 ${p.image && !p.body.includes(p.image) ? `<figure class="wrap art__photo">${img(p.image, '', { eager: true, sizes: '(max-width: 760px) 100vw, 720px' })}</figure>` : ''}
 <div class="prose prose--art">${render(p.body, p.title)}</div>
 <p class="note note--art">PEA's writers are students, not medical professionals. This is for learning, not medical advice.${p.topic === 'mental-health' ? ' If you need support right now, call or text <a href="tel:988">988</a>.' : ''}</p></article>
@@ -504,7 +504,7 @@ ${p.image && !p.body.includes(p.image) ? `<figure class="wrap art__photo">${img(
 <div class="uyt">
 <section class="wrap" id="brochures"><h2>Free Brochures</h2><ul class="bro">${site.brochures.map((b) => `<li><b>${tc(b.title)}</b><small>${tc(b.n)}</small><span>${a(b.pdf, 'Open the PDF', 'more')}${a(b.page, 'About This Edition', 'more')}</span></li>`).join('')}</ul></section>
 <section class="sheet uyt__tools"><div class="wrap uyt__two"><div><h2>Online Forum</h2><p>A space for teens and adults to share stories, ask for advice and talk with others who understand. PEA's team answers questions and moderates every post.</p><p class="btns">${a(site.forum, 'Visit the Forum', 'btn btn--pea')}</p></div><div><h2>Teen Lingo Dictionary</h2><p>A guide to understanding the language of Generations Z and Alpha.</p><p class="btns">${a(site.lingo, 'Open the Dictionary', 'btn btn--pea')}</p></div></div></section>
-<div class="sheet uyt__panels" id="panels"><div class="wrap">${ev.map((e) => `<section><h2>The Panel on ${/social media/i.test(e.title) ? 'Social Media' : 'What Teens Need'}</h2><p>${fmt(e.date)} at DeBakey High School. ${a(e.path, 'See the event page')}</p>${gallery(e.photos.slice(0, 10), e.title)}</section>`).join('')}</div></div>
+<div class="sheet uyt__panels" id="panels"><div class="wrap">${ev.map((e) => `<section><h2>The Panel on ${/social media/i.test(e.title) ? 'Social Media' : 'What Teens Need'}</h2><p>${fmt(e.date)} at DeBakey High School. ${a(e.path, 'See the Event Page')}</p>${gallery(e.photos.slice(0, 10), e.title)}</section>`).join('')}</div></div>
 <section class="sheet grant"><div class="wrap"><h2>Backed by a National Grant</h2><p>The National Association of Secondary School Principals awarded PEA a $1,000 Student Service Grant for this program. We also raised over $1,000 and sold 45 tickets at our ${a('/events/event-archive/pea-fundraiser-928', 'September 2024 fundraiser')}.</p><p>Want us to run a session at your school? Email ${a('mailto:info@happypea.org', 'info@happypea.org')}.</p></div></section>
 </div>`,
   });
@@ -515,10 +515,10 @@ page('/about-us', {
   title: 'About Us', desc: 'How a panic attack at a school dance and a move across the world led two Houston students to start PEA.', image: '85fab209df49',
   body: `${head('About Us', 'PEA stands for Personal Effectiveness Association. We’re a certified 501(c)(3) nonprofit, for students and by students.')}
 <div class="about">
-<section class="wrap about__mission">${polaroid('85fab209df49', 'PEA members lying on a picnic blanket, spelling out P, E and A with their bodies', 'p, e and a!', { eager: true })}<div class="prose"><h2>What We're Here to Do</h2><ul><li>Introduce teens to the world of fitness</li><li>Help students improve their mental health through exercise and nutrition</li><li>Share medical research on physical activity, self-esteem and mood</li><li>Build healthy habits that last, and have fun doing it</li></ul><p>We aren't professionals. We do know how much it helps to have a goal to work toward and a friendly face to talk to, because we're students too.</p></div></section>
-<section class="founders sheet" id="founders"><div class="wrap"><h2>Why We Started</h2>${site.founders.map((f) => `<article><figure>${img(f.photo, `Portrait of ${f.name}`)}</figure><div class="prose"><h3>${f.name}</h3>${f.story.map((s) => `<p>${esc(s)}</p>`).join('')}<details><summary>More about ${f.name.split(' ')[0]}</summary><p>${esc(f.bio)}</p></details><p>${a(`mailto:${f.email}`, f.email)}</p></div></article>`).join('')}</div></section>
+<section class="wrap about__mission">${polaroid('85fab209df49', 'PEA members lying on a picnic blanket, spelling out P, E and A with their bodies', 'P, E and A!', { eager: true })}<div class="prose"><h2>What We're Here to Do</h2><ul><li>Introduce teens to the world of fitness</li><li>Help students improve their mental health through exercise and nutrition</li><li>Share medical research on physical activity, self-esteem and mood</li><li>Build healthy habits that last, and have fun doing it</li></ul><p>We aren't professionals. We do know how much it helps to have a goal to work toward and a friendly face to talk to, because we're students too.</p></div></section>
+<section class="founders sheet" id="founders"><div class="wrap"><h2>Why We Started</h2>${site.founders.map((f) => `<article><figure>${img(f.photo, `Portrait of ${f.name}`)}</figure><div class="prose"><h3>${f.name}</h3>${f.story.map((s) => `<p>${esc(s)}</p>`).join('')}<details><summary>More About ${f.name.split(' ')[0]}</summary><p>${esc(f.bio)}</p></details><p>${a(`mailto:${f.email}`, f.email)}</p></div></article>`).join('')}</div></section>
 <section class="sheet" id="team"><div class="wrap"><h2>Our Team</h2><ul class="team">${site.team.map((t) => `<li>${img(t.photo, `Portrait of ${t.name}`, { small: true })}<b>${t.name}</b><span>${t.role}</span>${t.email ? a(`mailto:${t.email}`, 'Email') : ''}</li>`).join('')}</ul>
-<details class="former"><summary>Everyone who has helped build PEA</summary><dl>${Object.entries(site.formerTeam).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></details></div></section>
+<details class="former"><summary>Everyone Who Has Helped Build PEA</summary><dl>${Object.entries(site.formerTeam).map(([k, v]) => `<div><dt>${tc(k)}</dt><dd>${v}</dd></div>`).join('')}</dl></details></div></section>
 <section class="sheet about__press"><div class="wrap about__two"><div><h2>In the News</h2><ul class="rows">${site.press.map((p) => `<li>${a(p.url, `<b>${p.name}</b><span>${tc(p.title)}</span><small>${p.date}</small>`)}</li>`).join('')}</ul></div><div><h2>Partners</h2><ul class="rows rows--text">${site.partners.map((p) => `<li><b>${p.name}</b><span>${p.text}</span></li>`).join('')}</ul><p>${a('/about-us/past-collaborations', 'All Collaborations', 'more')}</p></div></div></section>
 <section class="sheet"><div class="wrap"><div class="prose"><h2>The Research Behind It</h2><p>Our approach is based on studies that document how exercise and open dialogue relieve stress, and on the success of mental health communities run by their own members.</p><ol><li>Sapolsky, Robert M. <em>Why Zebras Don't Get Ulcers</em>. W.H. Freeman, 1994, pp. 265-267.</li><li>Whitaker, Robert. <em>Anatomy of an Epidemic</em>. Crown, 2011, pp. 343-347.</li><li>Mosher, Loren R., and Lorenzo Burti. <em>Community Mental Health: A Practical Guide</em>. W. W. Norton, 1994, pp. 25-26, 101.</li></ol>
 <h2>Health and Fitness Disclaimer</h2><p>Everyone takes part in PEA events voluntarily and at their own risk. PEA, its directors, officers, volunteers and club leaders are not liable for any injury, loss or damages arising from participation. Content on this site is for education and isn't medical, psychological or nutritional advice. See our ${a('/about-us/terms-and-conditions', 'terms and conditions')}.</p><p>PEA has a Silver Transparency rating on ${a(site.candid, 'Candid')}, and our annual tax return is available on request.</p></div></div></section>
@@ -533,19 +533,19 @@ page('/about-us/contact-us', {
 <div class="joinp__grid"><div class="prose">
 <h2>Ways to Help</h2><ul><li>Write articles for the blog</li><li>Edit educational or trend videos</li><li>Design and film recipes</li><li>Lead a chapter, or join a chapter team</li><li>Manage a special project</li></ul>
 <h2>Volunteer Hours</h2><p>PEA is a certifying organization for the President's Volunteer Service Award. Work submitted on time earns hours:</p>
-<table><tbody><tr><th scope="row">Article</th><td>3 hours</td></tr><tr><th scope="row">Article video</th><td>2 hours</td></tr><tr><th scope="row">Recipe with video</th><td>2 hours</td></tr><tr><th scope="row">Trend video</th><td>1 hour</td></tr></tbody></table><p>These rates have applied since September 2025. ${a('/about-us/contact-us/how-to-presidents-volunteer-service-award', 'How the award works')}</p>
+<table><tbody><tr><th scope="row">Article</th><td>3 hours</td></tr><tr><th scope="row">Article Video</th><td>2 hours</td></tr><tr><th scope="row">Recipe with Video</th><td>2 hours</td></tr><tr><th scope="row">Trend Video</th><td>1 hour</td></tr></tbody></table><p>These rates have applied since September 2025. ${a('/about-us/contact-us/how-to-presidents-volunteer-service-award', 'How the Award Works')}</p>
 <h2>Start a Chapter</h2><p>Bring PEA to your own school or neighborhood. ${a('/about-us/create-a-chapter', 'See what you need to apply')}.</p>
 <h2>Contact</h2><p>General questions: ${a('mailto:info@happypea.org', 'info@happypea.org')}<br>Marketing: ${a('mailto:marketing@happypea.org', 'marketing@happypea.org')}</p></div>
-${polaroid('9e407d3ebf36', 'Six PEA team members at a park overlook in Houston', 'some of the team')}</div></div>`,
+${polaroid('9e407d3ebf36', 'Six PEA team members at a park overlook in Houston', 'Some of the Team')}</div></div>`,
 });
 page('/about-us/create-a-chapter', {
-  title: 'Start a chapter', desc: 'How to start a PEA chapter at your school or in your city.', image: '14dec9417c55',
+  title: 'Start a Chapter', desc: 'How to start a PEA chapter at your school or in your city.', image: '14dec9417c55',
   body: `${head('Start a Chapter', 'Bring PEA to your school, neighborhood or city.', a('/chapters', 'Chapters'))}
-<div class="wrap joinp"><div class="joinp__grid"><div class="prose"><h2>How to Apply</h2><ol><li>Fill out the ${a(site.chapterApplication, 'chapter application')} and save it as a PDF.</li><li>Complete the ${a(site.waiver, 'PEA waiver')} and save that as a PDF too.</li><li>Ask an adult outside your family to be your reference, and get their phone number.</li><li>Email all three to ${a('mailto:info@happypea.org', 'info@happypea.org')}, along with any questions you have.</li></ol><p class="btns">${a(site.chapterApplication, 'Open the Application', 'btn btn--pea')}${a(site.waiver, 'Open the Waiver', 'btn btn--line')}</p><h2>What Chapters Do</h2><p>Chapters plan their own events. Ours have run pickup soccer, track meets, beach volleyball, nerf battles, nature walks and a chapter kickoff with therapy pets. ${a('/chapters', 'See what each chapter has done')}.</p></div>${polaroid('14dec9417c55', 'Two teams playing tug of war at PEA’s Spooky Field Day in Levy Park', 'spooky field day')}</div></div>`,
+<div class="wrap joinp"><div class="joinp__grid"><div class="prose"><h2>How to Apply</h2><ol><li>Fill out the ${a(site.chapterApplication, 'chapter application')} and save it as a PDF.</li><li>Complete the ${a(site.waiver, 'PEA waiver')} and save that as a PDF too.</li><li>Ask an adult outside your family to be your reference, and get their phone number.</li><li>Email all three to ${a('mailto:info@happypea.org', 'info@happypea.org')}, along with any questions you have.</li></ol><p class="btns">${a(site.chapterApplication, 'Open the Application', 'btn btn--pea')}${a(site.waiver, 'Open the Waiver', 'btn btn--line')}</p><h2>What Chapters Do</h2><p>Chapters plan their own events. Ours have run pickup soccer, track meets, beach volleyball, nerf battles, nature walks and a chapter kickoff with therapy pets. ${a('/chapters', 'See what each chapter has done')}.</p></div>${polaroid('14dec9417c55', 'Two teams playing tug of war at PEA’s Spooky Field Day in Levy Park', 'Spooky Field Day')}</div></div>`,
 });
 page('/donate-now', {
   title: 'Donate', desc: 'Your donation pays for PEA events, supplies and outreach to more teens.', image: '04571c9c0bd6', cls: 'over',
-  body: `<section class="phero phero--donate"><div class="phero__bg">${img('04571c9c0bd6', 'PEA members sitting and talking on the grass at Evelyn’s Park', { eager: true, sizes: '100vw' })}</div><div class="wrap"><h1>Help More Teens Find Their People</h1><p>Donations pay for events, make them more varied, and help us reach teens who haven't heard of PEA yet.</p><p class="btns btns--give">${a(site.donate, 'Donate on Givebutter', 'btn btn--pod btn--big')}<span class="hand give__note" aria-hidden="true">${doodle('arrow')}right here!</span></p><p class="give__alt">Or ${a(site.candid, 'donate through Candid')}.</p></div></section>
+  body: `<section class="phero phero--donate"><div class="phero__bg">${img('04571c9c0bd6', 'PEA members sitting and talking on the grass at Evelyn’s Park', { eager: true, sizes: '100vw' })}</div><div class="wrap"><h1>Help More Teens Find Their People</h1><p>Donations pay for events, make them more varied, and help us reach teens who haven't heard of PEA yet.</p><p class="btns btns--give">${a(site.donate, 'Donate on Givebutter', 'btn btn--pod btn--big')}<span class="hand give__note" aria-hidden="true">${doodle('arrow')}Right Here!</span></p><p class="give__alt">Or ${a(site.candid, 'donate through Candid')}.</p></div></section>
 <div class="wrap donate"><section class="prose"><h2>Where It Goes</h2><p>PEA is run by students. Past donations and ticket sales launched ${a('/understanding-your-teen-101', 'Understanding Your Teen 101')}, our program for parents and teachers.</p><p>We're a certified 501(c)(3) with a Silver Transparency rating from Candid. If you'd like to see our annual return, email ${a('mailto:info@happypea.org', 'info@happypea.org')}.</p></section><section class="prose"><h2>Other Ways to Give</h2><p>Buy a handmade ${a('/pea-products', 'stress ball, keychain or sweatshirt')}. If your business wants to support us, see our ${a('/corporate-sponsors', 'current sponsors')} and get in touch.</p></section></div>`,
 });
 page('/pea-products', {
@@ -567,7 +567,7 @@ page('/corporate-sponsors', {
   }
   page('/educational-videos', {
     title: 'Videos', desc: 'Short videos by PEA students on mental health, fitness and food.', image: 'd082f225174d',
-    body: `${head('Videos', 'Short versions of our articles, filmed and edited by students.')}<div class="wrap"><p class="btns">${a(site.social.YouTube, 'PEA on YouTube', 'btn btn--line')}${a('/educational-videos/how-world-events-affect-teen-mental-health', 'Series: How World Events Affect Teens', 'btn btn--line')}</p><ul class="vids">${vids.map((v) => { const t = (v.title || 'PEA video').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').trim(); const art = v.title?.match(/\]\((\/[^)]*)\)/)?.[1]; return `<li>${a(v.href, `<span class="vids__img">${img(v.id, '', { small: true })}</span><b>${esc(t)}</b>`)}${art && pages.has(art) ? a(art, 'Read the Article', 'more') : ''}</li>`; }).join('')}</ul></div>`,
+    body: `${head('Videos', 'Short versions of our articles, filmed and edited by students.')}<div class="wrap"><p class="btns">${a(site.social.YouTube, 'PEA on YouTube', 'btn btn--line')}${a('/educational-videos/how-world-events-affect-teen-mental-health', 'Series: How World Events Affect Teens', 'btn btn--line')}</p><ul class="vids">${vids.map((v) => { const t = (v.title || 'PEA Video').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').trim(); const art = v.title?.match(/\]\((\/[^)]*)\)/)?.[1]; return `<li>${a(v.href, `<span class="vids__img">${img(v.id, '', { small: true })}</span><b>${esc(t)}</b>`)}${art && pages.has(art) ? a(art, 'Read the Article', 'more') : ''}</li>`; }).join('')}</ul></div>`,
   });
   const news = []; let label = '';
   for (const c of pages.get('/Weekly-Newsletter').body.split(/\n{2,}/)) {
@@ -604,7 +604,7 @@ for (const p of all.filter((x) => x.type === 'page').sort((x, y) => x.path.lengt
 redirect('/home', '/');
 // Addresses that articles had before they were moved into sub-folders; the old site still linked to them.
 for (const [s, to] of Object.entries(JSON.parse(readFileSync(join(ROOT, 'content/redirects.json'))))) redirect(s, to);
-page('/404', { title: 'Page not found', noindex: true, body: `<section class="lost"><div class="wrap">${img('pea-grumpy', '')}<h1>We Can't Find That Page</h1><p>It may have moved. Try the ${a(BLOG, 'articles')}, the ${a('/events', 'events')} or the ${a('/', 'home page')}.</p></div></section>` });
+page('/404', { title: 'Page Not Found', noindex: true, body: `<section class="lost"><div class="wrap">${img('pea-grumpy', '')}<h1>We Can't Find That Page</h1><p>It may have moved. Try the ${a(BLOG, 'articles')}, the ${a('/events', 'events')} or the ${a('/', 'home page')}.</p></div></section>` });
 
 const urls = [...written].filter(([, v]) => !v.noindex).map(([p]) => `<url><loc>${site.url}${p === '/' ? '/' : p}</loc></url>`);
 write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);

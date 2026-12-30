@@ -7,7 +7,7 @@ title: "Interactive"
 
 A fitness type is the type of exercise you most prefer to do (irrespective of whether it corresponds with your capabilities or body type or not).
 
-Understanding your fitness type is important for determining a fitness plan that you can STICK TO. The success in making exercise a habit depends on you wanting to exercise, and you won't want to exercise if you aren't having fun or seeing results.
+Understanding your fitness type is important for determining a fitness plan that you can *stick to*. The success in making exercise a habit depends on you wanting to exercise, and you won't want to exercise if you aren't having fun or seeing results.
 
 {{button /interactive/quiz-what-is-your-fitness-type Take Quiz!}}
 

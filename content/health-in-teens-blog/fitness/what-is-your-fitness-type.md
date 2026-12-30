@@ -10,7 +10,7 @@ image: "36b45d4d42da"
 
 A fitness type corresponds to the type of exercise you most prefer to do.
 
-Understanding your fitness type can help you determine a fitness plan that you can STICK TO. The success in making exercise a habit that you are passionate about depends on you *wanting* to exercise, which is made easier if you are having fun and/or seeing results toward your fitness goals.
+Understanding your fitness type can help you determine a fitness plan that you can *stick to*. The success in making exercise a habit that you are passionate about depends on you *wanting* to exercise, which is made easier if you are having fun and/or seeing results toward your fitness goals.
 
 {{post aa25b01cf1e1 https://www.instagram.com/reel/C7B6QGBtF-0/}}
 
@@ -105,7 +105,7 @@ I know I know, endurance is good for you, but how do I know if it's right for *m
 
 Excellent question! I like to say that endurance is something anyone can do. Even professional sprinters find themselves running 3-5 miles regularly. If you struggle to run two miles, one mile, or maybe even a block, take it easy. Just like every other exercise I already mentioned, it's all about progressive overload. Start with that first block. Then next time try to push yourself to do two blocks, then three, then a mile, then two, etc. Before you know it you'll be next to Eliud Kipchoge on the marathon starting line. I'm serious. It might take months, it might take years, heck, it might take decades! But the benefits and endorphins can serve as motivation alone, alongside the encouraging running community and feeling of accomplishment. Running isn't the only type of endurance, though. Swimming, cycling, hiking, and more can become excellent endurance exercises if you do it at the right intensity for the right amount of time.
 
-Much like weight lifting to bodyweight exercising, endurance can have higher rates of injury than HIIT, so be sure to use proper FORM \*cough cough\* (especially when running), proper shoes, proper fueling, and proper application of progressive overload. There are so many platforms out there, in addition to our own, that can help teach these critical *proper* components of endurance exercising.
+Much like weight lifting to bodyweight exercising, endurance can have higher rates of injury than HIIT, so be sure to use proper *form* \*cough cough\* (especially when running), proper shoes, proper fueling, and proper application of progressive overload. There are so many platforms out there, in addition to our own, that can help teach these critical *proper* components of endurance exercising.
 
 I personally recommend a variety of the two exercises; I mean my favorite saying *is* "everything in moderation." But, many people hate one or the other, or perhaps both -- finding a safe medium either in an aerobic jog or weight lifting or just not exercising at all. To help you decide, I listed some example exercises of each below:
 

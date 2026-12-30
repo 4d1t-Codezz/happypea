@@ -181,7 +181,7 @@ Human Papilloma Virus is the most common sexually transmitted disease responsibl
 
 **symptoms**:
 
-- *many individuals do NOT develop visible symptoms*
+- *many individuals do not develop visible symptoms*
 - genital warts: flat, small bumps; feel itchy
 - plantar warts: hard, grainy bumps on the foot
 - common warts: rough bumps on fingers and hands
@@ -275,7 +275,7 @@ A sinus infection, or sinusitis, is caused by the build up of fluid in one's sin
 ### solutions
 
 - seek a medical professional if symptoms worsen or last for longer than 10 days
-- prescribed antibiotic (do NOT take until diagnosed by a medical professional)
+- prescribed antibiotic (do *not* take until diagnosed by a medical professional)
 - decongestants and cough drops
 - taking a hot shower or breathing in steam to relieve runny and stuffy nose
 
@@ -296,7 +296,7 @@ Strep throat is a respiratory tract bacterial infection that appears as a sore t
 
 ### solutions
 
-- antibiotics (do NOT take until diagnosed by a medical professional)
+- antibiotics (do *not* take until diagnosed by a medical professional)
 - rest
 - drinking large quantities of warm water
 

@@ -1,4 +1,4 @@
-// The hand-drawn art, as inline SVG strings. Motion and sizing live in src/art.css.
+// The page's art, as inline SVG strings: drawn, except for the crocheted peas, which are photos. Motion and sizing live in src/art.css.
 // No ids, gradients or filters: the same drawing can appear many times on one page.
 
 const INK = '#1b3a27';
@@ -6,148 +6,29 @@ const CARD = '#fffcf4';
 
 const round = (n) => Math.round(n * 10) / 10;
 
-/** A smooth closed line through the points (Catmull-Rom turned into beziers). */
-function smoothLoop(points) {
-  const at = (i) => points[(i + points.length) % points.length];
-  const curves = points.map((point, i) => {
-    const [before, next, after] = [at(i - 1), at(i + 1), at(i + 2)];
-    const c1 = [point[0] + (next[0] - before[0]) / 6, point[1] + (next[1] - before[1]) / 6];
-    const c2 = [next[0] - (after[0] - point[0]) / 6, next[1] - (after[1] - point[1]) / 6];
-    return `C${[...c1, ...c2, ...next].map(round).join(' ')}`;
-  });
-  return `M${points[0].map(round).join(' ')}${curves.join('')}Z`;
-}
-
-/** A not-quite-round circle. `wobble` is [oval amount, its turn, lopsided amount, its turn]. */
-function blob({ cx, cy, rx, ry, wobble: [oval, ovalTurn, lop, lopTurn] }, grow = 0, dx = 0, dy = 0) {
-  const steps = 14;
-  return smoothLoop(Array.from({ length: steps }, (_, i) => {
-    const angle = (i / steps) * Math.PI * 2;
-    const push = oval * Math.cos(2 * angle + ovalTurn) + lop * Math.cos(3 * angle + lopTurn) + grow;
-    return [cx + dx + Math.cos(angle) * (rx + push), cy + dy + Math.sin(angle) * (ry + push)];
-  }));
-}
-
-// Where each crayon stroke turns back, as a share of the radius. Uneven on purpose.
-const CRAYON_TURNS = [0.9, 0.79, 0.91, 0.74, 0.89, 0.66, 0.91, 0.7, 0.9, 0.61, 0.88, 0.67, 0.91, 0.62, 0.9, 0.7, 0.88, 0.68, 0.91, 0.77, 0.89, 0.8, 0.9];
-
-/** One back-and-forth crayon scribble along the lower right of the body. */
-function crayonShade({ cx, cy, rx, ry }) {
-  const points = CRAYON_TURNS.map((depth, i) => {
-    // Inner turns lean ahead of outer ones, so the strokes slant the way a hand moves.
-    const angle = ((-22 + i * 6 + (i % 2) * 9 + ((i * 7) % 5)) * Math.PI) / 180;
-    return [cx + Math.cos(angle) * rx * depth, cy + Math.sin(angle) * ry * depth];
-  });
-  const middle = (a, b) => `${round((a[0] + b[0]) / 2)} ${round((a[1] + b[1]) / 2)}`;
-  const strokes = points.slice(1, -1).map((point, i) => `Q${point.map(round).join(' ')} ${middle(point, points[i + 2])}`);
-  return `M${points[0].map(round).join(' ')}${strokes.join('')}`;
-}
-
-/** A few little stitches, because the real mascot is crocheted. */
-function stitches({ cx, cy, rx, ry }) {
-  const spots = [[0.34, -0.78, 20], [0.6, -0.6, 38], [-0.72, 0.52, -58], [-0.5, 0.72, -38]];
-  return spots.map(([x, y, turn]) =>
-    `<path d="M-5-2.500C-3 .5-1.5 2 0 3.500C1.5 2 3 .5 5-2.5" transform="translate(${round(cx + x * rx)} ${round(cy + y * ry)}) rotate(${turn})"/>`).join('');
-}
-
 const ink = (d, width = 5, extra = '') =>
   `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"${extra}/>`;
 const shape = (d, fill, width = 4) =>
   `<path d="${d}" fill="${fill}" stroke="${INK}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
 
-const dotEye = (x, y, rx = 8.5, ry = 10.5) =>
-  `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${INK}"/><circle cx="${x - 2.6}" cy="${y - 4}" r="3" fill="${CARD}"/>`;
-
-/** Crayon blush: a soft patch with a few strokes over it. */
-const cheek = (x, y, color) =>
-  `<ellipse cx="${x}" cy="${y}" rx="12" ry="7.5" fill="${color}" opacity=".7"/>` +
-  `<path d="M${x - 7} ${y + 3}l4-7M${x - 1} ${y + 4}l4-8M${x + 5} ${y + 3}l3-6" fill="none" stroke="#b9705a" stroke-width="2" stroke-linecap="round" opacity=".6"/>`;
-
-const leaf = (d, vein) => shape(d, '#6f9c57', 4) + ink(vein, 2);
-
-const MOODS = {
-  happy: {
-    body: { cx: 100, cy: 116, rx: 70, ry: 67, wobble: [1.2, 0.6, 1, 0.4] },
-    fill: '#a9c98a', rim: '#d9ebbd', shade: '#7ea761',
-    stem: ink('M99 50C97 41 100 33 108 27', 5.5) +
-      leaf('M103 37C110 20 130 15 144 22C137 38 120 45 103 37Z', 'M110 34C119 31 127 27 134 25'),
-    face: cheek(53, 130, '#e3a994') + cheek(147, 129, '#e3a994') +
-      ink('M61 91C65 85 72 84 77 87', 4) + ink('M123 86C129 83 136 85 139 91', 4) +
-      dotEye(70, 111) + dotEye(130, 110) +
-      shape('M78 126C90 131 111 131 123 125C124 144 114 157 101 157C88 157 78 145 78 126Z', INK, 4.5) +
-      '<path d="M87 147C93 139 109 138 115 146C111 152 107 154.5 101 154.500C95 154.5 91 152 87 147Z" fill="#d9927d"/>',
-  },
-  stressed: {
-    body: { cx: 100, cy: 118, rx: 67, ry: 66, wobble: [-1.6, 0.3, 1.2, 2] },
-    fill: '#a3c386', rim: '#d5e6bb', shade: '#7a9f60',
-    stem: ink('M97 53C95 48 93 45 88 43', 5),
-    face: ink('M54 97C61 95 71 89 77 82', 5) + ink('M123 82C129 89 139 95 146 97', 5) +
-      `<ellipse cx="71" cy="112" rx="13" ry="13.5" fill="${CARD}" stroke="${INK}" stroke-width="4"/><circle cx="73" cy="113" r="5" fill="${INK}"/>` +
-      `<ellipse cx="129" cy="112" rx="12" ry="12.5" fill="${CARD}" stroke="${INK}" stroke-width="4"/><circle cx="127" cy="113" r="5" fill="${INK}"/>` +
-      ink('M74 146C78 138 83 138 87 145C91 152 95 152 99 145C103 138 108 138 112 145C116 151 121 151 125 143', 5),
-    extra: `<g class="pea__scribble">${ink('M66 31C60 18 78 9 92 14C109 20 106 35 92 34C77 33 79 15 98 10C117 5 136 12 134 24C132 37 108 37 108 26C108 14 128 9 137 17C146 25 137 36 124 35C108 34 88 39 74 34', 3.6)}</g>` +
-      `<g class="pea__sweat">${shape('M170 66C178 77 181 83 180 89C179 96 173 99 167 97C160 95 158 88 161 81C163 76 167 72 170 66Z', '#d5e2e3', 4)}${ink('M166 89C167 91 169 92 171 92', 2.2)}</g>`,
-  },
-  tired: {
-    body: { cx: 100, cy: 121, rx: 73, ry: 62, wobble: [1.2, 0, 1.2, 1.7] },
-    fill: '#9dbb86', rim: '#cfe0b8', shade: '#769962',
-    stem: ink('M98 60C97 50 90 45 80 46', 5.5) +
-      leaf('M86 46C74 36 57 41 50 54C63 62 79 59 86 46Z', 'M78 49C71 49 65 51 59 54'),
-    face:
-      // Eyes first, then lids that drop past the middle of each one.
-      `<ellipse cx="69" cy="116" rx="14" ry="12" fill="${CARD}"/><ellipse cx="131" cy="116" rx="14" ry="12" fill="${CARD}"/>` +
-      `<circle cx="70" cy="119" r="6.5" fill="${INK}"/><circle cx="130" cy="119" r="6.5" fill="${INK}"/>` +
-      '<path d="M53 118C52 97 86 97 85 118Z" fill="#83a56d"/><path d="M115 118C114 97 148 97 147 118Z" fill="#83a56d"/>' +
-      ink('M55 118C56 100 83 100 84 118', 3) + ink('M116 118C117 100 144 100 145 118', 3) +
-      ink('M51 119C60 117 77 117 87 119', 5.5) + ink('M113 119C123 117 140 117 149 119', 5.5) +
-      ink('M57 125C61 131 77 131 81 125', 3) + ink('M119 125C123 131 139 131 143 125', 3) +
-      ink('M59 135C65 139 73 139 79 135', 2.6, ' opacity=".6"') + ink('M121 135C127 139 135 139 141 135', 2.6, ' opacity=".6"') +
-      shape('M100 139C108 138 112 145 111 153C110 161 105 165 100 165C94 165 89 160 89 152C89 145 93 140 100 139Z', INK, 3) +
-      '<path d="M94 158C97 153 104 153 106 158C104 162 97 162 94 158Z" fill="#d9927d"/>',
-    extra: `<g class="pea__z">${ink('M133 40C139 41 145 40 151 38C146 45 140 51 135 57C142 57 148 56 155 54', 4.5)}</g>` +
-      `<g class="pea__z pea__z--2">${ink('M164 13C171 14 178 13 185 10C179 19 172 26 166 34C174 34 181 33 189 31', 5)}</g>`,
-  },
-  sad: {
-    body: { cx: 100, cy: 118, rx: 68, ry: 65, wobble: [0.6, 0.5, 2.2, 1.5] },
-    fill: '#9cbd94', rim: '#cfe2c6', shade: '#75996f',
-    stem: ink('M100 54C99 42 107 33 118 35C126 37 129 43 128 49', 5.5) +
-      leaf('M127 45C141 45 149 57 146 71C132 70 123 59 127 45Z', 'M131 52C136 57 139 61 142 66'),
-    face: ink('M54 100C62 99 72 93 78 85', 5) + ink('M122 85C128 93 138 99 146 100', 5) +
-      dotEye(71, 116, 9.5, 11) + dotEye(129, 116, 9.5, 11) +
-      `<circle cx="74" cy="121" r="1.8" fill="${CARD}"/><circle cx="132" cy="121" r="1.8" fill="${CARD}"/>` +
-      ink('M80 157C85 142 114 141 120 156', 5.5) + ink('M95 165C98 167 103 167 106 165', 3),
-    extra: `<g class="pea__tear">${shape('M57 130C64 141 67 147 66 153C65 160 59 163 53 161C46 159 45 152 48 146C50 140 54 136 57 130Z', '#d5e2e3', 4)}${ink('M52 153C53 155 55 156 57 156', 2.2)}</g>`,
-  },
-  angry: {
-    body: { cx: 100, cy: 119, rx: 73, ry: 64, wobble: [1, 0.2, 1.4, 4.5] },
-    fill: '#b1c07c', rim: '#dde5b4', shade: '#8a9c55',
-    stem: ink('M101 56C103 48 100 42 102 33', 6) + ink('M102 45C109 42 113 37 114 31', 5),
-    face: cheek(50, 137, '#dc8f78') + cheek(150, 137, '#dc8f78') +
-      dotEye(73, 118, 8.5, 10) + dotEye(127, 118, 8.5, 10) +
-      ink('M52 94C63 98 77 104 88 112', 8.5) + ink('M148 93C137 98 123 104 112 112', 8.5) +
-      ink('M97 98C95 94 95 91 96 87M104 98C106 94 106 91 105 88', 3) +
-      ink('M80 153C86 148 94 148 101 149C108 150 114 149 121 151', 6.5),
-    extra: `<g class="pea__puff">${shape('M27 60C17 62 11 53 17 46C13 37 23 29 31 34C38 27 50 33 47 43C54 50 47 60 38 57C35 61 30 62 27 60Z', CARD, 4)}${ink('M29 48C28 43 34 40 37 44', 2.6)}</g>` +
-      `<g class="pea__puff pea__puff--2">${shape('M173 55C183 58 190 49 184 42C189 33 179 24 171 29C164 21 151 27 154 37C146 44 153 55 162 52C165 56 170 57 173 55Z', CARD, 4)}${ink('M172 43C173 38 167 35 164 39', 2.6)}</g>`,
-  },
+// What floats around each pea: worry, a drop of sweat, snores, a tear, steam.
+const EXTRAS = {
+  stressed: `<g transform="translate(0 -13)"><g class="pea__scribble">${ink('M66 31C60 18 78 9 92 14C109 20 106 35 92 34C77 33 79 15 98 10C117 5 136 12 134 24C132 37 108 37 108 26C108 14 128 9 137 17C146 25 137 36 124 35C108 34 88 39 74 34', 3.6)}</g></g>` +
+      `<g transform="translate(5 -8)"><g class="pea__sweat">${shape('M170 66C178 77 181 83 180 89C179 96 173 99 167 97C160 95 158 88 161 81C163 76 167 72 170 66Z', '#d5e2e3', 4)}${ink('M166 89C167 91 169 92 171 92', 2.2)}</g></g>`,
+  tired: `<g transform="translate(4 -14)"><g class="pea__z">${ink('M133 40C139 41 145 40 151 38C146 45 140 51 135 57C142 57 148 56 155 54', 4.5)}</g></g>` +
+      `<g transform="translate(4 -14)"><g class="pea__z pea__z--2">${ink('M164 13C171 14 178 13 185 10C179 19 172 26 166 34C174 34 181 33 189 31', 5)}</g></g>`,
+  sad: `<g transform="translate(-14 -6)"><g class="pea__tear">${shape('M57 130C64 141 67 147 66 153C65 160 59 163 53 161C46 159 45 152 48 146C50 140 54 136 57 130Z', '#d5e2e3', 4)}${ink('M52 153C53 155 55 156 57 156', 2.2)}</g></g>`,
+  angry: `<g transform="translate(-7 -10)"><g class="pea__puff">${shape('M27 60C17 62 11 53 17 46C13 37 23 29 31 34C38 27 50 33 47 43C54 50 47 60 38 57C35 61 30 62 27 60Z', CARD, 4)}${ink('M29 48C28 43 34 40 37 44', 2.6)}</g></g>` +
+      `<g transform="translate(8 -10)"><g class="pea__puff pea__puff--2">${shape('M173 55C183 58 190 49 184 42C189 33 179 24 171 29C164 21 151 27 154 37C146 44 153 55 162 52C165 56 170 57 173 55Z', CARD, 4)}${ink('M172 43C173 38 167 35 164 39', 2.6)}</g></g>`,
 };
 
-/** The pea mascot. mood: happy, stressed, tired, sad or angry. */
-export function pea(mood) {
-  const { body, fill, rim, shade, stem, face, extra = '' } = MOODS[mood];
-  const highlightX = body.cx - body.rx * 0.66;
-  const highlightY = body.cy - body.ry * 0.5;
-  return `<svg class="pea pea--${mood}" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="pea__all">` +
-    `<g class="pea__stem">${stem}</g>` +
-    // Outline is an ink shape under a slightly shifted green one, so the line swells like a brush pen.
-    `<path d="${blob(body, 2.6, 0.8, 1)}" fill="${INK}"/>` +
-    `<path d="${blob(body, -2.6)}" fill="${rim}"/>` +
-    `<path d="${blob(body, -4.8, 2, 2)}" fill="${fill}"/>` +
-    `<path d="${crayonShade(body)}" fill="none" stroke="${shade}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>` +
-    `<g fill="none" stroke="${shade}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75">${stitches(body)}</g>` +
-    `<path d="M${round(highlightX)} ${round(highlightY)}c4-9 10-15 18-19" fill="none" stroke="${CARD}" stroke-width="6" stroke-linecap="round" opacity=".85"/>` +
-    `<circle cx="${round(highlightX - 3)}" cy="${round(highlightY + 11)}" r="3" fill="${CARD}" opacity=".85"/>` +
-    `<g class="pea__face">${face}</g></g>${extra}</svg>`;
+/**
+ * One of PEA's crocheted peas. mood: happy, stressed, tired, sad or angry; src: its cut-out photo.
+ * Happy and sad are the real peas. The others are photos of real peas with the face restitched.
+ */
+export function pea(mood, src) {
+  return `<svg class="pea pea--${mood}" viewBox="0 0 200 200" aria-hidden="true" focusable="false">` +
+    `<image class="pea__all" href="${src}" x="16" y="14" width="168" height="170" preserveAspectRatio="xMidYMax meet"/>${EXTRAS[mood] || ''}</svg>`;
 }
 
 /** An open pod in two layers: put the peas between `back` and `front`. */

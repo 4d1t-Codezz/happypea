@@ -30,4 +30,4 @@ There are also some ingredients flagged by the app as harmful although they are 
 
 Yuka is a very useful app that can inform you of whether the food and personal care products you buy are healthy or not, and also give healthy alternatives. However, use this app as a guide, and not the only thing you consider when shopping.
 
-(Disclaimer: this is NOT sponsored.)
+(Disclaimer: this is *not* sponsored.)

@@ -52,4 +52,4 @@ Our brains, comprising about 75% water, are highly sensitive to hydration levels
 
 Maintaining the body's pH balance is critical for overall health. Water, with its neutral pH, acts as a stabilizing force, preventing our internal environment from becoming too acidic or alkaline. This equilibrium is necessary for the proper functioning of enzymes and biochemical reactions that drive essential physiological processes.
 
-In conclusion, the scientific importance of drinking water transcends the simple act of quenching thirst. It is a conductor of cellular harmony, temperature regulation, nutrient transportation, detoxification, joint lubrication, cognitive function, and pH balance. So, STAY HYDRATED! Your body and mind will thank you.
+In conclusion, the scientific importance of drinking water transcends the simple act of quenching thirst. It is a conductor of cellular harmony, temperature regulation, nutrient transportation, detoxification, joint lubrication, cognitive function, and pH balance. So, stay hydrated! Your body and mind will thank you.

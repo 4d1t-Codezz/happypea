@@ -56,4 +56,4 @@ b. Learn from Mistakes: Mistakes are a natural part of the learning process. Ins
 
 c. [Prioritize Self-Care](/health-in-teens-blog/other/tips-for-teens/practical-glow-up-tips-realistic-transformations-for-teenagers): Taking breaks, getting enough sleep, and engaging in activities you enjoy are essential for maintaining balance and preventing burnout.
 
-School-related stresses and anxieties are common, but they can be managed with the right strategies. By addressing academic, social, and personal challenges head-on, we can create a healthier and more positive school experience. Remember, it's okay to seek support and prioritize your well-being along your academic journey. You don't need to be perfect at everything that you do, because YOU ARE ENOUGH!
+School-related stresses and anxieties are common, but they can be managed with the right strategies. By addressing academic, social, and personal challenges head-on, we can create a healthier and more positive school experience. Remember, it's okay to seek support and prioritize your well-being along your academic journey. You don't need to be perfect at everything that you do, because *you are enough!*

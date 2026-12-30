@@ -18,7 +18,7 @@ the corner of Walker and Bagby
 ### SIGN UP INFORMATION
 
 1. go to [https://www.rodeohouston.com/rodeo-run/](https://www.rodeohouston.com/rodeo-run/)
-2. GROUP NAME: Debakey Running Club/PEA
-3. PASSWORD: debakiansrcool
+2. Group Name: DeBakey Running Club/PEA
+3. Password: debakiansrcool
 
 The race starts at the corner of Walker and Bagby and ends on Allen Parkway near Eleanor Tinsley Park for the post-race party. We are signed up as a group, to pay and register click this link (coming soon). Parking is available at nearby garages, though they may have their own fees. They recommend arriving an hour before the race begins, the 5k timed is at 9:30 AM. We will meet at the beginning race mark in the google map below!

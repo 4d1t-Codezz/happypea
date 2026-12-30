@@ -16,7 +16,7 @@ Dietary Habits: We all know, the way we eat determines our weight. Although fast
 
 Physical Activity: Exercise is very important when it comes to keeping your weight in check. We can also choose to exercise in our own way every day by walking, dancing or practicing a sport.
 
-Lifestyle factors: Such as sleep, de-stressing, socializing even THAT can contribute to weight. By making work-life balance a priority, healthcare will improve.
+Lifestyle factors: Such as sleep, de-stressing, socializing even *that* can contribute to weight. By making work-life balance a priority, healthcare will improve.
 
 ### The Challenges
 

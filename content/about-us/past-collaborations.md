@@ -103,7 +103,7 @@ This post described the eating disorder Anorexia Nervosa through its symptoms, t
 
 ## Ink and Insight: A Mental Health Writing Competition
 
-PEA is partnering with [MedMind](https://medmindblog.wixsite.com/medmind) for an INTERNATIONAL mental health writing competition! Participants will have a variety of categories to select from including creative writing, a general research paper on disease, a medical solution proposal (theoretical), or a biography of someone with a disease or a doctor who’s worked with disease and furthered research including the history of it.
+PEA is partnering with [MedMind](https://medmindblog.wixsite.com/medmind) for an international mental health writing competition! Participants will have a variety of categories to select from including creative writing, a general research paper on disease, a medical solution proposal (theoretical), or a biography of someone with a disease or a doctor who’s worked with disease and furthered research including the history of it.
 
 1st, 2nd, and 3rd place winners will receive a certificate, be published on our Instagram and website (winners; image + actual submission) and receive volunteer hours (10, 7, 5) respectively.
 

@@ -2,11 +2,11 @@
 type: "article"
 title: "Myth Debunked: Running Does NOT Make You Lose Muscle"
 author: "Siena Bush"
-summary: "Contrary to popular belief, running does NOT make you lose muscle. By following these six steps below, you can easily retain or even gain muscle while regularly engaging in…"
+summary: "Contrary to popular belief, running does *not* make you lose muscle. By following these six steps below, you can easily retain or even gain muscle while regularly engaging in…"
 image: "61f322aa2af7"
 ---
 
-Contrary to popular belief, running does NOT make you lose muscle. By following these six steps below, you can easily retain or even gain muscle while regularly engaging in cardio exercises.
+Contrary to popular belief, running does *not* make you lose muscle. By following these six steps below, you can easily retain or even gain muscle while regularly engaging in cardio exercises.
 
 {{post a5f7053401f9 https://www.instagram.com/reel/C6NRqAnNkCa/}}
 

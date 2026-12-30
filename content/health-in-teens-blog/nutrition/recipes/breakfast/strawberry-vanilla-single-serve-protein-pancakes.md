@@ -18,8 +18,8 @@ calories: 370
 - 1 tsp baking powder
 - About ¼ cup of protein powder, should be about one scoop
 - 2 tbsp milk or liquid as needed
-- STRAWBERRIES!!!
-- VANILLA! (yummy)
+- Strawberries!!!
+- Vanilla! (yummy)
 - Maple syrup as needed for sweetness
 
 ## Steps

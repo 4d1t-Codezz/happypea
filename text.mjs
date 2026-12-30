@@ -2,11 +2,11 @@
 const SMALL = new Set('a an and as at but by for from in into nor of on onto or per the to via with'.split(' '));
 // Words whose capitals are fixed. Anything else in ALL CAPS is treated as shouting.
 const FIXED = new Map(('HIIT HOSA UT TX UYT IBS OCD PTSD ADHD ASMR GMO GMOs DNA ATP BMI NASSP PVSA FDA CDC REM LISS BCAA BCAAs '
-  + 'HDL LDL YMCA AAU BCM SPF UV PDF RC II III IV MD SSD CBT HPV TLDR CCPA CPRA HWS WLA RSVP '
+  + 'HDL LDL YMCA AAU BCM SPF UV PDF RC II III IV MD SSD CBT HPV COVID CEO DIY TLDR CCPA CPRA HWS WLA RSVP '
   + 'TikTok YouTube Instagram LinkedIn ScreenZen CanvasRebel DeBakey VO₂ V̇O₂ I ft').split(' ').map((w) => [w.toLowerCase(), w]));
 // Acronyms that are also ordinary words (or, for ED, a name), so they only keep capitals the writer gave them:
-// PEA the association or a pea, RICE therapy or rice, the US or us, ED for eating disorder, the HAND app or a hand.
-const IF_WRITTEN = new Set(['PEA', 'RICE', 'US', 'ED', 'HAND']);
+// PEA the association or a pea, RICE therapy or rice, the US or us, ED for eating disorder, the HAND app or a hand, SAD the disorder or sad.
+const IF_WRITTEN = new Set(['PEA', 'RICE', 'US', 'ED', 'HAND', 'SAD']);
 const ADDRESS = /^[\w-]+(\.[\w-]+)*\.(com|org|net|edu|gov)$/i;
 const INITIALS = /^(?:\p{L}\.)+\p{L}?$/u; // T.H.
 
@@ -47,6 +47,32 @@ export function titleCase(text) {
     first = false;
     return word(core, opens || closes || startsCompound, shouting) + end;
   }).replace(/\u0001(\d+)\u0002/g, (_, i) => links[i]);
+}
+
+const BULLET = String.raw`(\s*(?:[-*+]\s+|\d+[.)]\s+)?)`;
+const LINK_LINE = new RegExp(`^${BULLET}\\[([^\\]]+)\\](\\(\\S+\\))\\s*$`);
+const BOLD_LEAD = new RegExp(`^${BULLET}(\\*{2,3})([^*]+?)([\\s:-]*)\\2`);
+const LIST_ITEM = /^(\s*(?:[-*+]|\d+[.)])\s+[*_["“(]*)(\p{Ll}[^\s\]*]*)/u;
+const isShouting = (text) => !/\p{Ll}/u.test(text);
+
+/**
+ * Headings aren't the only titles in a page: bold lead-ins ("**Quad stretch**: ..."), links on a line of their own
+ * and shouted labels ("CAUSES:") get Title Case too, and every list item starts with a capital.
+ */
+export function titleLabels(markdown) {
+  return markdown.split('\n').map((line) => {
+    const link = line.match(LINK_LINE);
+    if (link && !/^https?:|\.$/.test(link[2]) && (!link[1].trim() || isShouting(link[2]))) return `${link[1]}[${titleCase(link[2])}]${link[3]}`;
+    if (/^[\p{Lu}][\p{Lu} &]+:$/u.test(line)) return `${titleCase(line)}:`;
+    const bold = line.match(BOLD_LEAD);
+    if (bold) {
+      const [all, bullet, stars, text, end] = bold;
+      const rest = line.slice(all.length);
+      const isLabel = /[:-]/.test(end) || /^\s*:|^-\s/.test(rest) || (!bullet.trim() && !rest.trim());
+      if (isLabel && !/\.$/.test(text) && text.split(' ').length < 9) return `${bullet}${stars}${titleCase(text)}${end}${stars}${rest}`;
+    }
+    return line.replace(LIST_ITEM, (all, start, first) => (/\p{Lu}|[./]\w/u.test(first) ? all : start + first[0].toUpperCase() + first.slice(1)));
+  }).join('\n');
 }
 
 const RANGE = /(\d{1,2}(?::\d\d)?)\s*([ap]\.?m\b\.?)?\s*(?:-|–|to)\s*(\d{1,2}(?::\d\d)?)\s*([ap]\.?m\b\.?)/i;

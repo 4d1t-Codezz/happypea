@@ -29,13 +29,13 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 **Team, prices, sponsors, press, links.** All in `content/site.json`.
 
-**The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shows three at a time and deals out the next three on every pick, so add as many as you like (keep it a multiple of three). The faces are drawn in `art.mjs`.
+**The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shows three at a time and deals out the next three on every pick, so add as many as you like (keep it a multiple of three). The peas are photos of PEA's crocheted stress balls (`assets/img/mood-*.webp`). Happy and Sad are real ones; Stressed, Tired and Angry are the real peas with the face restitched in a photo editor.
 
 **Photos on the landing page and at the top of Events.** `homePhotos` and `eventCollage` in `content/site.json`. Each one has to be a photo from an event, because its caption comes from there. A chapter's tile uses its newest event photo; add `cover: "PHOTO_ID"` to the chapter's file to choose another.
 
 ## Capitalization
 
-Titles, headings, menu items and buttons use Title Case, and times look like `6–7:30 PM`. The site applies this by itself (`text.mjs`), so type headings however you like. If it gets an abbreviation wrong, add the word to `FIXED` in that file. `npm run check` reports anything that doesn't match.
+Titles, headings, menu items, buttons, tabs, photo notes and short labels use Title Case, sentences don't, every list item starts with a capital, and times look like `6–7:30 PM`. The site applies this by itself (`text.mjs`), so type headings however you like. If it gets an abbreviation wrong, add the word to `FIXED` in that file. `npm run check` reports anything that doesn't match.
 
 ## Special lines you can use in a page
 
@@ -50,7 +50,7 @@ Titles, headings, menu items and buttons use Title Case, and times look like `6�
 
 - `content/` text and data, `assets/` photos and fonts
 - `build.mjs` page layouts, `src/styles.css` the look, `src/main.js` menu, search, quiz, pea picker, photo viewer
-- `art.mjs` and `src/art.css` the drawings (peas, pod, cassette, doodles) and how they move
+- `art.mjs` and `src/art.css` the art (pea picker, pod, cassette, doodles) and how they move
 - `text.mjs` capitalization and time rules, tested by `npm test`
 - `check.mjs` the checker, `content/old-urls.json` every address from the Google Sites version
 - `content/photo-credits.json` where the added article photos came from

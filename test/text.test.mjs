@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { titleCase, tidyTime, tidyWhen } from '../text.mjs';
+import { titleCase, titleLabels, tidyTime, tidyWhen } from '../text.mjs';
 
 const same = (pairs) => { for (const [from, to] of pairs) { assert.equal(titleCase(from), to); assert.equal(titleCase(to), to, `running it twice changes "${to}"`); } };
 
@@ -58,6 +58,8 @@ test('keeps medical, legal and school acronyms', () => same([
   ['Your California privacy rights (CCPA/CPRA)', 'Your California Privacy Rights (CCPA/CPRA)'],
   ['PEA is a partner with HWS!', 'PEA Is a Partner with HWS!'],
   ['WLA Track Meet', 'WLA Track Meet'],
+  ['How the COVID-19 Pandemic Still Affects Teens', 'How the COVID-19 Pandemic Still Affects Teens'],
+  ['SAD: Seasonal Affective Disorder', 'SAD: Seasonal Affective Disorder'],
   ['Linkedin', 'LinkedIn'],
   ['FREE RSVP FOR THE FAIR!', 'Free RSVP for the Fair!'],
   ['Donate Here on the HAND (Have a Nice Day) App!', 'Donate Here on the HAND (Have a Nice Day) App!'],
@@ -84,6 +86,36 @@ test('capitalizes a small word stranded before punctuation, but not one that tra
   ['10 minutes of...running', '10 Minutes of...Running'],
   ['That sounds like it sucks. the fix', 'That Sounds Like It Sucks. The Fix'],
 ]));
+test('labels, standalone links and list items follow the same rules inside a page', () => {
+  const cases = [
+    ['**Growth hormone:** Promotes growth', '**Growth Hormone:** Promotes growth'],
+    ['- **Quad stretch**: Pull one foot', '- **Quad Stretch**: Pull one foot'],
+    ['- **Jump lunges-** this one', '- **Jump Lunges-** this one'],
+    ['**symptoms**:', '**Symptoms**:'],
+    ['**Calling ALL TEENS!**', '**Calling All Teens!**'],
+    ['CAUSES:', 'Causes:'],
+    ['HOW TO GET:', 'How to Get:'],
+    ['[Read more about HIIT workouts](/a-b)', '[Read More About HIIT Workouts](/a-b)'],
+    ['- [1. OUR SERVICES](#services)', '- [1. Our Services](#services)'],
+    ['- [potassium](/x)', '- [Potassium](/x)'],
+    ['- drink water\n- *rest*', '- Drink water\n- *Rest*'],
+    ['2) apples', '2) Apples'],
+  ];
+  for (const [from, to] of cases) { assert.equal(titleLabels(from), to); assert.equal(titleLabels(to), to); }
+});
+test('leaves sentences, emphasis and addresses inside a page alone', () => {
+  for (const same of [
+    '**Avoid distractions.** Try a quiet room.',
+    '**Social anxiety** can make it hard to talk.',
+    'Read [our guide](/x) first.',
+    '**A great part about this workout** is that it is short.',
+    '- pH balance',
+    '- https://example.org/a',
+    '- example.org/a',
+    '[https://example.org/a-b](https://example.org/a-b)',
+    '- 2 cups oats',
+  ]) assert.equal(titleLabels(same), same);
+});
 test('writes times one way', () => {
   assert.equal(tidyTime('6-8 pm'), '6–8 PM');
   assert.equal(tidyTime('10am-12pm'), '10 AM–12 PM');

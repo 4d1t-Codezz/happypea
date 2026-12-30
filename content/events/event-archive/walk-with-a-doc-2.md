@@ -13,7 +13,7 @@ Shinrin-Yoku, the Japanese practice of forest bathing, invites us to slow down, 
 
 Each month, The Joyful Path and Bluebird Dermatology will be offering a deeper dive into this practice. Our next walk is Saturday, August 16th at 9am at White Oak Bayou Trail. Come join us!
 
-RSVP for FREE at the link in bio or click here:
+RSVP for free at the link in bio or click here:
 
 [https://walkwithadoc.org/join-a-walk/locations/houston-texas/](https://walkwithadoc.org/join-a-walk/locations/houston-texas/)
 

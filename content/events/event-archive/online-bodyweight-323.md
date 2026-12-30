@@ -17,7 +17,7 @@ Join us for some low intensity bodyweight exercises and conditioning as our firs
 
 Around 5 minutes before the event begins, click the link above!
 
-You do NOT have to turn your camera on, just make sure you're muted and follow along with us!
+You do *not* have to turn your camera on, just make sure you're muted and follow along with us!
 
 We will do 30 minutes of exercise, 30 minutes of open peer dialogue and then you're free to go.
 
