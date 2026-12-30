@@ -18,6 +18,12 @@
     "Spotify": "https://open.spotify.com/user/31gwg6sgasavby63x7cszi7e33du"
   },
   "nextEvent": null,
+  "heroPhotos": [
+    {"id": "04571c9c0bd6", "alt": "PEA members sitting in a circle on the grass and talking, with the Houston skyline behind them"},
+    {"id": "14dec9417c55", "alt": "Two teams playing tug of war in Levy Park"},
+    {"id": "50aa436e9455", "alt": "PEA members playing pickup soccer"},
+    {"id": "cd92c66149c7", "alt": "PEA members playing badminton over a rope strung between trees"}
+  ],
   "homePhotos": ["a062e7133757", "3e1f32e8bb96", "9f85246256d4", "6386da1d8097", "37c4cf9677b8", "a07c7daf1f4c"],
   "eventCollage": ["a062e7133757", "3e1f32e8bb96", "9f85246256d4", "00164211d263", "3a7ed6e95807", "f555fbe356fa"],
   "moods": [
@@ -99,10 +105,10 @@
     {"name": "HOSA Nutritional Awareness team", "text": "Added nutrition advice to a PEA-led bodyweight workout on December 10, 2023."}
   ],
   "brochures": [
-    {"title": "Generational Differences", "n": "1st edition", "pdf": "https://drive.google.com/file/d/1h-uWVvQPc4p20p8cUGsbJDftc5oemMqu/view", "page": "/understanding-your-teen-101/1st-edition-generational-differences"},
-    {"title": "What Does Your Teen Need From You?", "n": "2nd edition", "pdf": "https://drive.google.com/file/d/1zobSn0_kBRRmb3c-RwQ5FF7XwwX_lBwY/view", "page": "/understanding-your-teen-101/2nd-edition-what-does-your-teen-need-from-you"},
-    {"title": "Social Media 101: The Good, the Bad, the Ugly", "n": "3rd edition", "pdf": "https://drive.google.com/file/d/1FnTwocRmqPhLOaVGycfc7IOTHwpBYCdG/view", "page": "/understanding-your-teen-101/3rd-edition-social-media-101-the-good-the-bad-the-ugly"},
-    {"title": "From Middle to High School: A Toolkit", "n": "4th edition", "pdf": "https://drive.google.com/file/d/1nRaJMZJPd7mpZrwijPinrCsETvIGRasC/view", "page": "/understanding-your-teen-101/4th-edition-from-middle-to-high-school-a-toolkit"}
+    {"title": "Generational Differences", "n": "1st edition", "pdf": "https://drive.google.com/file/d/1h-uWVvQPc4p20p8cUGsbJDftc5oemMqu/view", "page": "/understanding-your-teen-101/1st-edition-generational-differences", "inside": "dab361afb433", "outside": "eff4515b5077", "sections": "Academic Pressures, What Does It Mean, and Social Media", "oldQr": true},
+    {"title": "What Does Your Teen Need From You?", "n": "2nd edition", "pdf": "https://drive.google.com/file/d/1zobSn0_kBRRmb3c-RwQ5FF7XwwX_lBwY/view", "page": "/understanding-your-teen-101/2nd-edition-what-does-your-teen-need-from-you", "inside": "4afec1415316", "outside": "339b24f75bee", "sections": "Support, What Does It Mean, and Leniency", "oldQr": true},
+    {"title": "Social Media 101: The Good, the Bad, the Ugly", "n": "3rd edition", "pdf": "https://drive.google.com/file/d/1FnTwocRmqPhLOaVGycfc7IOTHwpBYCdG/view", "page": "/understanding-your-teen-101/3rd-edition-social-media-101-the-good-the-bad-the-ugly", "inside": "01759bda69d7", "outside": "0db6faec2033", "sections": "The Good, The Bad, What Does It Mean, The Ugly, and What Are the Apps", "oldQr": true},
+    {"title": "From Middle to High School: A Toolkit", "n": "4th edition", "pdf": "https://drive.google.com/file/d/1nRaJMZJPd7mpZrwijPinrCsETvIGRasC/view", "page": "/understanding-your-teen-101/4th-edition-from-middle-to-high-school-a-toolkit", "inside": "687cd0ad301a", "outside": "5075e714dabb", "sections": "How to Make an Assignment Tracker, What Can You Do to Help with Your Academics, High School Survival Bingo, and Tips for Parent Involvement"}
   ],
   "products": [
     {"name": "PEA stress ball", "price": "$10", "photos": ["pea-happy", "pea-pleased", "pea-blushing", "pea-grumpy"], "cutout": true, "text": "Crocheted by hand, in four moods: happy, pleased, blushing and grumpy. 13.5 in around, 4.5 in tall.", "url": "https://buy.stripe.com/cN229i0qWcnvemQbIM"},

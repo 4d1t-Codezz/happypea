@@ -43,6 +43,8 @@ const cover = (e) => e.photos?.find(isPhoto) || e.photos?.[0] || e.flyer;
 const MONTHS = 'January February March April May June July August September October November December'.split(' ');
 const fmt = (d) => { const [y, m, day] = d.split('-').map(Number); return `${MONTHS[m - 1]} ${day}, ${y}`; };
 const tc = (s) => esc(titleCase(s)); // headings, titles and buttons
+const HEART = '<svg class="btn__heart" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15.5 1.5 11.6 1.5 7.2 1.5 3.9 4 1.5 7 1.5c2 0 3.9 1.1 5 3 1.1-1.9 3-3 5-3 3 0 5.5 2.4 5.5 5.7C22.5 11.6 19 15.5 12 21z"/></svg>';
+const give = (href, label, cls = '') => a(href, HEART + label, `btn btn--give${cls}`); // Donate has a color no other button uses
 const list = (arr) => (arr.length < 2 ? arr.join('') : `${arr.slice(0, -1).join(', ')} and ${arr.at(-1)}`);
 
 // ---------- load content ----------
@@ -135,7 +137,7 @@ function render(md, title = '') {
     .replace(/(href|src)="(\/[^"]*)"/g, (_, k, p) => (BASE && p.startsWith(`${BASE}/`) ? `${k}="${p}"` : `${k}="${u(p)}"`))
     .replace(/<a href="(https?:[^"]+)">/g, '<a href="$1" target="_blank" rel="noopener">');
 }
-const gallery = (ids, label) => `<div class="gallery">${ids.filter((i) => photos[i]).map((id, n) => `<a href="${u(`/img/${id}.webp`)}" data-zoom>${img(id, `${label}, photo ${n + 1}`, { small: true })}</a>`).join('')}</div>`;
+const gallery = (ids, label) => `<div class="gallery">${ids.filter((i) => photos[i]).map((id, n) => `<a href="${u(`/img/${id}.webp`)}" data-zoom style="--ar:${(photos[id][0] / photos[id][1]).toFixed(3)}">${img(id, `${label}, photo ${n + 1}`, { small: true })}</a>`).join('')}</div>`;
 
 // ---------- layout ----------
 const NAV = [
@@ -189,8 +191,8 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : '
           <ul class="drop" id="sub-${i}">${sub.map(([to, name]) => `<li>${a(to, name)}</li>`).join('')}</ul></li>`).join('')}
       </ul>
       <a class="btn btn--ghost btn--sm" href="${u('/about-us/contact-us')}">Join PEA</a>
-      <a class="btn btn--pod btn--sm" href="${u('/donate-now')}">Donate</a>
     </nav>
+    ${give('/donate-now', 'Donate', ' btn--sm nav__give')}
   </div>
 </header>
 <main id="main">
@@ -268,11 +270,12 @@ function home() {
   const next = site.nextEvent && new Date(`${site.nextEvent.date}T23:59:59-06:00`) > new Date() ? site.nextEvent : null;
   const shell = pod();
   return `<section class="hero">
-  <div class="hero__bg"><img src="${u('/hero.webp')}" srcset="${u('/hero-s.webp')} 900w, ${u('/hero.webp')} 2400w" sizes="100vw" alt="Four PEA members stretching on yoga mats under a live oak in a Houston park" width="2400" height="1799" fetchpriority="high"></div>
+  <div class="hero__bg"><img src="${u('/hero.webp')}" srcset="${u('/hero-s.webp')} 900w, ${u('/hero.webp')} 2400w" sizes="100vw" alt="Four PEA members stretching on yoga mats under a live oak in a Houston park" width="2400" height="1799" fetchpriority="high" class="on"><template>${site.heroPhotos.map((p) => img(p.id, p.alt, { sizes: '100vw' })).join('')}</template></div>
+  <button class="hero__pause" data-pause hidden aria-label="Pause the photos"></button>
   <div class="wrap hero__in">
     <h1>Runs, Yoga and Real Talk for <span class="nb">Stressed-Out</span> Teens</h1>
     <p>PEA is a student-run nonprofit that started in Houston. We get outside, move around, then sit down together and talk about how we're actually doing.</p>
-    <p class="btns">${a('/about-us/contact-us', 'Join PEA', 'btn btn--pod')}${a('/events', 'See Our Events', 'btn btn--ghost')}</p>
+    <p class="btns">${give('/donate-now', 'Donate', ' btn--big')}${a('/about-us/contact-us', 'Join PEA', 'btn btn--ghost btn--big')}${a('/events', 'See Our Events', 'more')}</p>
   </div>
 </section>
 ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><strong>Next Event: ${tc(next.title)}</strong> ${fmt(next.date)}${next.time ? `, ${esc(tidyTime(next.time))}` : ''}, ${esc(next.place)}</p>${next.link ? a(next.link, 'Details', 'btn btn--pod btn--sm') : ''}</div></section>` : ''}
@@ -356,6 +359,15 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
     <h2 id="press-t">In the News</h2>
     <ul class="clips">${site.press.map((p) => `<li>${a(p.url, `<small>${p.name}</small><b>${tc(p.title)}</b><span>${p.date}</span>`)}</li>`).join('')}</ul>
     <h2 class="press__by">Supported By</h2><ul class="logos">${site.sponsors.map((s) => `<li>${s.logo ? img(s.logo, s.name, { small: true }) : s.name}</li>`).join('')}</ul>
+  </div>
+</section>
+<section class="givehome sheet" aria-labelledby="give-t">
+  ${tab('Help Out', '64%')}
+  <div class="wrap givehome__grid">
+    <div><h2 id="give-t">Help More Teens ${scrawl('Find Their People')}</h2>
+    <p>Donations pay for events, make them more varied, and help us reach teens who haven't heard of PEA yet.</p>
+    <p class="btns">${give(site.donate, 'Donate on Givebutter', ' btn--big')}${a('/donate-now', 'Where It Goes', 'more')}</p></div>
+    <figure aria-hidden="true"><img src="${u('/img/mood-happy.webp')}" alt="" width="433" height="440" loading="lazy"><figcaption class="hand">Thank You!</figcaption></figure>
   </div>
 </section>
 ${join_('Come Hang Out with Us', 'Come to an event, write for the blog, edit videos or help run a chapter. One short form covers all of it.')}`;
@@ -497,12 +509,19 @@ ${p.image && !p.body.includes(p.image) ? `<figure class="wrap art__photo">${img(
 
 // For parents
 {
+  const sheet = (id, alt) => `<div class="leaflet__sheet" tabindex="0" role="group" aria-label="${esc(alt)}"><a href="${u(`/img/${id}.webp`)}" data-zoom>${img(id, alt, { sizes: '(max-width: 700px) 270vw, 1130px' })}</a></div>`;
+  const brochure = (b, i) => `<article class="leaflet" id="brochure-${i + 1}"><header><h3>${tc(b.title)}</h3><p class="btns"><button class="btn btn--pea" data-flip hidden>Flip It Over</button>${a(b.pdf, 'Open the PDF', 'btn btn--line')}${a(b.page, 'About This Edition', 'more')}</p></header>
+<p class="leaflet__hint">Swipe sideways to read each fold.</p>
+<div data-side>${sheet(b.inside, `Inside of the ${b.title} brochure: ${b.sections}`)}</div>
+<div data-side>${sheet(b.outside, `Outside of the ${b.title} brochure: what Understanding Your Teen 101 is, about PEA, and the cover`)}${b.oldQr ? `<p class="leaflet__note">The QR code on this edition has stopped working. ${a(site.forum, 'Visit the forum')} instead.</p>` : ''}</div></article>`;
   const ev = ['uyt-101-second-event', 'uyt-101-first-event'].map((s) => pages.get(`/events/event-archive/${s}`));
   page('/understanding-your-teen-101', {
     title: 'Understanding Your Teen 101', desc: 'Teen-led panels, free brochures, a forum and a teen lingo dictionary for parents and teachers.', image: '29e8c03afad6', cls: 'over',
     body: `<section class="phero"><div class="phero__bg">${img('29e8c03afad6', 'Teen panelists at the first Understanding Your Teen 101 event', { eager: true, sizes: '100vw' })}</div><div class="wrap"><h1>Understanding Your Teen 101</h1><p>For parents and teachers who want to read between the grunts and door slams. Teenagers run the panels, write the brochures and answer the questions.</p></div></section>
 <div class="uyt">
-<section class="wrap" id="brochures"><h2>Free Brochures</h2><ul class="bro">${site.brochures.map((b) => `<li><b>${tc(b.title)}</b><small>${tc(b.n)}</small><span>${a(b.pdf, 'Open the PDF', 'more')}${a(b.page, 'About This Edition', 'more')}</span></li>`).join('')}</ul></section>
+<section class="wrap" id="brochures"><h2>Free Brochures</h2><p class="lead">Pick one to read it here, or open the PDF to print it.</p>
+<ul class="bro">${site.brochures.map((b, i) => `<li><a href="#brochure-${i + 1}" data-bro><b>${tc(b.title)}</b><small>${tc(b.n)}</small></a></li>`).join('')}</ul>
+${site.brochures.map(brochure).join('\n')}</section>
 <section class="sheet uyt__tools"><div class="wrap uyt__two"><div><h2>Online Forum</h2><p>A space for teens and adults to share stories, ask for advice and talk with others who understand. PEA's team answers questions and moderates every post.</p><p class="btns">${a(site.forum, 'Visit the Forum', 'btn btn--pea')}</p></div><div><h2>Teen Lingo Dictionary</h2><p>A guide to understanding the language of Generations Z and Alpha.</p><p class="btns">${a(site.lingo, 'Open the Dictionary', 'btn btn--pea')}</p></div></div></section>
 <div class="sheet uyt__panels" id="panels"><div class="wrap">${ev.map((e) => `<section><h2>The Panel on ${/social media/i.test(e.title) ? 'Social Media' : 'What Teens Need'}</h2><p>${fmt(e.date)} at DeBakey High School. ${a(e.path, 'See the Event Page')}</p>${gallery(e.photos.slice(0, 10), e.title)}</section>`).join('')}</div></div>
 <section class="sheet grant"><div class="wrap"><h2>Backed by a National Grant</h2><p>The National Association of Secondary School Principals awarded PEA a $1,000 Student Service Grant for this program. We also raised over $1,000 and sold 45 tickets at our ${a('/events/event-archive/pea-fundraiser-928', 'September 2024 fundraiser')}.</p><p>Want us to run a session at your school? Email ${a('mailto:info@happypea.org', 'info@happypea.org')}.</p></div></section>
@@ -545,7 +564,7 @@ page('/about-us/create-a-chapter', {
 });
 page('/donate-now', {
   title: 'Donate', desc: 'Your donation pays for PEA events, supplies and outreach to more teens.', image: '04571c9c0bd6', cls: 'over',
-  body: `<section class="phero phero--donate"><div class="phero__bg">${img('04571c9c0bd6', 'PEA members sitting and talking on the grass at Evelyn’s Park', { eager: true, sizes: '100vw' })}</div><div class="wrap"><h1>Help More Teens Find Their People</h1><p>Donations pay for events, make them more varied, and help us reach teens who haven't heard of PEA yet.</p><p class="btns btns--give">${a(site.donate, 'Donate on Givebutter', 'btn btn--pod btn--big')}<span class="hand give__note" aria-hidden="true">${doodle('arrow')}Right Here!</span></p><p class="give__alt">Or ${a(site.candid, 'donate through Candid')}.</p></div></section>
+  body: `<section class="phero phero--donate"><div class="phero__bg">${img('04571c9c0bd6', 'PEA members sitting and talking on the grass at Evelyn’s Park', { eager: true, sizes: '100vw' })}</div><div class="wrap"><h1>Help More Teens Find Their People</h1><p>Donations pay for events, make them more varied, and help us reach teens who haven't heard of PEA yet.</p><p class="btns btns--give">${give(site.donate, 'Donate on Givebutter', ' btn--big')}<span class="hand give__note" aria-hidden="true">${doodle('arrow')}Right Here!</span></p><p class="give__alt">Or ${a(site.candid, 'donate through Candid')}.</p></div></section>
 <div class="wrap donate"><section class="prose"><h2>Where It Goes</h2><p>PEA is run by students. Past donations and ticket sales launched ${a('/understanding-your-teen-101', 'Understanding Your Teen 101')}, our program for parents and teachers.</p><p>We're a certified 501(c)(3) with a Silver Transparency rating from Candid. If you'd like to see our annual return, email ${a('mailto:info@happypea.org', 'info@happypea.org')}.</p></section><section class="prose"><h2>Other Ways to Give</h2><p>Buy a handmade ${a('/pea-products', 'stress ball, keychain or sweatshirt')}. If your business wants to support us, see our ${a('/corporate-sponsors', 'current sponsors')} and get in touch.</p></section></div>`,
 });
 page('/pea-products', {
