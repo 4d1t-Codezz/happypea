@@ -3,7 +3,7 @@ type: "article"
 title: "How does a Dress Code Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Dress codes are a norm in a lot of middle schools and high schools. The schools that teens attend. There are good reasons why these schools have dress codes in place, for…"
-image: "7a6211f07734"
+image: "44322124457b"
 ---
 
 Dress codes are a norm in a lot of middle schools and high schools. The schools that teens attend. There are good reasons why these schools have dress codes in place, for example, for safety they have their students wear a certain uniform, so they know who a student is and who is not a student. In this article I will talk about how dress codes affect mental health, physical expression, and the reasons why a dress code is needed but should not be so uncompromising.

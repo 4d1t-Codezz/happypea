@@ -3,7 +3,7 @@ type: "article"
 title: "Nutrition's Value"
 author: "Kevin Hu"
 summary: "Nutrition includes the process of the intake of food and the effects it has on a person’s health and well-being. Proper nutrition depends on the type of food a person…"
-image: "33a310a0e15b"
+image: "958e24ed8014"
 ---
 
 ## What Even Is Nutrition?

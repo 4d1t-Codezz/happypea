@@ -3,7 +3,7 @@ type: "article"
 title: "Leptin and Ghrelin: the Two Hormones to Eating"
 author: "Siena Bush"
 summary: "Leptin: the hormone that makes you feel full; ghrelin: the hormone that makes you hungry. In an age where diet pills and fitness influencers attempt to sell hacks to stay…"
-image: "cc2b3596435d"
+image: "6dd120c4ebbb"
 ---
 
 Leptin: the hormone that makes you feel full; ghrelin: the hormone that makes you hungry. In an age where diet pills and fitness influencers attempt to sell hacks to stay lean or achieve a healthier lifestyle, people often neglect the basic biology of the human metabolism.

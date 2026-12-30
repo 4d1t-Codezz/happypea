@@ -3,7 +3,7 @@ type: "article"
 title: "Snack Smart"
 author: "Mahika Joshi"
 summary: "Snacking is a crucial aspect of a teenager's daily routine, providing the energy needed for their active lifestyles and supporting overall well-being. However, not all snacks…"
-image: "d727cbfbbd73"
+image: "354213b47d50"
 ---
 
 Snacking is a crucial aspect of a teenager's daily routine, providing the energy needed for their active lifestyles and supporting overall well-being. However, not all snacks are created equal. In this blog, we'll explore the importance of smart snacking for teenagers and provide practical tips for making nutritious choices.

@@ -3,7 +3,7 @@ type: "article"
 title: "Carbohydrates: What Are They?"
 author: "Kevin Hu"
 summary: "Carbohydrates are a macronutrient essential to the everyday life of humans and animals alike. Carbohydrates are the body’s main source of energy. Whenever energy is needed…"
-image: "5d5ea161bfca"
+image: "2a5d6d3d8331"
 ---
 
 ### The Function of Carbohydrates

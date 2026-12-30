@@ -3,7 +3,7 @@ type: "article"
 title: "We Still Don't Know How Tylenol Works (and other edible oddities)"
 author: "Alexander Hoang"
 summary: "I’m going to be honest with this one- this article isn’t urgent or pressing in the slightest. Why did I write it, then? Well, because it’s fun to know things! For all the…"
-image: "b521a3f1f7b4"
+image: "8a1c7ed7d60c"
 ---
 
 I’m going to be honest with this one- this article isn’t urgent or pressing in the slightest. Why did I write it, then? Well, because it’s fun to know things! For all the doom and gloom surrounding health and wellness, it’s nice to read about something that’s NOT life-threatening for a change. This article was originally just meant to be about Tylenol, but I ended up finding some other weird tidbits in my research, and I couldn’t just leave them out of my writing. Also, if I don’t meet my word quota, my boss will throw me into the sun and make me write about lead for all eternity. So, consider this a series of “mini-articles” that aren’t deep or urgent enough to suit a full write-up, but still fun to bring up at the dinner table.

@@ -3,7 +3,7 @@ type: "article"
 title: "Ten 10-Min Workouts That Actually Boost Mental Health"
 author: "Siena Bush"
 summary: "What if I told you it took just 10 minutes a day to boost your mood, develop healthy habits, and squeeze in a good workout? Mixing-and-matching the following ten 10-min…"
-image: "80f0aac638e4"
+image: "4cfd8eff9dcb"
 ---
 
 What if I told you it took just 10 minutes a day to boost your mood, develop healthy habits, and squeeze in a good workout? Mixing-and-matching the following ten 10-min workouts can be a game changer for busy teens juggling academics, extracurriculars, and personal commitments.

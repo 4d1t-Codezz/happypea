@@ -3,7 +3,7 @@ type: "article"
 title: "Water Polo Plyometrics and Knee Exercises"
 author: "Claire Browning"
 summary: "Whether you're a seasoned player or just diving into the sport, maintaining strong and agile knees is crucial for success in the pool. There is a wide range of dynamic…"
-image: "3a4cdf18514a"
+image: "c887c2d34a11"
 ---
 
 Whether you're a seasoned player or just diving into the sport, maintaining strong and agile knees is crucial for success in the pool. There is a wide range of dynamic exercises designed to improve strength, stability, and explosiveness in the water, while also preventing common knee injuries. From plyometric drills to targeted knee strengthening exercises, enhancing your performance and staying injury-free in the demanding world of water polo is all attributed to a good exercise routine.

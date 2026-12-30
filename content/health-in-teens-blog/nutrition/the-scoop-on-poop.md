@@ -3,7 +3,7 @@ type: "article"
 title: "The Scoop on Poop"
 author: "Siena Bush"
 summary: "There will be images (drawn not real) of stool in this post. If you do not want to see such images, read here instead: The Importance of Nutrition"
-image: "e3aa8fc6069d"
+image: "22467bb39e70"
 ---
 
 ## WARNING

@@ -3,7 +3,7 @@ type: "article"
 title: "From Missed Deadlines to Increased Stress; the Dangers of Procrastination"
 author: "Shengze Lai"
 summary: "Procrastination is definitely something that everyone has experienced before. It’s a very easy alternative to do whatever it is you’re postponing, but the easy way isn’t…"
-image: "8cf5cdc5a12a"
+image: "b0eae42bc039"
 ---
 
 Procrastination is definitely something that everyone has experienced before. It’s a very easy alternative to do whatever it is you’re postponing, but the easy way isn’t always the right way. Procrastination is a bad habit that can lead to missed deadlines, missed opportunities, and stress.

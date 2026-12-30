@@ -3,7 +3,7 @@ type: "article"
 title: "The Principle of Pectorals"
 author: "Brooks Tucker"
 summary: "This blog will mainly focus on the pectoralis major as the pecs minor is more emphasized in developing good shoulder blades and areas affiliated with the scapula. The…"
-image: "5518a2aaf1c6"
+image: "038aaffff472"
 ---
 
 This blog will mainly focus on the pectoralis major as the pecs minor is more emphasized in developing good shoulder blades and areas affiliated with the scapula. The pectoralis major is already a large muscle that serves its own purpose and differing function. (as well as different ways to cause muscle hypertrophy). Developing a good pecs major can help support the weight of the body and the full expansion of the lungs.

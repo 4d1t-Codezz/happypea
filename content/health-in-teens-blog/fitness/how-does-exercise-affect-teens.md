@@ -3,7 +3,7 @@ type: "article"
 title: "How Does Exercise Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Exercise has both a physical and mental affect on people of all age’s teens and adults. Exercise can make you feel better, help a lot of other things in the body, and make…"
-image: "62fe0528d459"
+image: "624042f61737"
 ---
 
 Exercise has both a physical and mental affect on people of all age’s teens and adults. Exercise can make you feel better, help a lot of other things in the body, and make you look better. In this article I will talk about how exercise affects mental health, mental development, and how it affects the brain.

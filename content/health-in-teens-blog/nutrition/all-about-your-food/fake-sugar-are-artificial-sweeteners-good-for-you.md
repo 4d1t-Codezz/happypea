@@ -3,7 +3,7 @@ type: "article"
 title: "Fake Sugar: Are Artificial Sweeteners Good for You?"
 author: "Siena Bush"
 summary: "In an age of fad diets and shortcuts, artificial sweeteners offer a way to avoid sugar altogether. What are the different types of artificial sweeteners? And, are they really…"
-image: "92d9fdc8ea00"
+image: "6f4d03110524"
 ---
 
 In an age of fad diets and shortcuts, artificial sweeteners offer a way to avoid sugar altogether. What are the different types of artificial sweeteners? And, are they really a healthy alternative?

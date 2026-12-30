@@ -3,7 +3,7 @@ type: "article"
 title: "Protein: What is it?"
 author: "Kevin Hu"
 summary: "Protein is a macronutrient used all throughout the human body that is built by amino acids. Protein has many essential functions in the body, such as repairing the body…"
-image: "40b3cf0b013b"
+image: "a6cb498a363d"
 ---
 
 ### The Function of Protein

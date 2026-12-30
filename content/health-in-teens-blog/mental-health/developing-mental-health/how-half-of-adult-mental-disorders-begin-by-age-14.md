@@ -3,7 +3,7 @@ type: "article"
 title: "How Half of Adult Mental Disorders Begin by Age 14"
 author: "Siena Bush"
 summary: "The information in this article refers to mental disorders such as anxiety, depression, paranoia, autism, pediatric autoimmune neuropsychiatric disorder (PANDAS), various…"
-image: "543ba3a31481"
+image: "5d6d25acf1f2"
 ---
 
 ### "50% of all lifetime mental illness begins by age 14, and 75% by age 24."

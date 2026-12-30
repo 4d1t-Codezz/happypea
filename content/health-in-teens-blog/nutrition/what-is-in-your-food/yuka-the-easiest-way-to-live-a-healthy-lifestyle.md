@@ -3,7 +3,7 @@ type: "article"
 title: "Yuka: the Easiest Way to Live a Healthy Lifestyle?"
 author: "Shengze Lai"
 summary: "I’m sure you’ve been in the supermarket shopping and as you’re deciding what to buy, you see aisles upon aisles of different foods. The huge amount of variety and different…"
-image: "ddfc55f792b5"
+image: "2b0c0bdba809"
 ---
 
 I’m sure you’ve been in the supermarket shopping and as you’re deciding what to buy, you see aisles upon aisles of different foods. The huge amount of variety and different selections can make it so difficult to know which foods are nutritious and healthy and which are processed and bad for you.

@@ -3,7 +3,7 @@ type: "article"
 title: "Be Kind to Yourself"
 author: "Shengze Lai"
 summary: "One experiment conducted related to exercising found that any negative word said or thought in your head during exercise, like “oh this sucks” and “I don’t want to do this”…"
-image: "09d2e6cef47c"
+image: "cf828983e703"
 ---
 
 One experiment conducted related to exercising found that any negative word said or thought in your head during exercise, like “oh this sucks” and “I don’t want to do this” (I’ve been guilty of both), can produce stress causing hormones in your body and literally stop you from pushing yourself.

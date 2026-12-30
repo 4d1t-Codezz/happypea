@@ -3,7 +3,7 @@ type: "article"
 title: "The Importance of Nutrition"
 author: "Siena Bush"
 summary: "Nutrition is often taken for granted. In this day in age, we eat whatever is convenient. We eat for social reasons. We eat for business reasons - but we seldom eat for health…"
-image: "43a9eb13d78d"
+image: "97284e8ee318"
 ---
 
 Nutrition is often taken for granted. In this day in age, we eat whatever is convenient. We eat for social reasons. We eat for business reasons - but we seldom eat for health reasons. What is nutrition? And why is it so important that we start eating for health?

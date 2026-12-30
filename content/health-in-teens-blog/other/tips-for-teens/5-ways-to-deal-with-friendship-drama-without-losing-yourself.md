@@ -3,7 +3,7 @@ type: "article"
 title: "5 Ways to Deal With Friendship Drama Without Losing Yourself"
 author: "Claire Browning"
 summary: "Friendship drama is tough, and if you're like me, you've probably been through a few rollercoasters with your friends. It's super easy to get caught up in the drama, but the…"
-image: "8b7eb86dff79"
+image: "47a184acd049"
 ---
 
 Friendship drama is tough, and if you're like me, you've probably been through a few rollercoasters with your friends. It's super easy to get caught up in the drama, but the last thing you want is to lose yourself in the process. Here are five ways I’ve learned to handle friendship drama while staying true to who I am. Trust me, these tips have saved me from a lot of unnecessary stress.

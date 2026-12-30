@@ -3,7 +3,7 @@ type: "article"
 title: "The Impact of Stress on Teen Physical Health"
 author: "Mahika Joshi"
 summary: "Academic pressures, social dynamics, extracurricular activities, and the advent of social media contribute to a stressful environment for adolescents. While occasional stress…"
-image: "9f81853851b1"
+image: "75c1f79ede46"
 ---
 
 Academic pressures, social dynamics, extracurricular activities, and the advent of social media contribute to a stressful environment for adolescents. While occasional stress is a normal part of development, and can aid in the mental journey of growth, chronic stress can have significant adverse effects on teens' physical health.

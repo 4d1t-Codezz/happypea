@@ -3,7 +3,7 @@ type: "article"
 title: "Exercise: The Path to Inner Calm"
 author: "Mahika Joshi"
 summary: "In our fast-paced, high-stress world, it's easy to find ourselves overwhelmed and frustrated by the challenges of everyday life. Whether it's school, relationships, or simply…"
-image: "26810ea11bee"
+image: "4ba7e725f12e"
 ---
 
 How does exercise help relieve stress and anger?

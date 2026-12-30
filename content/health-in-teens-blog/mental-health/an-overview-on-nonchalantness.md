@@ -3,7 +3,7 @@ type: "article"
 title: "An Overview on Nonchalantness"
 author: "Shengze Lai"
 summary: "If you’ve been on social media at all in the last few months, you’ve probably heard of this term: a nonchalant dreadhead. It’s been exploding in popularity recently, and for…"
-image: "89516b9702c6"
+image: "af48d901f147"
 ---
 
 If you’ve been on social media at all in the last few months, you’ve probably heard of this term: a nonchalant dreadhead. It’s been exploding in popularity recently, and for those who don’t know, a nonchalant dreadhead is a person who both has dreads and always appears calm and content. Now, obviously not everyone can get dreads, but being nonchalant might actually be beneficial to one’s mental health.

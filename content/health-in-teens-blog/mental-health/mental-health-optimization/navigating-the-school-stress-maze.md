@@ -3,7 +3,7 @@ type: "article"
 title: "Navigating the School Stress Maze"
 author: "Mahika Joshi"
 summary: "Being in school is a crucial moment in our lives, as it shapes not just our academic journey but also our personal and emotional development. However, it's no secret that…"
-image: "97f694def693"
+image: "538d85de8a8e"
 ---
 
 Being in school is a crucial moment in our lives, as it shapes not just our academic journey but also our personal and emotional development. However, it's no secret that schools can also be a breeding ground for stress and anxiety. From academic pressures to social challenges, we as students often find ourselves grappling with a myriad of concerns. In this blog, we'll explore common school-related stresses and anxieties that students face and delve into practical strategies to overcome them.

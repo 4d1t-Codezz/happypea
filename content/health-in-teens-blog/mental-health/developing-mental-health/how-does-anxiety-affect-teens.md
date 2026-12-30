@@ -3,7 +3,7 @@ type: "article"
 title: "How Does Anxiety Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Anxiety plagues all people but in teens anxiety can be the factor that shapes how they live and how they conduct the actions that they make in day-to-day life. Anxiety…"
-image: "58452a8ea214"
+image: "c731a868f0d9"
 ---
 
 Anxiety plagues all people but in teens anxiety can be the factor that shapes how they live and how they conduct the actions that they make in day-to-day life. Anxiety affects a teens physical health and mental wellbeing. I will cover anxiety disorders in this article as well. Anxiety can lead to people and especially teens to feel isolated in society. However, teens can benefit from an anxious feeling because it makes the teen think about the situation they are in.

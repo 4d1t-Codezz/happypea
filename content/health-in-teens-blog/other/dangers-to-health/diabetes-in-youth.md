@@ -3,7 +3,7 @@ type: "article"
 title: "Diabetes in Youth"
 author: "Shengze Lai"
 summary: "With a youth population that is starting to prefer staying inside rather than going outside more and more, diabetes rates in teens have been rising higher and higher. This is…"
-image: "196236e3eb65"
+image: "301dc5daf519"
 ---
 
 With a youth population that is starting to prefer staying inside rather than going outside more and more, diabetes rates in teens have been rising higher and higher. This is why being properly informed about diabetes is now more important than ever.

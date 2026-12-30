@@ -3,7 +3,7 @@ type: "article"
 title: "The Realities of IBS"
 author: "Siena Bush"
 summary: "IBS, or Irritable Bowel Syndrome, is a digestive condition in which the individual experiences stomach and bowel pains in response to consuming certain foods. Many…"
-image: "6aafcd377b38"
+image: "bd3bc940b1a0"
 ---
 
 IBS, or Irritable Bowel Syndrome, is a digestive condition in which the individual experiences stomach and bowel pains in response to consuming certain foods. Many individuals, mostly women, suffer from IBS without realizing. Though IBS cannot be surely diagnosed, a gastroenterologist can easily confirm it through its symptoms.

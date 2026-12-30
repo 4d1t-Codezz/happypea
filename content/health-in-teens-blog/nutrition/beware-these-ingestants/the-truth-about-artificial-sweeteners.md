@@ -3,7 +3,7 @@ type: "article"
 title: "The Truth About Artificial Sweeteners"
 author: "Kevin Hu"
 summary: "An artificial sweetener is a substitute for sugar that contains little to no calories. A large variety of people, from people trying to lose weight to people who have…"
-image: "20709611897e"
+image: "792e86c87afc"
 ---
 
 ### What is an artificial sweetener?

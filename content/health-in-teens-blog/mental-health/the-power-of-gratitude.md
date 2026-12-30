@@ -3,7 +3,7 @@ type: "article"
 title: "The Power of Gratitude"
 author: "Mahika Joshi"
 summary: "In the quest for improved health and well-being, we often focus on physical exercise, nutrition, and sleep, but one often underestimated factor that can significantly impact…"
-image: "f9d753fe2247"
+image: "c9f882bccda8"
 ---
 
 In the quest for improved health and well-being, we often focus on physical exercise, nutrition, and sleep, but one often underestimated factor that can significantly impact our overall wellness is gratitude. The expression of thankfulness and appreciation is not only good for the soul but has tangible effects on our physical health. Let's explore how cultivating gratitude can contribute to a healthier, more vibrant life.

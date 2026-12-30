@@ -2,7 +2,7 @@
 type: "article"
 title: "Study Review: Can Lifting Weights Cure Depression?!"
 summary: "Countless studies have recently proved a correlation between resistance training and a reduction in depressive symptoms in young adults. The two papers referenced in this…"
-image: "544a27cfd4f3"
+image: "f883fccd2e04"
 ---
 
 Countless studies have recently proved a correlation between resistance training and a reduction in depressive symptoms in young adults. The two papers referenced in this blog are Effects of resistance exercise training on depressive symptoms among young adults: A randomized controlled trial and Association of Efficacy of Resistance Exercise Training With Depressive Symptoms.

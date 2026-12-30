@@ -3,7 +3,7 @@ type: "article"
 title: "The Science of Becoming a Better Listener"
 author: "Mahika Joshi"
 summary: "In a world that emphasizes speaking, debating, and presenting, the act of listening is often overlooked. Schools teach reading and writing, public speaking courses focus on…"
-image: "be2b6c542b4c"
+image: "8b4d70437030"
 ---
 
 In a world that emphasizes speaking, debating, and presenting, the act of listening is often overlooked. Schools teach reading and writing, public speaking courses focus on articulation, and leadership training promotes effective communication skills. But how often are we explicitly taught to listen? This lack of structured learning when it comes to listening leads to misunderstandings, weak relationships, and missed opportunities in both personal and professional life.

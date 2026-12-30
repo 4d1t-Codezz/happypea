@@ -3,7 +3,7 @@ type: "article"
 title: "How to Get Abs 101"
 author: "Mahika Joshi"
 summary: "Getting a set of strong and toned abs isn't just about aesthetics; it's also about building a healthy and functional core. Whether you're looking to rock a beach-ready body…"
-image: "fbcee772ba54"
+image: "30223a6ab6e2"
 ---
 
 Getting a set of strong and toned abs isn't just about aesthetics; it's also about building a healthy and functional core. Whether you're looking to rock a beach-ready body or improve your overall fitness, this guide is tailored to teenagers who want to sculpt their abdominal muscles. Remember, consistency, proper nutrition, and exercise are key to achieving your goal safely and effectively.

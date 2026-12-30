@@ -3,7 +3,7 @@ type: "article"
 title: "How to Stay Healthy With A Stomach Bug"
 author: "Alexander Hoang"
 summary: "If I had to make a wager, I would stake my entire life savings on the fact that you didn’t find this article by sheer coincidence. I’m also perhaps the worst gambler in the…"
-image: "c6e501b564f6"
+image: "ac2d3084747f"
 ---
 
 If I had to make a wager, I would stake my entire life savings on the fact that you didn’t find this article by sheer coincidence. I’m also perhaps the worst gambler in the world. Point is, you’re not here because you want to be, and I am much the same way. I caught a stomach bug while out traveling, and my body kindly informed me of that fact on the plane ride home. Following the worst trip through customs I’ve ever experienced (a high bar), I began walking the very painful road to recovery, wishing that I had some frame of reference for my experience. This article is my attempt to address that void, and hopefully ensure you don’t have to go through as much discomfort.

@@ -3,7 +3,7 @@ type: "article"
 title: "Odds are You're Low in These Nutrients"
 author: "Siena Bush"
 summary: "In an era where most have access to foods from all over the world, reportedly 92% of people are deficient in one or more nutrients, which could be holding back their quality…"
-image: "f06d658234d8"
+image: "0290e0422e98"
 ---
 
 In an era where most have access to foods from all over the world, reportedly 92% of people are deficient in one or more nutrients, which could be holding back their quality of life.

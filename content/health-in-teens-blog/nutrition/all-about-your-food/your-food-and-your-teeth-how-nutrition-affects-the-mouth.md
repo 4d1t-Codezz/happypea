@@ -3,7 +3,7 @@ type: "article"
 title: "Your Food and Your Teeth: How Nutrition Affects the Mouth"
 author: "Siena Bush"
 summary: "You may know that too much sugar can cause cavities, and that you must brush your teeth twice a day. There is a lot more to the relationship between food and what enables you…"
-image: "3b74b7d6e23f"
+image: "00ad8cbcb73d"
 ---
 
 You may know that too much sugar can cause cavities, and that you must brush your teeth twice a day. There is a lot more to the relationship between food and what enables you to eat food, however.

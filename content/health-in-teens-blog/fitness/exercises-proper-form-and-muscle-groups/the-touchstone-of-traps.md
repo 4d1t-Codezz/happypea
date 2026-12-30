@@ -3,7 +3,7 @@ type: "article"
 title: "The Touchstone of Traps"
 author: "Brooks Tucker"
 summary: "This blog will mainly focus on the trapezius muscle, what it is, and some exercises you can do to target it. Trapezius is the part of the trap that follows across the top of…"
-image: "ab6a5bd10f09"
+image: "997826fcf647"
 ---
 
 This blog will mainly focus on the trapezius muscle, what it is, and some exercises you can do to target it. Trapezius is the part of the trap that follows across the top of the shoulders. This area helps to rotate the neck as well as the shoulders upwards.

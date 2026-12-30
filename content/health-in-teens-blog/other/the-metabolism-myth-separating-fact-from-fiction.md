@@ -3,7 +3,7 @@ type: "article"
 title: "The Metabolism Myth: Separating Fact from Fiction"
 author: "Siena Bush"
 summary: "Metabolism is \"the process by which the body changes food and drink into energy\" (Mayo Clinic) to help one's heart beat, intestines digest, fingers scroll, legs walk, etc.…"
-image: "d221ca585fda"
+image: "deb8ed86d59c"
 ---
 
 ## What is metabolism?

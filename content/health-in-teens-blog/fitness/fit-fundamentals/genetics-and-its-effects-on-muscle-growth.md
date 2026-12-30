@@ -3,7 +3,7 @@ type: "article"
 title: "Genetics and Its Effects on Muscle Growth"
 author: "Shengze Lai"
 summary: "Is muscle growth really affected by genetics? Or are people just making excuses for when they don't see muscle growth? In this article, we’ll explore this common…"
-image: "eaabd3a63109"
+image: "79bd693ea6f8"
 ---
 
 Is muscle growth really affected by genetics? Or are people just making excuses for when they don't see muscle growth? In this article, we’ll explore this common misconception and dive deeper into it.

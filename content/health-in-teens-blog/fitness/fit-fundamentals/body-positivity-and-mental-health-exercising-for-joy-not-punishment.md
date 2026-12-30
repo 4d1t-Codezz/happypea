@@ -3,7 +3,7 @@ type: "article"
 title: "Body Positivity and Mental Health: Exercising for Joy, Not Punishment"
 author: "Chloe Lewin"
 summary: "In today’s world, exercise is often tied to physical appearance, making it hard to enjoy movement without focusing on looks. But exercising can feel so much better when it’s…"
-image: "4257aa072079"
+image: "6d66ea6fd390"
 ---
 
 In today’s world, exercise is often tied to physical appearance, making it hard to enjoy movement without focusing on looks. But exercising can feel so much better when it’s about how we feel, not how we look. Instead of using exercise to “fix” our bodies, shifting the focus to feeling good and having fun can boost both our mental and physical health. When we move for joy, exercise becomes a powerful way to feel better and build self-acceptance.

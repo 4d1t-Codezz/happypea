@@ -3,7 +3,7 @@ type: "article"
 title: "Somatic Symptom Disorder and Breathlessness"
 author: "Mahika Joshi"
 summary: "Have you ever felt like you just couldn’t catch your breath, even though there was no clear reason why? Maybe your chest felt tight, or it seemed impossible to take a deep…"
-image: "3b2b3bcbc5a2"
+image: "86a8cd139690"
 ---
 
 Have you ever felt like you just couldn’t catch your breath, even though there was no clear reason why? Maybe your chest felt tight, or it seemed impossible to take a deep breath, or all of a sudden, your breathing gets hitched. While these symptoms can sometimes be linked to medical conditions like asthma, heart issues, or mental health issues like anxiety, they can also be caused by Somatic Symptom Disorder (SSD)—a condition where psychological distress translates into real, physical symptoms.

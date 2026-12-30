@@ -3,7 +3,7 @@ type: "article"
 title: "Mental Benefits of ASMR"
 author: "Mahika Joshi"
 summary: "In recent years, the phenomenon of ASMR (Autonomous Sensory Meridian Response) has gained immense popularity, particularly among teenagers seeking relaxation and stress…"
-image: "f904e70a043f"
+image: "000fb48d957f"
 ---
 
 In recent years, the phenomenon of ASMR (Autonomous Sensory Meridian Response) has gained immense popularity, particularly among teenagers seeking relaxation and stress relief. ASMR is a sensory experience characterized by tingling sensations that typically begin on the scalp and move down the neck and spine in response to specific auditory or visual triggers. While the scientific understanding of ASMR is still in its infancy, emerging research suggests that it holds promising mental health benefits for adolescents.

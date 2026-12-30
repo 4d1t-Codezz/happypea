@@ -3,7 +3,7 @@ type: "article"
 title: "Listening To Your Stomach"
 author: "Mahika Joshi"
 summary: "In the hustle and business of our everyday lives, our bodies often send us subtle messages that we might overlook. Among these messengers, the stomach is a reliable…"
-image: "df454b3cab16"
+image: "9d9b641a1220"
 ---
 
 In the hustle and business of our everyday lives, our bodies often send us subtle messages that we might overlook. Among these messengers, the stomach is a reliable informant, providing insights into our overall well-being. By listening to your stomach and its cues, you can decipher its signals resulting in a healthier and more mindful lifestyle.

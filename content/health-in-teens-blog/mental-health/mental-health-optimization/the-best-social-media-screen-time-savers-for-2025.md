@@ -2,7 +2,7 @@
 type: "article"
 title: "The Best Social Media Screen Time Savers for 2025"
 summary: "Social media and other dopamine-stimulating apps prove harmful for one's sleep, memory and time management, yet it seems essential to maintain connections in the 21st…"
-image: "e5518b0c07ae"
+image: "4dac59641f4f"
 ---
 
 Social media and other dopamine-stimulating apps prove harmful for one's sleep, memory and time management, yet it seems essential to maintain connections in the 21st century. How can we better manage our social media intake and stay productive throughout the day and night?

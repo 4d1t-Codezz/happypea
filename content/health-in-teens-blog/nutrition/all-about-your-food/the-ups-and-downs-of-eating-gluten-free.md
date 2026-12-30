@@ -3,7 +3,7 @@ type: "article"
 title: "The Ups and Downs of Eating Gluten Free"
 author: "Yazen Almashhadani"
 summary: "Welcome to our blog! So today I wanted to chime in on another topic that has is commonly being discussed, the gluten free diet. As more and more people turn to gluten-free…"
-image: "43fed9e1fabb"
+image: "4a6f1c06f7e5"
 ---
 
 Welcome to our blog! So today I wanted to chime in on another topic that has is commonly being discussed, the gluten free diet. As more and more people turn to gluten-free diets, it is time that we discuss the pros and cons of the diet. KISS… (Keep It Simple, Stupid) So let me break it down as simplistically and directly as possible. What is Gluten? Gluten contains protein present in wheat, calendula and barley. Gluten is what gives bread its chew and is a key ingredient found in many foods, including pastas and sauces.

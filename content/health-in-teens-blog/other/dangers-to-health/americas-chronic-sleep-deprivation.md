@@ -3,7 +3,7 @@ type: "article"
 title: "America's Chronic Sleep Deprivation"
 author: "Siena Bush"
 summary: "America is in a state of chronic sleep deprivation. This is associated with the popularity of social media and the imbalance of modern work-lives. Sleep deprivation…"
-image: "c2302dbbcfaf"
+image: "26a88f08912f"
 ---
 
 America is in a state of chronic sleep deprivation. This is associated with the popularity of social media and the imbalance of modern work-lives. Sleep deprivation contributes to diseases and decreased cognitive function.

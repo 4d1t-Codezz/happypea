@@ -3,7 +3,7 @@ type: "article"
 title: "Could Lead Be in YOUR Chocolate?"
 author: "Alexander Hoang"
 summary: "Do you remember when you were told as a kid to be careful of Halloween candy because evil strangers might put razor blades in it? I do! It terrified me! But thankfully, this…"
-image: "da576fd9e540"
+image: "b958d39ae64e"
 ---
 
 Do you remember when you were told as a kid to be careful of Halloween candy because evil strangers might put razor blades in it? I do! It terrified me! But thankfully, this bloody specter is nothing more than an urban myth. Besides, there’s hardly a logic to it- what kind of deranged madman would waste perfectly good razor blades like that? Do you know how much those cost? However, there might just be more truth to that than many skeptics would like to believe. In fact, there is metal in our candy; it’s just not iron.

@@ -3,7 +3,7 @@ type: "article"
 title: "How Does Caffeine Affect Teens?"
 author: "Ariya Kamrani"
 summary: "In certain situations in life people get tired and still need to do a job, in teens it is most times related to harsh schooling. Caffeine has good effects for helping people…"
-image: "76dae62fde46"
+image: "7b5d481d3c4b"
 ---
 
 In certain situations in life people get tired and still need to do a job, in teens it is most times related to harsh schooling. Caffeine has good effects for helping people stay awake throughout a day when tired, but there are some consequences and in teens it can be worse, even dangerous. In this article I will talk about the physical and mental effects of caffeine in teens.

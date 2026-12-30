@@ -3,7 +3,7 @@ type: "article"
 title: "Lipids: What Are they?"
 author: "Kevin Hu"
 summary: "Lipids, or fats, are a macronutrient found inside our bodies. It has a variety of functions, but the most well-known is storing energy. This is important as our body uses…"
-image: "d257ab34a2b4"
+image: "269277300d31"
 ---
 
 ### The Function of Lipids

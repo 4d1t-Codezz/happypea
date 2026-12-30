@@ -3,7 +3,7 @@ type: "article"
 title: "Behind the Scenes: Hormones"
 author: "Siena Bush"
 summary: "As many teens know (and begrudge) with aging comes changes in hormonal balance and, as a result, one's body. So, today we're going to go through the key hormones that…"
-image: "c66b5ead6fbb"
+image: "d300668bfbd3"
 ---
 
 ## Behind the Scenes: Hormones (Comprehensive)

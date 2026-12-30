@@ -3,7 +3,7 @@ type: "article"
 title: "How Does Obesity Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Teenage years are vital to the rest of one’s life, it being how you start your young adult life. At this point, it is important to stay healthy, mentally and physically. Most…"
-image: "c5201ec9fa08"
+image: "b593e3c0e290"
 ---
 
 Teenage years are vital to the rest of one’s life, it being how you start your young adult life. At this point, it is important to stay healthy, mentally and physically. Most teens are at a greater risk of obesity, leading to future health abnormalities in their adult life. In this article I will talk about how obesity is caused in teens, how it affects their physical health in the future, and the mental disorders that cause obesity.

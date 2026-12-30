@@ -3,7 +3,7 @@ type: "article"
 title: "V̇O₂ Max"
 author: "Claire Browning"
 summary: "VO₂ max is the maximum amount of oxygen that a person can use during an intense or maximal exercise. V stands for volume, and O₂ means oxygen. VO2 max is expressed either as…"
-image: "aa962b7e3c29"
+image: "c93d4ee64a38"
 ---
 
 ## What is V̇O₂ Max?

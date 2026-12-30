@@ -3,7 +3,7 @@ type: "article"
 title: "The Scientific Enigma of the Anxiety Spectrum: An Inside Out 2 Perspective"
 author: "Asiya"
 summary: "Anxiety is often perceived as a source of fear, a villain even, lurking in the shadows of our minds due to its association with discomfort, uncertainty, and vulnerability.…"
-image: "feb95ba2484b"
+image: "8672110b9483"
 ---
 
 Anxiety is often perceived as a source of fear, a villain even, lurking in the shadows of our minds due to its association with discomfort, uncertainty, and vulnerability. This perception stems from its role in triggering the body's stress response, which can manifest as feelings of unease, apprehension, or dread. Historically, anxiety has been framed as a negative force, linked to avoidance behaviors aimed at mitigating perceived threats or dangers. However, Inside Out 2 challenges this conventional view by revealing anxiety as a phenomenon with both positive and negative dimensions or in other words, many facets. Through its scientific lens, this film explores how anxiety shapes our cognition, emotions, and behaviors, offering a fresh perspective that redefines our understanding of mental health.

@@ -3,7 +3,7 @@ type: "article"
 title: "Take breaks!"
 author: "Shengze Lai"
 summary: "As the school year progresses and homework starts piling up, study sessions become longer, and how much sleep you get starts to decline, it’s imperative that you make sure to…"
-image: "363828ce31bf"
+image: "4e11e6033a53"
 ---
 
 As the school year progresses and homework starts piling up, study sessions become longer, and how much sleep you get starts to decline, it’s imperative that you make sure to take a break once in a while! The stress of the school year can really affect you gradually, maybe without you even knowing it, so it’s important to stop once in a while and think, “Do I need a break?”

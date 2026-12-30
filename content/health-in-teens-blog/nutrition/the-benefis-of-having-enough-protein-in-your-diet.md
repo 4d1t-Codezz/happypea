@@ -3,7 +3,7 @@ type: "article"
 title: "The Benefits of Having Enough Protein in Your Diet"
 author: "Claire Browning"
 summary: "Protein is one of the three macronutrients essential for a healthy diet, alongside carbohydrates and fats. It plays an important role in numerous bodily functions and offers…"
-image: "4aca51266472"
+image: "632a2d0f6ac5"
 ---
 
 Protein is one of the three macronutrients essential for a healthy diet, alongside carbohydrates and fats. It plays an important role in numerous bodily functions and offers a range of benefits, big what does that mean?

@@ -3,7 +3,7 @@ type: "article"
 title: "The Circadian Rhythm and Sleep Patterns"
 author: "Siena Bush"
 summary: "Many a student (or person) has thought \"Man, I stayed out late, I'm feeling tired, and I really want to sleep in tomorrow morning\" only to wake up at the usual 6 or 7 am as…"
-image: "8d209c3c6c01"
+image: "1311d08a2dfd"
 ---
 
 Many a student (or person) has thought "Man, I stayed out late, I'm feeling tired, and I really want to sleep in tomorrow morning" only to wake up at the usual 6 or 7 am as required by their school/work schedules. The dreaded circadian rhythm that often interrupts snoozing plans is a familiar phenomenon; understanding how it works and the importance of keeping a consistent sleep pattern can help you adjust to jet-lag and ultimately appreciate your body's natural clock.

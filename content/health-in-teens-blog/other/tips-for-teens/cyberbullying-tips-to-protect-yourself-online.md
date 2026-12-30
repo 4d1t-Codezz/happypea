@@ -3,7 +3,7 @@ type: "article"
 title: "Cyberbullying: Tips to Protect Yourself Online"
 author: "Siena Bush"
 summary: "The internet is a scary and vast place, and it can sometimes feel like threats are distant hunched-over, beer-bellied men from living in their mother's basements trying to…"
-image: "2c687f3c9905"
+image: "4d4efefb20a3"
 ---
 
 The internet is a scary and vast place, and it can sometimes feel like threats are distant hunched-over, beer-bellied men from living in their mother's basements trying to deflate your ego or steal your money and data. However, oftentimes the mental health threat comes from those close to us on our very own social media platforms. So what can we do to protect ourselves from the modern reality of cyberbullying?

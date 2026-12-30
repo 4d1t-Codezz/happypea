@@ -3,7 +3,7 @@ type: "article"
 title: "Fit for the Festivities: Ways to Stay Active Over the Holidays"
 author: "Siena Bush and Mahika Joshi"
 summary: "The holiday season is associated with festive cheer, delicious meals, and quality time spent with loved ones. However, it can also be a time when our activity levels plummet…"
-image: "ab69a99c2c67"
+image: "af72e7b2596d"
 ---
 
 The holiday season is associated with festive cheer, delicious meals, and quality time spent with loved ones. However, it can also be a time when our activity levels plummet, and our fitness routines become an afterthought. The good news is that staying active during the holidays is not only possible but can also add an extra layer of joy and vitality to the season. Let's explore practical tips on how to stay active over the holidays, to ensure that you maintain your well-being amidst the festivities.

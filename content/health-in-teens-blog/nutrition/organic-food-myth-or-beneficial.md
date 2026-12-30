@@ -3,7 +3,7 @@ type: "article"
 title: "Organic Food: Myth Or Beneficial?"
 author: "Mahika Joshi"
 summary: "Organic food has gained popularity in recent years, especially among families concerned about health and wellness. For teenagers, a group going through major physical and…"
-image: "f8c350c851fc"
+image: "0dbabd446bd1"
 ---
 
 Organic food has gained popularity in recent years, especially among families concerned about health and wellness. For teenagers, a group going through major physical and mental development, the question is important: Does organic food actually help, or is it just hype?

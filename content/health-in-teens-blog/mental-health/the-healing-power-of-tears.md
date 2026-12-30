@@ -3,7 +3,7 @@ type: "article"
 title: "The Healing Power of Tears"
 author: "Mahika Joshi"
 summary: "Tears are often seen as a sign of emotional vulnerability or distress, but they can actually be incredibly beneficial for your overall health and well-being. The tears we…"
-image: "7a7fedc95fd0"
+image: "46ceda385560"
 ---
 
 Tears are often seen as a sign of emotional vulnerability or distress, but they can actually be incredibly beneficial for your overall health and well-being. The tears we sometimes shed have a multitude of healing properties, both for our emotional state and our physical health.

@@ -3,7 +3,7 @@ type: "article"
 title: "The Power of Melatonin"
 author: "Mahika Joshi"
 summary: "Throughout the hustle of the life of a teenager, amidst academic pressures to social dynamics and digital distractions, sleep often takes a backseat. Yet, within the topic of…"
-image: "ccd4bec1eadb"
+image: "758b6b49255b"
 ---
 
 Throughout the hustle of the life of a teenager, amidst academic pressures to social dynamics and digital distractions, sleep often takes a backseat. Yet, within the topic of sleep regulation lies a tiny but important hormone called melatonin, whose significance for teenagers cannot be overstated. There are many ways in which melatonin is important for adolescents and effective ways to boost its production naturally.

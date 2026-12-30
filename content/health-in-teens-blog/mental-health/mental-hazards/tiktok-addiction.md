@@ -3,7 +3,7 @@ type: "article"
 title: "Tiktok Addiction"
 author: "Chloe Lewin"
 summary: "Tiktok has been a globally popular app since its launch in 2017. Tiktok addiction is becoming extremely common among teenagers. Since the app has an unlimited amount of…"
-image: "cea444cd91bd"
+image: "f2fd0065da06"
 ---
 
 Tiktok has been a globally popular app since its launch in 2017. Tiktok addiction is becoming extremely common among teenagers. Since the app has an unlimited amount of content and videos, it’s extremely easy to lose track of how much time you’ve been spending on the app. It’s extremely important to recognize the signs of addiction, and address them accordingly.

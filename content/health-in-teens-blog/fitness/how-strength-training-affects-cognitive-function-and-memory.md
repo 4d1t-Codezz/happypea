@@ -3,7 +3,7 @@ type: "article"
 title: "How Strength Training Affects Cognitive Function and Memory"
 author: "Jeswith Reddy Mekapati"
 summary: "Most people associate going to the gym with building muscle, increasing endurance, or increasing athletic performance. But studies are showing that lifting weights may do…"
-image: "0807d95957e9"
+image: "e341155dcba1"
 ---
 
 Most people associate going to the gym with building muscle, increasing endurance, or increasing athletic performance. But studies are showing that lifting weights may do much more than just sculpting your body-it can sharpen your mind too. Recently, strength training (lifting weights) has been linked to improved memory, faster learning, and even protection against cognitive decline associated with age. But how does lifting weights even remotely relate to these positive attributes?

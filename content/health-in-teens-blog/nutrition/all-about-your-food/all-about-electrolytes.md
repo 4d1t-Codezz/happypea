@@ -3,7 +3,7 @@ type: "article"
 title: "All About Electrolytes"
 author: "Chloe Lewin"
 summary: "Electrolytes are small but mighty compounds that are essential to maintaining our bodies in peak operating conditions. Electrolytes are necessary for many body functions…"
-image: "3fcd23978201"
+image: "a591d207abb1"
 ---
 
 Electrolytes are small but mighty compounds that are essential to maintaining our bodies in peak operating conditions. Electrolytes are necessary for many body functions, such as sustaining appropriate hydration, controlling neuron and muscle activity, and promoting general health and energy, while being frequently ignored.

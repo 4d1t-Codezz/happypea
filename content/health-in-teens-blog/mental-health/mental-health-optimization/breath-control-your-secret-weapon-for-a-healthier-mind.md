@@ -3,7 +3,7 @@ type: "article"
 title: "Breath Control: Your Secret Weapon for a Healthier Mind"
 author: "Mahika Joshi"
 summary: "Exercise is often hailed as a powerful tool for maintaining physical health, but its impact on mental health is just as significant. When combined with the consistent…"
-image: "dafde1c72033"
+image: "f96c526ceaaa"
 ---
 
 Exercise is often hailed as a powerful tool for maintaining physical health, but its impact on mental health is just as significant. When combined with the consistent practice of breath control, exercise becomes a potent solution for alleviating anxiety and cultivating mental well-being. Here, we will explore the relationship between breath control and exercise, revealing the profound benefits it offers to ease anxiety and promote mental health.

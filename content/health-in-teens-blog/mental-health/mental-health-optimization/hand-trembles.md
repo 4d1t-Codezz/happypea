@@ -3,7 +3,7 @@ type: "article"
 title: "Hand Trembles"
 author: "Chloe Lewin"
 summary: "When we feel anxious, our bodies automatically go into “fight-or-flight” mode, a survival mechanism that prepares us to respond to threats. This response is controlled by the…"
-image: "e96995a75f74"
+image: "f32451d34879"
 ---
 
 ### The Body’s Fight-or-Flight Response

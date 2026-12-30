@@ -3,7 +3,7 @@ type: "article"
 title: "Exercising Safely with an Injury: The Road to Recovery"
 author: "Mahika Joshi"
 summary: "Exercising with an injury can be a challenging endeavor, but it's not impossible. In fact, in many cases, it's beneficial for the recovery process. Properly managed exercises…"
-image: "5bfd2ae6f1ee"
+image: "d518eaf3f817"
 ---
 
 Exercising with an injury can be a challenging endeavor, but it's not impossible. In fact, in many cases, it's beneficial for the recovery process. Properly managed exercises can help maintain your overall fitness, prevent muscle atrophy, and promote healing. However, safety should be a top priority and there are ways to exercise safely even with an injury, ensuring you get back on your feet faster and stronger.

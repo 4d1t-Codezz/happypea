@@ -3,7 +3,7 @@ type: "article"
 title: "The Criterion of Calves"
 author: "Brooks Tucker"
 summary: "This blog will mainly focus on the calf muscle, what it is, and some exercises you can do to target it. Calves often cramp due to their common usage in daily activities such…"
-image: "80410a99e18f"
+image: "cab5f08f1c75"
 ---
 
 This blog will mainly focus on the calf muscle, what it is, and some exercises you can do to target it. Calves often cramp due to their common usage in daily activities such as walking. Frequent use makes the calves more prone to fatigue than practically any other muscle. Prioritizing calf strengthening exercises, stretching, and hydration can positively impact your overall performance and reduce risk of injury in daily activities.

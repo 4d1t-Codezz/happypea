@@ -3,7 +3,7 @@ type: "article"
 title: "Environmental Factors and Teen Health"
 author: "Mahika Joshi"
 summary: "The teenage years are a critical period of growth and development. However, numerous environmental factors can influence teens' health and well-being. From air and water…"
-image: "13b5fd20ab47"
+image: "675ca91ccff6"
 ---
 
 The teenage years are a critical period of growth and development. However, numerous environmental factors can influence teens' health and well-being. From air and water pollution to the social environments that teens are in, these factors can have effects on their physical health, mental health, and overall quality of life.

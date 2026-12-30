@@ -3,7 +3,7 @@ type: "article"
 title: "How Sleep Affects Teens"
 author: "Ariya Kamrani"
 summary: "Everybody knows the fact that teens need at least 8-10 hours every 24 hours to maintain optimal health and well-being. It is also very important for learning, better memory…"
-image: "4eb6198d2098"
+image: "36daae2b4688"
 ---
 
 Everybody knows the fact that teens need at least 8-10 hours every 24 hours to maintain optimal health and well-being. It is also very important for learning, better memory, emotional well being, physical, and mental development.

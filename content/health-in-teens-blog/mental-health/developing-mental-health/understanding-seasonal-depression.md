@@ -3,7 +3,7 @@ type: "article"
 title: "Understanding Seasonal Depression"
 author: "Mahika Joshi"
 summary: "Seasonal depression, also known as Seasonal Affective Disorder (SAD), affects many teens as the seasons change, particularly during the colder, darker months. While it’s…"
-image: "83423a3630aa"
+image: "8972e5a84af0"
 ---
 
 Seasonal depression, also known as Seasonal Affective Disorder (SAD), affects many teens as the seasons change, particularly during the colder, darker months. While it’s common to feel a bit down when winter rolls around, SAD is a more intense experience, characterized by persistent feelings of sadness and fatigue that can disrupt daily life.

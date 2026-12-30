@@ -3,7 +3,7 @@ type: "article"
 title: "Time Management - Realistically"
 author: "Siena Bush"
 summary: "Teenagers around the globe are notoriously challenged with time management, per adults' eyes, wasting away on social media. But there are ways to have your cake and eat it…"
-image: "f34a7ccd0735"
+image: "224bafb202b7"
 ---
 
 Teenagers around the globe are notoriously challenged with time management, per adults' eyes, wasting away on social media. But there are ways to have your cake and eat it too. Here are some tips for how to time manage realistically as a teenager in the 21st century.

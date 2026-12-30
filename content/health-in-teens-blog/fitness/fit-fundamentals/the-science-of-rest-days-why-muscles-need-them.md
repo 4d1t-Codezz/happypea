@@ -3,7 +3,7 @@ type: "article"
 title: "The Science of Rest Days: Why Muscles Need Them"
 author: "Kevin Hu"
 summary: "When it comes to achieving your fitness goals, whether it’s building strength, improving endurance, or enhancing overall health, rest days are just as important as your…"
-image: "19a7a74cb564"
+image: "8e908bce2696"
 ---
 
 When it comes to achieving your fitness goals, whether it’s building strength, improving endurance, or enhancing overall health, rest days are just as important as your workouts. While it may be tempting to push your body every single day, taking time to recover is essential for maximizing performance and avoiding setbacks.

@@ -3,7 +3,7 @@ type: "article"
 title: "The Basics of Triceps"
 author: "Brooks Tucker"
 summary: "Strong triceps may help body stability around the back and shoulders. This assists in increasing strength in the upper body and improving flexibility and endurance. The…"
-image: "d7890b80ec55"
+image: "c14f250161b0"
 ---
 
 Strong triceps may help body stability around the back and shoulders. This assists in increasing strength in the upper body and improving flexibility and endurance. The growth of the triceps brachii assists in the context of sports (especially sprinting).

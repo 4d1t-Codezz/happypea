@@ -3,7 +3,7 @@ type: "article"
 title: "Water: Liquid Gold"
 author: "Mahika Joshi"
 summary: "I’m sure that regardless of whatever issue we may have, the first thing we often hear is “you should drink more water!” But it is true, regardless of how naggy it might…"
-image: "a519c255164e"
+image: "01ae5a1e0fb5"
 ---
 
 I’m sure that regardless of whatever issue we may have, the first thing we often hear is “you should drink more water!” But it is true, regardless of how naggy it might sound. Water is not merely a thirst-quencher but a fundamental necessity for the biological processes within our bodies. Delving into the scientific realms, lets unravel the profound importance of drinking water and its impact on our health and well-being.

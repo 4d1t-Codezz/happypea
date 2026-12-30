@@ -3,7 +3,7 @@ type: "article"
 title: "Body Image"
 author: "Claire Browning"
 summary: "A lot of Teens struggle with their body image as teenage years are a time for change and development. This can be alarming, but having a bad body image is harmful and helpful…"
-image: "dc744179ca8a"
+image: "020a35c6890d"
 ---
 
 A lot of Teens struggle with their body image as teenage years are a time for change and development. This can be alarming, but having a bad body image is harmful and helpful to nobody. With social media showing us only the picture perfect ideal body types, it can be difficult to navigate your own body image without holding yourself to unrealistic beauty standards. We should all remember that beautiful people come in all shapes, sizes, colors, and forms.

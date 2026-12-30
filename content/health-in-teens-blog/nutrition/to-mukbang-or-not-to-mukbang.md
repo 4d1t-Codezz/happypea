@@ -3,7 +3,7 @@ type: "article"
 title: "To Mukbang or Not To Mukbang"
 author: "Chloe Lewin"
 summary: "A mukbang is a food ASMR video where people tend to eat an absurd amount of food in one sitting that is usually extremely messy. Mukbang's tend to be with food from fast food…"
-image: "ebf752e9bd3f"
+image: "a764e912cb82"
 ---
 
 A mukbang is a food ASMR video where people tend to eat an absurd amount of food in one sitting that is usually extremely messy. Mukbang's tend to be with food from fast food restaurants such as, tacobell, wingstop, canes, etc. The word “mukbang” is a korean word that means “eating show.” That essentially sums up what mukbangs are.

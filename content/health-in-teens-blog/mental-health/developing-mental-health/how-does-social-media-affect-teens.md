@@ -3,7 +3,7 @@ type: "article"
 title: "How Does Social Media Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Social media is on every device and platform today and with social media all people that use it can see what goes on in life. However, that is not the only use of social…"
-image: "b98899f3bcbb"
+image: "a2b77c39988a"
 ---
 
 Social media is on every device and platform today and with social media all people that use it can see what goes on in life. However, that is not the only use of social media, it can be used as a form of entertainment. It can be used to express yourself and your ideas. Social media can be used to make yourself and your ideas heard. However, there are not only good effects from social media. There are also bad effects caused by social media. In teenagers and even young adolescents. In this article I will talk about how growing up with social media can affect teenage development, the impact on them in general, how it affects mental health, and ways to regulate social media usages.

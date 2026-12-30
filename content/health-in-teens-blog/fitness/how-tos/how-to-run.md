@@ -3,7 +3,7 @@ type: "article"
 title: "How to Run"
 author: "Mahika Joshi"
 summary: "Running is a great way for us to stay active, boost our mood, and build a strong foundation for a healthy lifestyle. However, proper running form is crucial to prevent…"
-image: "814bea973e13"
+image: "c4e860b63c0a"
 ---
 
 Running is a great way for us to stay active, boost our mood, and build a strong foundation for a healthy lifestyle. However, proper running form is crucial to prevent injuries and maximize performance. In this blog, we'll explore some essential tips to help perfect our running form and enjoy the many benefits of this exhilarating activity.

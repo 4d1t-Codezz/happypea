@@ -3,7 +3,7 @@ type: "article"
 title: "Embracing Change"
 author: "Mahika Joshi"
 summary: "Change is a natural and inevitable part of life, especially during your teenage years. As you navigate through adolescence, you'll experience numerous transformations in your…"
-image: "e4dccb854419"
+image: "6847c717a3f8"
 ---
 
 Change is a natural and inevitable part of life, especially during your teenage years. As you navigate through adolescence, you'll experience numerous transformations in your mental and physical health, and that's completely **normal and okay.** It's crucial to view change with an open mind, and not as something to shrink away from, as every new experience in your life will teach you necessary lessons.

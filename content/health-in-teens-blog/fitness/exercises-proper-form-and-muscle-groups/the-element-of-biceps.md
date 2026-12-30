@@ -3,7 +3,7 @@ type: "article"
 title: "The Element of Biceps"
 author: "Brooks Tucker"
 summary: "The biceps muscle is one of the most commonly used muscles in our body. It helps us carry and move items, while also providing a chance of development to a much more…"
-image: "cc134e64d1db"
+image: "8072567f4d57"
 ---
 
 The biceps muscle is one of the most commonly used muscles in our body. It helps us carry and move items, while also providing a chance of development to a much more proficient physique. Joining in on workouts isolating the biceps will in turn help aid you in your path to upper arm strength, while variations such as the preacher curl and 21’s help reinforce these habits and differentiate the gym experience.

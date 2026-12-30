@@ -3,7 +3,7 @@ type: "article"
 title: "Substance Abuse"
 author: "Siena Bush"
 summary: "Substance abuse plagues teenage social groups around America. Here are the stats on tobacco, drugs, alcohol, and vapes."
-image: "b48eb76f7666"
+image: "ec0f1b1160c5"
 ---
 
 Substance abuse plagues teenage social groups around America. Here are the stats on tobacco, drugs, alcohol, and vapes.

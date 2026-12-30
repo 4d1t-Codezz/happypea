@@ -3,7 +3,7 @@ type: "article"
 title: "From Muscle Growth to Providing Energy: Why Protein is Important"
 author: "Shengze Lai"
 summary: "Proteins are the main component of your muscles, accounting for 80% of muscle mass. Your body is dependent on proteins and needs them in order to perform crucial processes to…"
-image: "2a2933e0cb1c"
+image: "ad7967164799"
 ---
 
 ## Why Protein Matters

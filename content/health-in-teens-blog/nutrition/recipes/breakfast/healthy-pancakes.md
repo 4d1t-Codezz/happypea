@@ -2,7 +2,7 @@
 type: "article"
 title: "Healthy Pancakes"
 author: "Arabella Vera"
-image: "9eb8f15aa568"
+image: "9b20593842d8"
 ---
 
 ## Ingredients

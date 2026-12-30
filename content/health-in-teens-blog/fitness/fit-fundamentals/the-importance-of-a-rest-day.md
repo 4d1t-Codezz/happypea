@@ -3,7 +3,7 @@ type: "article"
 title: "The Importance of a Rest Day"
 author: "Claire Browning"
 summary: "Rest days are beneficial for both physical wellbeing and mental wellbeing. When we work out, we create tiny tears in the muscles that heal and make us stronger. If we don’t…"
-image: "fa9da21fbc9f"
+image: "537fb9484a3f"
 ---
 
 Rest days are beneficial for both physical wellbeing and mental wellbeing. When we work out, we create tiny tears in the muscles that heal and make us stronger. If we don’t ever rest, we risk further injury, and the workout won’t be as beneficial. Resting replenishes glycogen stores, repairs tissue, and allows your body to adapt to the stress of exercise.

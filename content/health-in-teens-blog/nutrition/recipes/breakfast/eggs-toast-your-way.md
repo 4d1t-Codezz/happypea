@@ -3,7 +3,7 @@ type: "article"
 title: "Eggs & Toast: Your Way"
 author: "Siena Bush"
 summary: "This recipe is one of the most customizable available. Choose one (or more) of each ingredient section and prepare as desired."
-image: "462f8f031dd6"
+image: "0ee4e1ac1be2"
 ---
 
 serving size: 1

@@ -3,7 +3,7 @@ type: "article"
 title: "The Benefits of Social Exercise"
 author: "Mahika Joshi"
 summary: "Staying active is essential for a healthy lifestyle, but it can be hard to stay motivated when you’re solo. That’s where friends and group exercise come in! Exercising with…"
-image: "0f35b9f24f5d"
+image: "28bdb0289d80"
 ---
 
 Staying active is essential for a healthy lifestyle, but it can be hard to stay motivated when you’re solo. That’s where friends and group exercise come in! Exercising with friends makes the experience more enjoyable and offers several benefits to help you reach your fitness goals more effectively. Let's explore why physical activity is better with friends and suggest fun fitness challenges you can try together.

@@ -3,7 +3,7 @@ type: "article"
 title: "The Stigma Surrounding Teen Mental Health"
 author: "Mahika Joshi"
 summary: "Mental health has become a prominent topic of conversation in recent years, but the stigma surrounding it persists, particularly for teenagers. Adolescence is a critical…"
-image: "0afc2de8aaec"
+image: "b0a25465fd36"
 ---
 
 Mental health has become a prominent topic of conversation in recent years, but the stigma surrounding it persists, particularly for teenagers. Adolescence is a critical development period, filled with challenges and changes that can significantly impact mental well-being. Yet, many teens suffer in silence due to the stigma attached to mental health issues.

@@ -3,7 +3,7 @@ type: "article"
 title: "Aerobic Exercise: Cellular Respiration Explained"
 author: "Siena Bush"
 summary: "If you've ever taken a biology course, you may have heard of the process called \"cellular respiration\" in which your body produces energy. But how does it work? And how does…"
-image: "4b5eb7cc9d2b"
+image: "a28b7649d160"
 ---
 
 If you've ever taken a biology course, you may have heard of the process called "cellular respiration" in which your body produces energy. But how does it work? And how does understanding this improve my fitness goals?

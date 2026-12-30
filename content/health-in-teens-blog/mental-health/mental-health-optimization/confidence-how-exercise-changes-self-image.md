@@ -3,7 +3,7 @@ type: "article"
 title: "Confidence: How Exercise Changes Self-Image"
 author: "Siena Bush"
 summary: "Who wouldn't want to be described by these adjectives? Luckily, the barrier to entry is low: exercise! Regular and diversified movement makes you stronger, fitter, more…"
-image: "95c4d0aff58a"
+image: "46fde81fed95"
 ---
 
 ### *Strong. Fit. Capable. Powerful. Fast.*

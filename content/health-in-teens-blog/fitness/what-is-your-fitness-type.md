@@ -3,7 +3,7 @@ type: "article"
 title: "What is Your Fitness Type?"
 author: "Siena Bush"
 summary: "A fitness type corresponds to the type of exercise you most prefer to do."
-image: "aa25b01cf1e1"
+image: "36b45d4d42da"
 ---
 
 ## What is a fitness type?

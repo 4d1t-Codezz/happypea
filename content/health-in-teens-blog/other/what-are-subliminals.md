@@ -3,7 +3,7 @@ type: "article"
 title: "What are Subliminals?"
 author: "Mahika Joshi"
 summary: "In an age of self-improvement and manifestation, a concept that has gained considerable attention is \"subliminals.\" These audio or visual messages claim to reprogram the…"
-image: "2024365a8b00"
+image: "3c93415cb5e0"
 ---
 
 In an age of self-improvement and manifestation, a concept that has gained considerable attention is "subliminals." These audio or visual messages claim to reprogram the subconscious mind to bring about changes in thoughts, behaviors, and even physical attributes. But how valid are these claims? Is there any scientific foundation to the effectiveness of subliminals, or is it just another pseudoscience trend?

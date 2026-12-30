@@ -3,7 +3,7 @@ type: "article"
 title: "The Factor of Lats"
 author: "Brooks Tucker"
 summary: "This blog will mainly focus on the latissimus dorsi muscle, what it is, and some exercises you can do to target it. The lats, also known as the latissimus dorsi muscle, is a…"
-image: "804ad967ec12"
+image: "ef4625206eac"
 ---
 
 This blog will mainly focus on the latissimus dorsi muscle, what it is, and some exercises you can do to target it. The lats, also known as the latissimus dorsi muscle, is a broad, flat muscle that occupies most of the posterior trunk (excluding the trapezius muscle). The latissimus dorsi belongs to the superficial layer of the extrinsic back muscles, along with the levator scapulae, trapezius and rhomboid muscles. It functions to stabilize your back while your shoulders are moving - practically helping pull your body weight up.

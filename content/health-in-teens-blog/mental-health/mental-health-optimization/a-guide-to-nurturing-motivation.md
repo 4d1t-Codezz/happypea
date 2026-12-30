@@ -3,7 +3,7 @@ type: "article"
 title: "A Guide to Nurturing Motivation"
 author: "Mahika Joshi"
 summary: "Life comes with its unique set of challenges, and staying motivated can sometimes feel like an uphill battle. Whether it's academic pressures, social dynamics, or personal…"
-image: "1efa9422071d"
+image: "c58ac845f9a0"
 ---
 
 Life comes with its unique set of challenges, and staying motivated can sometimes feel like an uphill battle. Whether it's academic pressures, social dynamics, or personal goals, maintaining motivation is crucial for success. In this blog, we'll explore effective strategies for teens to stay motivated.
