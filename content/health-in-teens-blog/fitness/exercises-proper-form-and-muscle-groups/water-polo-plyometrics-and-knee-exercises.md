@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "Water Polo Plyometrics and Knee Exercises "
+title: "Water Polo Plyometrics and Knee Exercises"
 author: "Claire Browning"
 summary: "Whether you're a seasoned player or just diving into the sport, maintaining strong and agile knees is crucial for success in the pool. There is a wide range of dynamic…"
 image: "3a4cdf18514a"

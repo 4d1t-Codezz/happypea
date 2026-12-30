@@ -12,7 +12,7 @@ This blog will mainly focus on the pectoralis major as the pecs minor is more em
 
 The pecs, also known as the pectoralis, are a large fan-shaped muscle preceding the chest wall. It originates in two separate entities: the pectoralis major and the pectoralis minor. The pec major itself consists of its own two heads - both the sternocostal head and the clavicular. The sternocostal head primarily focuses on adduction and rotating the humerus internally, whereas its counterpart raises the arm forward. Despite these muscle heads being separate, it is often difficult to target one on its own. In fact, the idea of both incline and decline bench press to isolate parts of the pectoralis major has sparked large debate over the years. Incorporating a variety of exercises may still emphasize one head over the other.
 
-## Incline Bench Press - Requirement: Barbell or Dumbell, Adjustable Bench
+## Incline Bench Press - Requirement: Barbell or Dumbbell, Adjustable Bench
 
 The incline bench press is a variation of the bench press that targets the upper part of the pectoral muscles (the clavicular head). This variation involves a 30 or 45 degree incline. For further difficulty, using dumbbells will require more stability and single arm strength compared to its barbell version.
 
@@ -31,7 +31,7 @@ The incline bench press is a great way to promote endurance and the strengthenin
 
 Unlike many chest exercises which demand pressing movements, chest fly variations help differ from the commonly known motion. Chest fly (such as the incline dumbbell fly use) adduction to challenge the chest, which means the muscles work to bring the arms into the chest rather than push them away.
 
-### To perform  the incline dumbbell fly - follow these steps
+### To perform the incline dumbbell fly - follow these steps
 
 - Pick up the dumbbells off the floor in a way where your palms are facing in. Position the ends of the dumbbells near your hips, and sit down on an incline bench.
 - To get into position, lay back and keep the weights close to your chest. Once you are in position, take a deep breath, then press the dumbbells to lockout at the top.

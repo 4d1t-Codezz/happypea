@@ -186,7 +186,7 @@ This initiative aims to highlight the significant benefits of outdoor activities
 
 ![](/img/ea9dd7e1aa33.webp)
 
-## PEA presents New Series ft. Teen Ambassadors from around the World.
+## PEA presents New Series ft. Teen Ambassadors from around the World
 
 {{button /educational-videos/how-world-events-affect-teen-mental-health Watch videos from this series}}
 

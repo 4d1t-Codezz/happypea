@@ -28,6 +28,6 @@ Rest days can also lead to better sleep. Usually, exercise helps people sleep, b
 
 ![](/img/3277825b5ff2.webp)
 
-## Food Absorbtion
+## Food Absorption
 
 Rest days can also help you absorb nutrients from food, facilitating muscle repair and growth.

@@ -31,7 +31,7 @@ ABOUT THALIE: Hello! I’m Thalie, the chapter leader for the Memorial chapter a
 
 ![](/img/f351324ed242.webp)
 
-## T. H. ROGERS CHAPTER
+## T.H. ROGERS CHAPTER
 
 Houston, TX
 

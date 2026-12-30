@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "\"Put it all on Black\""
+title: "Put It All on Black"
 author: "Shengze Lai"
 summary: "If you’ve been on tiktok or instagram within the past few months, you might’ve seen a video similar to these:"
 image: "0af74d4567f9"

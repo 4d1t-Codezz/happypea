@@ -8,7 +8,7 @@ email: "pea.memorialchapter@gmail.com"
 instagram: "pea.longislandchapter"
 badge: "8320e82a7fc3"
 portraits: ["86b03644aab1"]
-events: [{"title": "Long Island PEA Event Volleyball", "when": "May 16th, 2025 5-7 pm @ Centereach Pools, Cetereach", "text": "", "photos": ["58df4c20f022"]}, {"title": "Soccer Event", "when": "April 12th 1-3 pm @ Staff Sergeant James D. Memorial Park", "text": "", "photos": ["115e79da2ee7", "ff3dd160b812", "8c18eee74567", "19f4b9beddcf", "70ee4d6af20b"]}, {"title": "PEA Nature Walk", "when": "March 15th, 2025 1-3 pm @ Avalon Nature Preserve", "text": "", "photos": ["68ff72f9674a", "285607277da7", "bcf684f7a7fd", "80b1d06dfdce", "0cb02cb126db", "9e7f85e5631c"]}]
+events: [{"title": "Long Island PEA Event Volleyball", "when": "May 16th, 2025 5-7 pm @ Centereach Pools, Centereach", "text": "", "photos": ["58df4c20f022"]}, {"title": "Soccer Event", "when": "April 12th, 2025 1-3 pm @ Staff Sergeant James D. Memorial Park", "text": "", "photos": ["115e79da2ee7", "ff3dd160b812", "8c18eee74567", "19f4b9beddcf", "70ee4d6af20b"]}, {"title": "PEA Nature Walk", "when": "March 15th, 2025 1-3 pm @ Avalon Nature Preserve", "text": "", "photos": ["68ff72f9674a", "285607277da7", "bcf684f7a7fd", "80b1d06dfdce", "0cb02cb126db", "9e7f85e5631c"]}]
 ---
 
 ## Who runs it

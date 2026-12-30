@@ -15,7 +15,7 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 ## Things you'll change most
 
-**Announce the next event.** In `content/site.json`, change `"nextEvent": null` to the lines below. A strip appears on the home page and goes away by itself after the date.
+**Announce the next event.** In `content/site.json`, change `"nextEvent": null` to the lines below. A strip appears on the home page and a ticket at the top of the Events page. Both go away by themselves after the date.
 
 ```
 "nextEvent": { "title": "Sunset yoga", "date": "2027-01-16", "time": "5 to 6 pm", "place": "Evelyn's Park", "link": "https://..." }
@@ -27,7 +27,15 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 **Add a chapter event.** In `content/chapters/<chapter>.md`, add an entry at the start of `events`. Include the year in `when`. It also shows up on the Events page.
 
-**Team, prices, sponsors, press, links, the pea picker.** All in `content/site.json`.
+**Team, prices, sponsors, press, links.** All in `content/site.json`.
+
+**The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shows three at a time and deals out the next three on every pick, so add as many as you like (keep it a multiple of three). The faces are drawn in `art.mjs`.
+
+**Photos on the landing page and at the top of Events.** `homePhotos` and `eventCollage` in `content/site.json`. Each one has to be a photo from an event, because its caption comes from there. A chapter's tile uses its newest event photo; add `cover: "PHOTO_ID"` to the chapter's file to choose another.
+
+## Capitalization
+
+Titles, headings, menu items and buttons use Title Case, and times look like `6–7:30 PM`. The site applies this by itself (`text.mjs`), so type headings however you like. If it gets an abbreviation wrong, add the word to `FIXED` in that file. `npm run check` reports anything that doesn't match.
 
 ## Special lines you can use in a page
 
@@ -41,6 +49,8 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 ## Where things are
 
 - `content/` text and data, `assets/` photos and fonts
-- `build.mjs` page layouts, `src/styles.css` the look, `src/main.js` search, quiz, pea picker, photo viewer
+- `build.mjs` page layouts, `src/styles.css` the look, `src/main.js` menu, search, quiz, pea picker, photo viewer
+- `art.mjs` and `src/art.css` the drawings (peas, pod, cassette, doodles) and how they move
+- `text.mjs` capitalization and time rules, tested by `npm test`
 - `check.mjs` the checker, `content/old-urls.json` every address from the Google Sites version
 - `content/photo-credits.json` where the added article photos came from

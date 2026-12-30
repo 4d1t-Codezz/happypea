@@ -8,7 +8,7 @@ image: "80f0aac638e4"
 
 What if I told you it took just 10 minutes a day to boost your mood, develop healthy habits, and squeeze in a good workout? Mixing-and-matching the following ten 10-min workouts can be a game changer for busy teens juggling academics, extracurriculars, and personal commitments.
 
-## 10 minutes of...running
+## 10 minutes of running
 
 A study conducted in Japan investigated the mental health and cognitive functioning benefits of just 10 minutes of jogging each day. Professor Hideaki Soya states that “the results surprised \[them\], in that 10 minutes of moderate running enhances **not only executive function** but also **pleasant mood** coinciding with bilateral prefrontal activation.”
 
@@ -17,7 +17,7 @@ Steps:
 1. Acquire appropriate dress (shorts, shirt, shoes, etc.)
 2. Go to indoor treadmill or outside on flat ground (concrete sidewalk, grass, outdoor track, etc.)
 
-## 10 minutes of...yoga
+## 10 minutes of yoga
 
 Yoga and stretching are a great way to start or end your day, releasing energy and cramps accumulated from sleep or from throughout the day. Additionally, flexibility and mobility are crucial for injury prevention!
 
@@ -31,7 +31,7 @@ Steps:
 
 {{youtube SvPKFsCiMsw}}
 
-## 10 minutes of...bodyweight exercise
+## 10 minutes of bodyweight exercise
 
 Bodyweight exercises are a powerful and accessible way to build strength, improve balance, and boost overall fitness with no equipment needed. They're especially important for teens because they promote body awareness, reduce injury risk, and can be done anywhere, making it easier to stay active consistently. Plus, movements like squats, push-ups, and planks engage multiple muscle groups and support long-term physical and mental health.
 
@@ -61,7 +61,7 @@ Steps:
 
 {{imglink 90e59a75389a https://counseling.northwestern.edu/blog/self-care-solutions-your-10-minute-anywhere-workout/}}
 
-## 10 minutes of...pilates
+## 10 minutes of pilates
 
 Pilates is similar to yoga, but is notoriously more core-focused and can get very difficult as one's abilities improve. Taking care of the core is crucial for balance and a strong core can improve performance ability in other exercises such as running, cycling, or weight-lifting.
 
@@ -75,7 +75,7 @@ Steps:
 
 {{youtube VzNJETRQ_XI}}
 
-## 10 minutes of...HIIT
+## 10 minutes of HIIT
 
 High Intensity Interval Training (HIIT) is a great way to improve the cardiovascular system via alternating bursts of intense repeating heart-rate-raising exercises and rest periods. As you get better, you can decrease the rest periods between exercise intervals.
 
@@ -111,7 +111,7 @@ Quadricep stretch, hamstring stretch, standing calf stretch, cobra stretch
 
 {{imglink 80f0aac638e4 https://www.puregym.com/blog/the-best-workout-plans-for-teenagers/}}
 
-## 10 minutes of...dance workout
+## 10 minutes of dance workout
 
 Dance workouts are a super fun way to listen to good music and move in a less-intimidating environment - easily in your own bedroom, living room, or backyard!
 
@@ -125,7 +125,7 @@ Steps:
 
 {{youtube XjoiEhJ4cJo}}
 
-## 10 minutes of...low-impact cardio
+## 10 minutes of low-impact cardio
 
 For days with less energy or willingness to get a full sweat out, low-impact cardio is a great alternative. Also, it is designed for people with less mobility or who are unable to jump on their floor.
 
@@ -139,7 +139,7 @@ Steps:
 
 {{youtube tYyNM9pmOlA}}
 
-## 10 minutes of...a pyramid workout
+## 10 minutes of a pyramid workout
 
 A pyramid workout is when you start small and increase the reps/durations per exercise as you continue. This makes it increasingly more difficult and exciting! If you prefer to start out strong and decrease, you can also start from the bottom and work your way up.
 
@@ -173,7 +173,7 @@ Squat jumps - 100 reps
 
 {{imglink 695535c6cae2 https://youaligned.com/lifestyle/total-body-pyramid-workout/}}
 
-## 10 minutes of...at-home leg workout
+## 10 minutes of at-home leg workout
 
 As hated as "leg day" often is, the legs do hold the largest muscles in the body and are necessary for everything - walking, sitting, dancing, etc. So, be sure to incorporate these quick leg workouts to round-out your routine.
 
@@ -187,7 +187,7 @@ Steps:
 
 {{youtube N5PN7G06pKg}}
 
-## 10 minutes of...walking
+## 10 minutes of walking
 
 Walking is *amazing* low-intensity exercise that reaps **all the same benefits** as running when the same distance is completed. So, follow the two very simple steps below, put on your favorite playlist, podcast, or Netflix episode, and get walking!
 

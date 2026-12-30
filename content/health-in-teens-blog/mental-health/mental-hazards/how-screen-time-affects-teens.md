@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Screen Time Affects Teens "
+title: "How Screen Time Affects Teens"
 author: "Ariya Kamrani"
 summary: "With an entire youth population that was born with phones, iPad and other technologies, screen time has a big impact on the development of the child. In this article I will…"
 image: "ca22b9878b88"

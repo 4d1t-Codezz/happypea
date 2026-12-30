@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "OCD: Understanding the Struggles Beyond the Rituals "
+title: "OCD: Understanding the Struggles Beyond the Rituals"
 author: "Bardya Saffari"
 summary: "“She’s washing her hands for the third time.” “He keeps flicking the lights on and off five times because it ‘feels right’.” These comments are a critical example of how…"
 image: "daa79c222db2"

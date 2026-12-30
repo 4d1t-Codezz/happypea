@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "The Ups and Downs of Eating Gluten Free "
+title: "The Ups and Downs of Eating Gluten Free"
 author: "Yazen Almashhadani"
 summary: "Welcome to our blog! So today I wanted to chime in on another topic that has is commonly being discussed, the gluten free diet. As more and more people turn to gluten-free…"
 image: "43fed9e1fabb"

@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "2nd Place-ANNIE ZHOU-Hiding in the Shadows: Obsessive Compulsive Disorder"
+title: "2nd Place: Hiding in the Shadows: Obsessive Compulsive Disorder by Annie Zhou"
 summary: "No one is there, and yet I feel a presence lurking beside me. In this pitch-black room surrounded only by a flurry of quick-paced thoughts and murmured fears- someone…"
 image: "3d4331ec804c"
 ---

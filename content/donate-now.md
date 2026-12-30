@@ -15,4 +15,4 @@ Every donation is appreciated.
 
 You can also donate on Candid using the link below.
 
-{{button https://www.guidestar.org/profile/shared/996e505f-726d-46a5-8a5a-f157ed545863 Check us out on Candid Gudiestar!}}
+{{button https://www.guidestar.org/profile/shared/996e505f-726d-46a5-8a5a-f157ed545863 Check us out on Candid Guidestar!}}

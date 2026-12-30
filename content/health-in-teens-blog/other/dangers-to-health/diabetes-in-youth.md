@@ -22,7 +22,7 @@ Researchers have estimated that there are about 350,000 Americans under the age 
 
 Type 2 diabetes is caused by obesity. A family history of type 2 diabetes can increase your chances of getting it, but it is not dependent on it. Type 2 can be prevented with a healthy lifestyle and diet. However, type 1 diabetes is caused by an autoimmune reaction and is unfortunately not preventable.
 
-### Symptoms of Diabets
+### Symptoms of Diabetes
 
 - Urinating often
 - Feeling very thirsty

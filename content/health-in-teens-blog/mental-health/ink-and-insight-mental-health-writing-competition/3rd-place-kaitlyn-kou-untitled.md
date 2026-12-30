@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "3rd Place-KAITLYN KOU-Untitled"
+title: "3rd Place: Untitled by Kaitlyn Kou"
 summary: "Not focused on the flashing iPad screen with a number counting game. Not focused on the little boy thrashing a fit about taking off his pajamas for picture day. Not focused…"
 image: "477c028529fd"
 ---

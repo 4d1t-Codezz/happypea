@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Does Peer Pressure Affect Teens Negatively"
+title: "How Does Peer Pressure Affect Teens Negatively?"
 author: "Ariya Kamrani"
 summary: "Peer pressure can have a significant impact on the mental health of a Teenager and can affect all aspects of their life. It can indirectly affect the everyday life of any…"
 image: "aebba8c2d5c0"

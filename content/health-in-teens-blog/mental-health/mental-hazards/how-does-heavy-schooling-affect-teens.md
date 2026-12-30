@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Does Heavy Schooling Affect Teens"
+title: "How Does Heavy Schooling Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Teenagers often complain about school and parents often brush it off, but what about when it gets serious. Heavy schooling can affect teens in many ways physically and…"
 image: "8c3f19c56c0f"

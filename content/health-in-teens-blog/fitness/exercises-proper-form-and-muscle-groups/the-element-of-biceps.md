@@ -14,7 +14,7 @@ The biceps, also known as the biceps brachii, is one of four muscles that make u
 
 Big arm muscles are more or less the most ideal muscles of them all. Their benefits range from healthy elbow flexion, physique, to carrying luggage through the airport. There are countless exercises that target each biceps head and reap massive rewards.
 
-## Biceps Curls & 21's - Requirement: Barbell or Dumbell
+## Biceps Curls & 21's - Requirement: Barbell or Dumbbell
 
 Biceps 21’s are a modified version of biceps curl that breaks the set into three ranges of motions. In order to perform biceps 21’s, you’ll need to know how exactly to perform a proper bicep curl.
 
@@ -55,7 +55,7 @@ Preacher curls are a variation of biceps curls in which a slanted platform creat
 
 This exercise is beneficial because it avoids the process of accommodation through other muscles. Instead of getting help through other parts of the body, preacher curls isolate the biceps and force the full usage and force of the biceps brachii resulting in growth.
 
-## Harmmer Curl - Requirement: Dumbbell
+## Hammer Curl - Requirement: Dumbbell
 
 A hammer curl is another variation of the bicep curl. Instead of isolating the biceps, this curl provides development to both the lower arm and upper arm.
 

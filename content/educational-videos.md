@@ -265,7 +265,7 @@ Choose your adventure: how do you make decisions throughout the day?
 
 {{post fba5016d935c https://www.instagram.com/reel/DEqqYlVtLG2/}}
 
-[The Benefis of Having Enough Protein in Your Diet](/health-in-teens-blog/nutrition/the-benefis-of-having-enough-protein-in-your-diet)
+[The Benefits of Having Enough Protein in Your Diet](/health-in-teens-blog/nutrition/the-benefis-of-having-enough-protein-in-your-diet)
 
 [Body Image](/health-in-teens-blog/mental-health/body-image)
 
@@ -313,7 +313,7 @@ Part 2 of the Path to Joy [Watch Full Video on YouTube](https://www.youtube.com/
 
 Part 3 of the Path to Joy [Watch Full Video on YouTube](https://www.youtube.com/watch?v=quvmKOdn_LM)
 
-[The Benefis of Having Enough Protein in Your Diet](/health-in-teens-blog/nutrition/the-benefis-of-having-enough-protein-in-your-diet)
+[The Benefits of Having Enough Protein in Your Diet](/health-in-teens-blog/nutrition/the-benefis-of-having-enough-protein-in-your-diet)
 
 {{post ece2ee6f2a12 https://www.instagram.com/reel/DOerA1ijnSW/}}
 

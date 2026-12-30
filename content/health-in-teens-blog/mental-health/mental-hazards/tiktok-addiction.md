@@ -12,7 +12,7 @@ Tiktok has been a globally popular app since its launch in 2017. Tiktok addictio
 
 ![](/img/cea444cd91bd.webp)
 
-## What is a Tiktok Addiction
+## What is a Tiktok Addiction?
 
 Some people can develop a tik tok addiction because they feel as if it’s a necessity for social interactions or entertainment. It can also develop in different ways such as, feeling overwhelmed by the amount of videos, constantly checking tik tok notifications, and spending too much time on the app. It’s even a possibility for people that struggle with a tik tok addiction can experience anxiety when not spending time on the app, and could even struggle with not being able to focus on other tasks. This addiction can also lead to different other mental health issues.
 

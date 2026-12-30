@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Does Getting the Right Amount of Sleep Affect Teens"
+title: "How Does Getting the Right Amount of Sleep Affect Teens?"
 author: "Ariya Kamrani"
 summary: "The brain is still developing in the body till your mid 20s, including your teenage years. Getting the right amount of sleep has many benefits during your entire life, but it…"
 image: "74d2f84c6ad0"

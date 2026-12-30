@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Does a Safe Environment Affect Teens"
+title: "How Does a Safe Environment Affect Teens?"
 author: "Ariya Kamrani"
 summary: "A safe living space is extremely important to the development and the mental health of a teenager. Healthy living spaces can affect teens in so many ways and not just their…"
 image: "9397a88a8132"

@@ -16,7 +16,7 @@ The calves, also known as the triceps surae muscle, are composed of two very dis
 
 The single leg calf raise is a variation of the calf raise that emphasizes more tension to each leg than before. This exercise further challenges ankle stability and balance, involving movement targeted on developing and maintaining growth for the gastrocnemius muscle.
 
-### To perform a  single calf leg raise, you’ll want to begin with
+### To perform a single calf leg raise, you’ll want to begin with
 
 - Hold a dumbbell in your right hand by your side and place the ball of your right foot on a raised surface.
 - Cross your left ankle behind your right, hold onto the bench with your left hand for balance, and lower your right heel toward the floor.

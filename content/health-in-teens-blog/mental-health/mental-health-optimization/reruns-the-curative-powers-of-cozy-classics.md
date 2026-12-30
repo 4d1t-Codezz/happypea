@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "Reruns: The Curative Powers of Cozy Classics "
+title: "Reruns: The Curative Powers of Cozy Classics"
 author: "Bardya Saffari"
 summary: "Modern Family, Ferris Bueller’s Day Off, How to Lose a Guy in Ten Days and even Grey’s Anatomy - these films and TV shows are just a few of thousands that have brought…"
 image: "9a5a6131692a"

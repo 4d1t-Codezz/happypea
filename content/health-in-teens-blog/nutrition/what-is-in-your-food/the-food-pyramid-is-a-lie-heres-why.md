@@ -36,7 +36,7 @@ Next up… this is going to be a big one. First off, some points to the pyramid-
 
 Lastly, the very top. You would expect this to be the least controversial section, but somehow they even messed up something as simple as this. The reason behind this lies in its universal condemnation of fats, which is just bad dietary advice. While the word has a negative connotation, fats don’t actually make you fat; while some, like butter, are bad for you, many unsaturated fats (usually liquids) actually provide valuable functions to the body, making the act of shunning them more harmful than helpful. So really, this whole pyramid is just a trainwreck from start to finish.
 
-## Surely the fixed this right?
+## Surely they fixed this, right?
 
 Are you kidding? Of course they didn’t. They chose to make it worse, obviously.
 

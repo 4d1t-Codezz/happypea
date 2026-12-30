@@ -72,7 +72,7 @@ It was a VI**Pea.**
 
 She was a wanna-**pea.**
 
-## 16. Did you hear about pea that changed careers?
+## 16. Did you hear about the pea that changed careers?
 
 He went into a different field!
 

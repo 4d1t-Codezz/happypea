@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Positive Coaching Shapes Athletes Mental Health and Well-being"
+title: "How Positive Coaching Shapes Athletes' Mental Health and Well-being"
 author: "Chloe Lewin"
 summary: "Coaches play a huge role in an athlete’s overall experience, and when their approach is supportive and understanding, it can make all the difference. But, when coaches…"
 image: "e85f38efd687"

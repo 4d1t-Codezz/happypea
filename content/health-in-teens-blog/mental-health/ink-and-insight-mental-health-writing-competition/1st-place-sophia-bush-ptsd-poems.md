@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "1st Place-SOPHIA BUSH-PTSD Poems"
+title: "1st Place: PTSD Poems by Sophia Bush"
 image: "74ae28266ee5"
 ---
 

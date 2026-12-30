@@ -19,27 +19,33 @@
   },
   "nextEvent": null,
   "homePhotos": ["a062e7133757", "3e1f32e8bb96", "9f85246256d4", "6386da1d8097", "37c4cf9677b8", "a07c7daf1f4c"],
+  "eventCollage": ["a062e7133757", "3e1f32e8bb96", "9f85246256d4", "00164211d263", "3a7ed6e95807", "f555fbe356fa"],
   "moods": [
     {
       "id": "happy", "name": "Happy",
-      "line": "Good day? Share it with somebody. These are about keeping it going.",
-      "reads": ["/health-in-teens-blog/mental-health/the-power-of-gratitude", "/health-in-teens-blog/fitness/the-benefits-of-social-exercise", "/health-in-teens-blog/fitness/fit-for-the-festivities-ways-to-stay-active-over-the-holidays"]
+      "line": "Good day? Hang on to it, and share it with somebody. These are good ones to read with a friend.",
+      "reads": ["/health-in-teens-blog/mental-health/the-power-of-gratitude", "/health-in-teens-blog/fitness/the-joyful-journey-of-laughing-yoga", "/health-in-teens-blog/other/tips-for-teens/mastering-the-art-of-field-day-victory-techniques-to-conquer-every-game", "/health-in-teens-blog/fitness/the-benefits-of-social-exercise", "/health-in-teens-blog/other/the-science-of-becoming-a-better-listener", "/health-in-teens-blog/mental-health/mental-health-optimization/the-missing-piece-how-puzzles-impact-adolescent-cognitive-behavior", "/health-in-teens-blog/fitness/how-tos/how-to-run", "/health-in-teens-blog/other/the-benefits-of/minimize-so-you-can-maximize", "/health-in-teens-blog/mental-health/mental-health-optimization/a-guide-to-nurturing-motivation"]
     },
     {
-      "id": "pleased", "name": "Pleased",
-      "line": "Calm is worth protecting. Here are some slow ones for a quiet evening.",
-      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/the-art-of-journaling-writing-your-way-to-clarity", "/health-in-teens-blog/mental-health/mental-health-optimization/reruns-the-curative-powers-of-cozy-classics", "/health-in-teens-blog/other/the-benefits-of/minimize-so-you-can-maximize"]
+      "id": "stressed", "name": "Stressed",
+      "line": "Too much due and not enough hours? We know that week. Pick one small thing from here and start there.",
+      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/how-to-manage-anxiety-before-exams", "/health-in-teens-blog/mental-health/mental-health-optimization/take-breaks", "/health-in-teens-blog/mental-health/mental-health-optimization/breath-control-your-secret-weapon-for-a-healthier-mind", "/health-in-teens-blog/other/tips-for-teens/time-management-realistically", "/health-in-teens-blog/mental-health/mental-health-optimization/navigating-the-school-stress-maze", "/health-in-teens-blog/fitness/exercises-proper-form-and-muscle-groups/ten-10-min-workouts-that-actually-boost-mental-health", "/health-in-teens-blog/mental-health/mental-health-optimization/the-art-of-journaling-writing-your-way-to-clarity", "/health-in-teens-blog/mental-health/mental-health-optimization/stress-management-for-teens", "/health-in-teens-blog/mental-health/mental-health-optimization/hand-trembles"]
     },
     {
-      "id": "blushing", "name": "Blushing",
-      "line": "Feeling a bit self-conscious? Our writers have been there too.",
-      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/confidence-how-exercise-changes-self-image", "/health-in-teens-blog/mental-health/mental-health-optimization/be-kind-to-yourself", "/health-in-teens-blog/mental-health/mental-hazards/comparison-is-the-thief-of-joy"]
+      "id": "tired", "name": "Tired",
+      "line": "You probably need a break more than another article. If you have a few minutes first, these are easy ones about resting.",
+      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/take-breaks", "/health-in-teens-blog/other/hot-showers-vs-cold-showers-which-one-is-better-for-you", "/health-in-teens-blog/other/the-circadian-rhythm-and-sleep-patterns", "/health-in-teens-blog/fitness/fit-fundamentals/the-importance-of-a-rest-day", "/health-in-teens-blog/mental-health/mental-health-optimization/reruns-the-curative-powers-of-cozy-classics", "/health-in-teens-blog/other/the-benefits-of/mental-benefits-of-asmr", "/health-in-teens-blog/mental-health/mental-health-optimization/5-self-care-routines-you-can-do-in-10-minutes-or-less", "/health-in-teens-blog/fitness/exercises-proper-form-and-muscle-groups/the-importance-of-stretching", "/health-in-teens-blog/fitness/fit-fundamentals/the-science-of-rest-days-why-muscles-need-them"]
     },
     {
-      "id": "grumpy", "name": "Grumpy",
-      "line": "Rough day. Start with one of these, or find someone to talk to.",
-      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/breath-control-your-secret-weapon-for-a-healthier-mind", "/health-in-teens-blog/mental-health/mental-health-optimization/navigating-the-school-stress-maze", "/health-in-teens-blog/mental-health/the-healing-power-of-tears"],
+      "id": "sad", "name": "Sad",
+      "line": "Some days are just heavy, and you don't have to cheer up for anybody. Read something gentle, or text a person you like.",
+      "reads": ["/health-in-teens-blog/mental-health/the-healing-power-of-tears", "/health-in-teens-blog/mental-health/mental-health-optimization/reruns-the-curative-powers-of-cozy-classics", "/health-in-teens-blog/mental-health/mental-health-optimization/be-kind-to-yourself", "/health-in-teens-blog/mental-health/mental-health-optimization/how-animals-help-mental-emotional-health", "/health-in-teens-blog/mental-health/mental-health-optimization/sad-musics-effects-on-mental-health", "/health-in-teens-blog/mental-health/mental-health-optimization/5-self-care-routines-you-can-do-in-10-minutes-or-less", "/health-in-teens-blog/mental-health/mental-health-optimization/the-art-of-journaling-writing-your-way-to-clarity", "/health-in-teens-blog/mental-health/embracing-change", "/health-in-teens-blog/fitness/the-joyful-journey-of-laughing-yoga"],
       "crisis": true
+    },
+    {
+      "id": "angry", "name": "Angry",
+      "line": "It's okay to be mad. Take a minute before you hit send, and maybe go for a walk with one of these.",
+      "reads": ["/health-in-teens-blog/mental-health/mental-health-optimization/exercise-the-path-to-inner-calm", "/health-in-teens-blog/other/tips-for-teens/5-ways-to-deal-with-friendship-drama-without-losing-yourself", "/health-in-teens-blog/mental-health/mental-health-optimization/breath-control-your-secret-weapon-for-a-healthier-mind", "/health-in-teens-blog/fitness/exercises-proper-form-and-muscle-groups/ten-10-min-workouts-that-actually-boost-mental-health", "/health-in-teens-blog/mental-health/mental-hazards/how-to-deal-with-toxic-friendships-without-the-drama", "/health-in-teens-blog/mental-health/an-overview-on-nonchalantness", "/health-in-teens-blog/other/the-science-of-becoming-a-better-listener", "/health-in-teens-blog/mental-health/mental-health-optimization/what-was-vs-what-can-be", "/health-in-teens-blog/mental-health/mental-health-optimization/stress-management-for-teens"]
     }
   ],
   "founders": [

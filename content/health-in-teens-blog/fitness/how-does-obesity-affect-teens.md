@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Does Obesity Affect Teens"
+title: "How Does Obesity Affect Teens?"
 author: "Ariya Kamrani"
 summary: "Teenage years are vital to the rest of one’s life, it being how you start your young adult life. At this point, it is important to stay healthy, mentally and physically. Most…"
 image: "c5201ec9fa08"

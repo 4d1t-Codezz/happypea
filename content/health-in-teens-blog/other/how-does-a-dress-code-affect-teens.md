@@ -14,7 +14,7 @@ School dress codes are enforced by 20% of the nations of schools and these enfor
 
 ![](/img/7a6211f07734.webp)
 
-### How Do Dress Codes Affect Students Behavior?
+### How Do Dress Codes Affect Students' Behavior?
 
 School dress codes can affect teens on a phycological level by affecting their behavior and the way they see themselves and others. When being stuck to a dress code it can affect socialization in the future. Dress codes can cause students to feel less safe and cause them to act less social. They feel less comfortable, and it can impact not only their behavior but also their ability to learn as well if they were comfortable. Another aspect of the dress code that affects the comfort of students is the inequality of the dress code strictness on different students and distinct types of clothing that each gender prefers.
 

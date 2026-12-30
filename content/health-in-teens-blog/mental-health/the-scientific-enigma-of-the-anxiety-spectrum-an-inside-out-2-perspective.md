@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: " The Scientific Enigma of the Anxiety Spectrum: An Inside Out 2 Perspective"
+title: "The Scientific Enigma of the Anxiety Spectrum: An Inside Out 2 Perspective"
 author: "Asiya"
 summary: "Anxiety is often perceived as a source of fear, a villain even, lurking in the shadows of our minds due to its association with discomfort, uncertainty, and vulnerability.…"
 image: "feb95ba2484b"

@@ -6,6 +6,7 @@ leaders: "Sailee Kalatrakkal, Madhumita Nimmagadda, and Abhiram Nimmagadda"
 place: "Houston, TX"
 email: "pea.throgerschapter@gmail.com"
 instagram: "pea.throgerschapter"
+cover: "00fee2b5f1e8"
 badge: "f351324ed242"
 portraits: ["295bf7f83c04", "41c9b9f87da8"]
 events: [{"title": "Badminton", "when": "February 22, 2026 4 - 6 pm @ ROE Spark Park, 2008 Kirby Dr., Houston, Texas 77019", "text": "", "photos": ["9528a7b30fe6", "ce49cb23a58f", "6cf60004c168", "99daa172277e", "5fe92faf89b6", "68c5f612d2ff"]}, {"title": "Sunset Run", "when": "November 30, 2025 4 - 6 pm @ ROE Spark Park, 2008 Kirby Dr., Houston, Texas 77019", "text": "", "photos": ["9afea35d9954", "00fee2b5f1e8", "5ce17490f488", "8e50fc18169d", "0733591ffb53", "93c4c5877125"]}]

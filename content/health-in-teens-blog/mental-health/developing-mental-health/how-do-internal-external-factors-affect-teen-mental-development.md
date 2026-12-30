@@ -1,6 +1,6 @@
 ---
 type: "article"
-title: "How Do Internal & External Factors Affect Teen Mental Development"
+title: "How Do Internal & External Factors Affect Teen Mental Development?"
 author: "Ariya Kamrani"
 summary: "There are so many factors that affect the mental development of teens. There are both internal and external factors that will affect a teen’s mental health development. I…"
 image: "22ca49dfdc1c"

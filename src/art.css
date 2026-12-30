@@ -1,0 +1,106 @@
+/* Hand-drawn art from art.mjs: sizing, then motion. */
+
+.pea { display: block; width: 100%; height: auto; overflow: visible; }
+
+.pod__back, .pod__front { display: block; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+/* Pod lines keep their width when the drawing is squashed, so they are set in screen pixels. */
+.pod__line { stroke-width: 5px; }
+.pod__line--thin { stroke-width: 3.5px; }
+.pod__line--rim { stroke-width: 4px; }
+.pod__line--crayon { stroke-width: 6px; }
+
+.cassette { display: block; width: 100%; height: auto; }
+.cassette__reel { transform-box: fill-box; transform-origin: center; }
+
+.doodle { display: inline-block; width: 3rem; height: auto; overflow: visible; }
+.doodle--squiggle { display: block; width: 100%; height: .8rem; }
+
+.pea__all { transform-box: fill-box; transform-origin: 50% 100%; }
+.pea__stem { transform-box: fill-box; transform-origin: 30% 100%; }
+.pea__scribble, .pea__sweat, .pea__z, .pea__tear, .pea__puff { transform-box: fill-box; transform-origin: center; }
+
+@media (max-width: 40rem) {
+  .pod__line { stroke-width: 2.5px; }
+  .pod__line--thin { stroke-width: 1.8px; }
+  .pod__line--rim { stroke-width: 1.8px; }
+  .pod__line--crayon { stroke-width: 2.5px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--happy .pea__all { animation: pea-bounce .8s cubic-bezier(.3, 0, .4, 1) infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--happy .pea__stem { animation: pea-stem .8s ease-in-out infinite; }
+
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--stressed .pea__all { animation: pea-jitter .36s linear infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--stressed .pea__scribble { animation: pea-scribble .9s steps(4) infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--stressed .pea__sweat { animation: pea-sweat 1.6s ease-in infinite; }
+
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--tired .pea__all { animation: pea-sway 3.6s ease-in-out infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--tired .pea__z { animation: pea-drift 2.8s ease-in-out infinite; }
+  /* Negative delays, so the second one is already mid-drift instead of popping in late. */
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--tired .pea__z--2 { animation-delay: -2.2s; }
+
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--sad .pea__all { animation: pea-sigh 3.2s ease-in-out infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--sad .pea__tear { animation: pea-tear 2.2s ease-in infinite; }
+
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--angry .pea__all { animation: pea-shake .9s linear infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--angry .pea__puff { animation: pea-steam 1.4s ease-out infinite; }
+  .mood:is(:hover, :focus-visible, [aria-pressed="true"]) .pea--angry .pea__puff--2 { animation-delay: -.7s; }
+
+  :is(.cassette:hover, a:hover .cassette, a:focus-visible .cassette) .cassette__reel { animation: reel-turn 4s linear infinite; }
+}
+
+@keyframes pea-bounce {
+  0%, 100% { transform: scale(1.04, .95); }
+  45% { transform: translateY(-7%) scale(.98, 1.03); }
+}
+@keyframes pea-stem {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(7deg); }
+}
+@keyframes pea-jitter {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-.8%, .4%) rotate(-.6deg); }
+  50% { transform: translate(.7%, -.4%); }
+  75% { transform: translate(-.4%, -.3%) rotate(.6deg); }
+}
+@keyframes pea-scribble {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(5deg) scale(1.06, .94); }
+}
+@keyframes pea-sweat {
+  0% { transform: translateY(-20%); opacity: 0; }
+  25% { opacity: 1; }
+  75% { opacity: 1; }
+  100% { transform: translateY(70%); opacity: 0; }
+}
+@keyframes pea-sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(3deg) scaleY(.975); }
+}
+@keyframes pea-drift {
+  0% { transform: translate(-25%, 40%) scale(.7); opacity: 0; }
+  35% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translate(15%, -30%) scale(1.05); opacity: 0; }
+}
+@keyframes pea-sigh {
+  0%, 100% { transform: none; }
+  50% { transform: scale(1.015, .97); }
+}
+@keyframes pea-tear {
+  0% { transform: translateY(-15%) scale(.5); opacity: 0; }
+  25% { transform: none; opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translateY(85%); opacity: 0; }
+}
+@keyframes pea-shake {
+  0%, 40%, 100% { transform: none; }
+  8%, 24% { transform: translateX(-1.6%) rotate(-1deg); }
+  16%, 32% { transform: translateX(1.6%) rotate(1deg); }
+}
+@keyframes pea-steam {
+  0% { transform: translateY(20%) scale(.6); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-35%) scale(1.15); opacity: 0; }
+}
+@keyframes reel-turn { to { transform: rotate(360deg); } }
