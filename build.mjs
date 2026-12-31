@@ -284,8 +284,8 @@ ${next ? `<section class="next" data-until="${next.date}"><div class="wrap"><p><
 <section class="moods sheet" aria-labelledby="moods-t">
   <div class="wrap">
     <div class="moods__head"><h2 id="moods-t">Which Pea Are You ${scrawl('Today?')}</h2>
-    <p class="lead">Pick a pea and we'll find you something to read. Every article is written by a student.</p><p class="hand poke" aria-hidden="true">Go On, Poke One${doodle('arrow')}</p></div>
-    <div class="podrow">${shell.back}
+    <p class="lead">Pick a pea and we'll find you something to read. Every article is written by a student.</p></div>
+    <div class="podrow">${shell.back}<p class="hand poke" aria-hidden="true">${doodle('arrow')}Go On, Poke One</p>
       <div class="moods__row" role="group" aria-label="Moods">
         ${site.moods.map((m, i) => `<button class="mood" data-mood="${m.id}" aria-pressed="${i === 0}" aria-controls="mood-${m.id}">${pea(m.id, u(`/img/mood-${m.id}.webp`))}<span>${m.name}</span></button>`).join('\n        ')}
       </div>${shell.front}

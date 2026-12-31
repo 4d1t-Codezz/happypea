@@ -220,24 +220,52 @@
   // The next-event notices disappear once the day has passed, even if nobody rebuilds the site
   $$('[data-until]').forEach((next) => { if (new Date(`${next.dataset.until}T23:59:59`) < new Date()) next.remove(); });
 
-  // Which pea are you today? Each pea has more articles than it shows, and deals out the next three every time.
+  // Which pea are you today? Each pea has more articles than it shows. They are shuffled like a deck of cards and
+  // dealt three at a time, so the mix is random but never shows the same article twice in a row.
   const moods = $$('[data-mood]');
   const deals = new Map(moods.map((b) => {
-    const list = $$('li', $(`#mood-${b.dataset.mood}`)); let at = Math.floor(Math.random() * (list.length / 3)) * 3;
-    return [b, () => { list.forEach((li, i) => { li.hidden = (i - at + list.length) % list.length > 2; }); at = (at + 3) % list.length; }];
+    const list = $$('li', $(`#mood-${b.dataset.mood}`)); let deck = []; let hand = [];
+    return [b, () => {
+      if (deck.length < 3) {
+        deck = list.filter((li) => !hand.includes(li));
+        for (let i = deck.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }
+      }
+      hand = deck.splice(0, 3); list.forEach((li) => { li.hidden = !hand.includes(li); });
+    }];
   }));
   const pick = (b) => {
     if (b.getAttribute('aria-pressed') === 'true') return;
     deals.get(b)();
     moods.forEach((m) => { m.setAttribute('aria-pressed', m === b); $(`#mood-${m.dataset.mood}`).hidden = m !== b; });
   };
+  // The open pea's articles also change by themselves, but never while someone is on them, and not soon after a click.
+  let turn;
+  const rest = (ms) => { clearTimeout(turn); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) turn = setTimeout(rotate, ms); };
+  const rotate = () => {
+    const open = moods.find((m) => m.getAttribute('aria-pressed') === 'true'); const panel = $(`#mood-${open.dataset.mood}`); const list = $('ul', panel);
+    const { top, bottom } = panel.getBoundingClientRect();
+    if (document.hidden || bottom < 0 || top > innerHeight || panel.matches(':hover') || panel.contains(document.activeElement)) { rest(3000); return; }
+    list.setAttribute('aria-live', 'off'); list.style.minHeight = `${list.offsetHeight}px`; // so the page below doesn't jump
+    list.classList.add('away');
+    turn = setTimeout(() => { deals.get(open)(); list.classList.remove('away'); rest(8000); }, 300);
+  };
+  if (moods.length) rest(8000);
+  addEventListener('resize', () => moods.forEach((b) => { $('ul', $(`#mood-${b.dataset.mood}`)).style.minHeight = ''; }));
+
   moods.forEach((b) => {
-    let wait;
-    b.addEventListener('click', () => pick(b));
+    let wait; const panel = $(`#mood-${b.dataset.mood}`); const list = $('ul', panel);
+    const settle = () => { list.classList.remove('away'); list.setAttribute('aria-live', 'polite'); rest(20000); };
+    b.addEventListener('click', () => {
+      settle(); pick(b);
+      // Down just far enough to see all of the articles, without pushing the first one under the menu
+      const { top, bottom } = panel.getBoundingClientRect(); const down = Math.min(bottom + 24 - innerHeight, top - 110);
+      if (down > 0) scrollBy({ top: down });
+    });
+    panel.addEventListener('pointerdown', settle);
     // The short wait means brushing past a pea on the way to the articles doesn't switch them
     b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') wait = setTimeout(pick, 140, b); });
     b.addEventListener('pointerleave', () => clearTimeout(wait));
-    const swap = $('[data-swap]', $(`#mood-${b.dataset.mood}`)); swap.hidden = false; swap.addEventListener('click', deals.get(b));
+    const swap = $('[data-swap]', panel); swap.hidden = false; swap.addEventListener('click', () => { settle(); deals.get(b)(); });
     deals.get(b)();
   });
 

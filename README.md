@@ -29,7 +29,7 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 **Team, prices, sponsors, press, links.** All in `content/site.json`.
 
-**The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shows three at a time and deals out the next three on every pick, so add as many as you like (keep it a multiple of three). The peas are photos of PEA's crocheted stress balls (`assets/img/mood-*.webp`). Happy and Sad are real ones; Stressed, Tired and Angry are the real peas with the face restitched in a photo editor.
+**The pea picker.** Under `moods` in `content/site.json`. Each pea has a list of articles in `reads`; the page shuffles them and shows three at a time, changing every 8 seconds and on every pick, so add as many as you like (at least six). The peas are photos of PEA's crocheted stress balls (`assets/img/mood-*.webp`). Happy and Sad are real ones; Stressed, Tired and Angry are the real peas with the face restitched in a photo editor.
 
 **The rotating photos behind the headline.** `heroPhotos` in `content/site.json`. Use wide, sharp ones (at least 1,300 pixels across), describe each in `alt`, and keep the faces in the top half, because the headline covers the rest. The glass lines at the bottom are made from this list, one per photo.
 

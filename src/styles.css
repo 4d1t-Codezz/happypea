@@ -187,7 +187,8 @@ main { position: relative; }
 
 /* Home: which pea are you today? Five peas sit in a pod; the front lip is drawn over their feet. */
 .moods { padding-block: var(--gap); }
-.moods__head { position: relative; } .poke { position: absolute; right: 4%; top: 6px; display: flex; align-items: flex-end; gap: 12px; margin: 0; color: var(--pea); font-size: 27px; transform: rotate(-3deg); } .poke .doodle { width: 66px; margin-bottom: -34px; } @media (max-width: 1000px) { .poke { display: none; } }
+/* Placed by the pod, not the heading, so the arrow keeps landing on the Sad pea at every width */
+.poke { position: absolute; left: 65.4%; top: -3%; display: flex; align-items: flex-start; gap: 8px; margin: 0; color: var(--pea); font-size: 27px; line-height: 1.1; white-space: nowrap; transform: rotate(-3deg); } .poke .doodle { width: 74px; margin-top: 12px; transform: scaleX(-1); } @media (max-width: 1000px) { .poke { display: none; } }
 .scrawl { display: inline-block; position: relative; } .scrawl .doodle { position: absolute; left: 0; bottom: -.36em; width: 100%; height: .3em; color: var(--scrawl, #8fae5f); }
 .starred { position: relative; } .starred .doodle { position: absolute; width: 44px; top: -30px; left: -46px; color: var(--scrawl, #8fae5f); transform: rotate(-12deg); } @media (max-width: 1340px) { .starred .doodle { display: none; } }
 .lead { margin: 14px 0 0; font-size: 20px; color: var(--soft); }
@@ -206,7 +207,7 @@ main { position: relative; }
 .mood__panel { position: relative; margin-top: 30px; padding: clamp(26px, 3.4vw, 42px) clamp(20px, 3vw, 40px) 22px; border-radius: 4px 7px 5px 8px; background: var(--card) var(--grain); box-shadow: var(--shadow); }
 .mood__panel::before, .pola::before, .snap::before, .notepad::before, .why figure::before, .clips li::before, .art__photo::before { content: ""; position: absolute; top: -13px; left: 50%; width: 104px; height: 27px; margin-left: -52px; background: var(--tape); transform: rotate(-2.5deg); clip-path: polygon(0 0, 3% 22%, 0 45%, 3% 70%, 0 100%, 100% 100%, 97% 76%, 100% 52%, 97% 26%, 100% 0); }
 .mood__line { font-size: 20px; }
-.mood__panel ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.mood__panel ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-content: start; transition: opacity .3s; } .mood__panel ul.away { opacity: 0; }
 .mood__panel li a { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; color: var(--ink); text-decoration: none; }
 .mood__img { overflow: hidden; border-radius: 4px; }
 .mood__img img { width: 100%; height: auto; max-height: 120px; object-fit: contain; transition: transform .4s; }
