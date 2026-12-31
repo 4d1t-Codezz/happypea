@@ -24,10 +24,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Remove BASE when the site moves to its own domain. It also keeps the preview out of search engines.
+      # Remove BASE and LIVE_URL when the site moves to its own domain. It also keeps the preview out of search engines.
       - run: npm run check
         env:
           BASE: /happypea
+          LIVE_URL: https://4d1t-codezz.github.io/happypea
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

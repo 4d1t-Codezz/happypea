@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- The picture people see when they text or post the home page link. README.md says how to turn it into assets/root/share.jpg. -->
+<meta charset="utf-8">
+<title>PEA share card</title>
+<style>
+  @font-face { font-family: "Young Serif"; src: url("assets/fonts/young-serif-latin-400-normal.woff2"); }
+  @font-face { font-family: "Gochi Hand"; src: url("assets/fonts/gochi-hand-latin-400-normal.woff2"); }
+  body { position: relative; width: 1200px; height: 630px; margin: 0; overflow: hidden; color: #123524; background: #f7f0e1 url("assets/root/grain.webp"); }
+  body > * { position: absolute; }
+  h1 { left: 64px; top: 128px; margin: 0; font: 400 92px/1.04 "Young Serif"; letter-spacing: -.015em; }
+  .who { left: 64px; top: 40px; display: flex; align-items: center; gap: 14px; font: 400 33px/1 "Gochi Hand"; }
+  .who img { width: 66px; }
+  figure { margin: 0; padding: 16px 16px 58px; background: #fffcf4; box-shadow: 0 2px 3px rgb(62 45 15 / .2), 0 22px 34px -16px rgb(62 45 15 / .5); }
+  figure img { display: block; width: 100%; }
+  figure::before { content: ""; position: absolute; left: 50%; top: -20px; width: 150px; height: 40px; background: rgb(222 203 143 / .85); transform: translateX(-50%) rotate(-3deg); }
+  figcaption { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font: 400 36px/1 "Gochi Hand"; }
+  .photo { left: 640px; top: 66px; width: 484px; transform: rotate(3deg); }
+  svg { left: 0; top: 0; }
+  .pea { left: 470px; top: 398px; width: 204px; transform: rotate(-7deg); }
+</style>
+<div class="who"><img src="assets/root/logo.webp" alt="">Personal Effectiveness Association</div>
+<h1>Runs, Yoga<br>and Real<br>Talk</h1>
+<figure class="photo"><img src="assets/img/85fab209df49.webp" alt=""><figcaption>P, E and A!</figcaption></figure>
+<svg width="1200" height="630" fill="none" stroke-linecap="round">
+  <g id="plant"></g>
+</svg>
+<img class="pea" src="assets/img/mood-happy.webp" alt="">
+<script>
+  // The same plant as on the home page: four strokes for a round stem, with the pictures from assets/img on it
+  const stem = 'M-20 566C90 520 170 596 290 566S470 520 580 536S760 612 900 582S1100 540 1230 580';
+  const strokes = [['#4a7823', 12], ['#76a83a', 10], ['#97c456', 5.5], ['#d6eca9', 1.8]].map(([color, wide], i) => `<path d="${stem}" stroke="${color}" stroke-width="${wide}" transform="translate(0 ${-i * .8})"/>`).join('');
+  const PIECES = { leaf: [.683, .512], sprig: [.75, .498], pod: [.38, .421], peas: [.327, .454], flower: [.777, .635] };
+  const grow = (name, x, y, turn, length) => { const [shape, base] = PIECES[name]; return `<image href="assets/img/vine-${name}.webp" width="${length}" height="${length * shape}" y="${-length * shape * base}" transform="translate(${x} ${y}) rotate(${turn})"/>`; };
+  document.getElementById('plant').innerHTML = [
+    grow('sprig', 60, 547, -62, 116), grow('flower', 165, 560, 40, 84), grow('leaf', 250, 572, -48, 150), grow('peas', 330, 556, 28, 128), grow('leaf', 420, 541, -50, 140),
+    grow('sprig', 700, 565, 42, 104), grow('leaf', 800, 588, -24, 130), grow('pod', 900, 582, 24, 128), grow('leaf', 1060, 561, -40, 140), grow('sprig', 1130, 562, 38, 110),
+  ].join('') + strokes;
+</script>

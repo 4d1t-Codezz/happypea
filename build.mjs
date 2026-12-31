@@ -12,6 +12,8 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, 'dist');
 const TODAY = new Date().toISOString().slice(0, 10);
 const BASE = (process.env.BASE || '').replace(/\/$/, '');
+// Where the site can be reached right now. Messages and social apps fetch the link picture from here, so on a preview it can't be the final domain.
+const LIVE = (process.env.LIVE_URL || '').replace(/\/$/, '');
 const site = JSON.parse(readFileSync(join(ROOT, 'content/site.json')));
 const photos = JSON.parse(readFileSync(join(ROOT, 'content/photos.json')));
 const quiz = JSON.parse(readFileSync(join(ROOT, 'content/metabolism-quiz.json')));
@@ -169,9 +171,9 @@ function page(path, { title: rawTitle, desc = '', body, image = '39dd3db7f90a', 
 <title>${esc(full)}</title>
 ${desc ? `<meta name="description" content="${esc(desc)}">\n` : ''}<link rel="canonical" href="${canonical}">
 ${noindex || BASE ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="${type}">
-<meta property="og:title" content="${esc(full)}">
-${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ''}<meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${site.url}/${path === '/' ? 'og.jpg' : `img/${image}.webp`}">
+<meta property="og:title" content="${esc(path === '/' ? 'PEA | A Student-Run Nonprofit for Teens in Houston' : full)}">
+${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ''}<meta property="og:url" content="${LIVE ? canonical.replace(site.url, LIVE) : canonical}">
+<meta property="og:image" content="${LIVE || site.url}/${path === '/' ? 'share.jpg' : `img/${image}.webp`}">${path === '/' ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="PEA members lying on a picnic blanket, spelling out P, E and A, next to a crocheted pea on a pea plant">' : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#123524">
 <link rel="icon" href="${u('/favicon.png')}" type="image/png">

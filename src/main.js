@@ -80,13 +80,14 @@
     main.prepend(vine);
     // The pieces that grow on the stem are pictures (assets/img/vine-*.webp) pointing right: shape (height / width),
     // where the cut end of the stalk sits (share of the height), and length on a desktop screen.
-    const PIECES = { leaf: [.683, .512, 124], sprig: [.75, .498, 92], collar: [.93, .523, 52], pod: [.38, .421, 98], peas: [.327, .454, 98], flower: [.777, .635, 68] };
+    const PIECES = { leaf: [.683, .512, 124], sprig: [.75, .498, 92], pod: [.38, .421, 98], peas: [.327, .454, 98], flower: [.777, .635, 68] };
     const piece = (name, size, flip) => {
       const [shape, base, length] = PIECES[name]; const w = length * size;
       return `<g class="sprout"><image href="${finish.src.replace('mood-happy', `vine-${name}`)}" width="${w.toFixed(1)}" height="${(w * shape).toFixed(1)}" y="${(-w * shape * base).toFixed(1)}"${flip ? ' transform="scale(1 -1)"' : ''}/></g>`;
     };
-    // What grows at each joint of the stem: always a leaf, sometimes with a flower or a pod on the other side
-    const JOINTS = [['sprig'], ['leaf', 'flower'], ['leaf'], ['sprig', 'pod'], ['leaf'], ['leaf', 'peas'], ['sprig', 'flower'], ['leaf'], ['leaf', 'pod'], ['sprig'], ['leaf', 'peas']];
+    // What grows at each joint of the stem: always a leaf, now and then with a flower or a pod on the other side.
+    // Kept sparse and small on purpose, so the plant stays behind the page instead of taking it over.
+    const JOINTS = [['sprig'], ['leaf'], ['sprig', 'flower'], ['leaf'], ['sprig'], ['leaf', 'pod'], ['sprig'], ['leaf'], ['sprig', 'peas'], ['leaf']];
     const lerp = (a, b, t) => a + (b - a) * t;
     const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
     let route; let along = null; let angle = 0; let last = null; let frame = 0; let then = 0;
@@ -96,7 +97,7 @@
       const top = main.getBoundingClientRect().top; const width = main.clientWidth; const small = width < 700;
       const spot = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top - top + r.height / 2, bottom: r.bottom - top, width: r.width }; };
       const wrap = $('.sheet > .wrap', main); const margin = wrap.getBoundingClientRect().left + parseFloat(getComputedStyle(wrap).paddingLeft);
-      const scale = clamp(.5 + margin / 300, .56, 1.35); const radius = clamp(10 + margin * .16, 17, 38); const lane = Math.max(margin / 2, margin - 130); const sway = Math.min(34, margin * .26);
+      const scale = clamp(.5 + margin / 300, .56, 1.35); const radius = clamp(9 + margin * .11, 15, 27); const lane = Math.max(margin / 2, margin - 130); const sway = Math.min(34, margin * .26);
       const sections = [...main.children].filter((s) => s.tagName === 'SECTION');
       const [hero, ...rest] = sections.slice(0, sections.indexOf(finish.closest('section')));
       const edge = spot(hero).bottom; let side = 1; const x = () => (side > 0 ? width - lane : lane);
@@ -110,11 +111,13 @@
       for (let i = 1; i < 24; i++) pts.push([lerp(cx, perch, i / 24), cy + 13 * Math.sin(i / 3.2) * (1 - i / 24)]);
       cx = perch; pts.push([cx, cy]); const start = pts.length - 1; const marks = [start];
       to(x(), edge + (small ? 40 : 80));
-      rest.forEach((section) => {
-        const pad = parseFloat(getComputedStyle(section).paddingBottom) || parseFloat(getComputedStyle($('.wrap', section)).paddingBottom);
-        if (pad < 60) return;
+      const pads = new Map(rest.map((s) => [s, parseFloat(getComputedStyle(s).paddingBottom) || parseFloat(getComputedStyle($('.wrap', s)).paddingBottom)]).filter(([, pad]) => pad >= 60));
+      [...pads].forEach(([section, pad], n) => {
         const { bottom } = spot(section); const deep = Math.min(pad, 120);
-        to(x(), bottom - deep * (small ? .75 : .95), sway); side = -side;
+        to(x(), bottom - deep * (small ? .75 : .95), sway);
+        // It stays in the margin, and only crosses after the first section and again to reach the Donate pea
+        if (n && n < pads.size - 1) { to(x(), bottom - deep * .3); marks.push(pts.length - 1); return; }
+        side = -side;
         // Across the gap it droops and lifts like a real stem; the waves die out toward both ends
         const from = pts.length; const waves = Math.max(1, Math.round(width / 480)); to(x(), bottom - deep * .3);
         for (let i = from; i < pts.length; i++) { const t = (i - from) / (pts.length - from); pts[i][1] += deep * .19 * Math.sin(t * Math.PI * 2 * waves) * Math.sin(t * Math.PI) ** .5; }
@@ -142,7 +145,7 @@
         for (let i = a; i <= b; i++) pace[i] = lerp(pts[a][1], pts[b][1], cost[i - a] / cost[b - a]);
       });
       // Short pieces, each hidden until the pea has covered it
-      const f = (n) => n.toFixed(1); const wide = 2.6 + 4 * scale; const stem = []; const ends = [];
+      const f = (n) => n.toFixed(1); const wide = 1.6 + 2 * scale; const stem = []; const ends = [];
       for (let a = 0; a < pts.length - 1;) {
         let b = a + 1; while (b < pts.length - 1 && dist[b] - dist[a] < radius * 1.6) b++;
         const line = pts.slice(a, Math.min(b + 2, pts.length)).map((p) => `${f(p[0])} ${f(p[1])}`).join('L');
@@ -156,12 +159,11 @@
         const tight = scale < .7 && Math.abs(heading - 90) < 50; // a phone's margin only has room for small leaves lying along the stem
         const hand = joint % 2 ? 1 : -1; const [green, extra] = tight ? ['sprig'] : JOINTS[joint % JOINTS.length];
         const grow = (name, turn, size) => {
-          grown += `<g transform="translate(${f(pts[i][0])} ${f(pts[i][1])}) rotate(${f(turn)})">${piece(name, scale * size, hand < 0)}</g>`; buds.push(dist[i]);
+          grown += `<g transform="translate(${f(pts[i][0])} ${f(pts[i][1])}) rotate(${f(turn)})">${piece(name, scale * size * .72, hand < 0)}</g>`; buds.push(dist[i]);
         };
         if (extra) grow(extra, extra === 'flower' ? heading - hand * 58 : 90 + hand * 16, 1); // pods are heavy, so they hang straight down
         grow(green, heading + hand * (tight ? 20 : 46), tight ? .62 : 1);
-        if (!tight) grow('collar', heading + hand * 74, .8);
-        joint += 1; next = dist[i] + (tight ? 52 : 118 * scale + 8);
+        joint += 1; next = dist[i] + (tight ? 120 : 200 * scale + 30);
       }
       sprouts.innerHTML = grown; const plants = $$('.sprout', sprouts);
       layers.forEach((g) => { g.innerHTML = stem.join(''); });

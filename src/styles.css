@@ -139,8 +139,9 @@ main { position: relative; }
 .vine svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .vine path { display: none; } .vine path.on { display: inline; }
 /* Four strokes on top of each other, dark edge to bright streak, make the stem look round. */
-.vine__under { stroke: #4a7823; stroke-width: calc(var(--wide) + 1.6px); } .vine__stem { stroke: #76a83a; stroke-width: var(--wide); }
-.vine__light { stroke: #97c456; stroke-width: calc(var(--wide) * .55); transform: translate(-.6px, -.8px); } .vine__shine { stroke: #d6eca9; stroke-width: calc(var(--wide) * .17); transform: translate(-1.1px, -1.4px); }
+.vine__under { stroke: #7f9c5f; stroke-width: calc(var(--wide) + 1.6px); } .vine__stem { stroke: #9cbd70; stroke-width: var(--wide); }
+.vine__light { stroke: #b1cf83; stroke-width: calc(var(--wide) * .55); transform: translate(-.6px, -.8px); } .vine__shine { stroke: #dfedc0; stroke-width: calc(var(--wide) * .17); transform: translate(-1.1px, -1.4px); }
+.sprout image { opacity: .76; } /* on each picture: fading the whole plant at once makes scrolling stutter */
 .sprout { transform: scale(0) rotate(-35deg); transition: transform .3s ease-in; }
 .sprout.on { transform: none; transition: transform .75s cubic-bezier(.3, 1.4, .5, 1); }
 .vine__pea { position: absolute; left: 0; top: 0; width: 0; max-width: none; will-change: transform, translate; }

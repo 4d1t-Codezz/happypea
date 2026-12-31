@@ -35,7 +35,9 @@ Upload the `dist` folder to any web host. To build it for a sub-folder, such as 
 
 **The brochures.** `brochures` in `content/site.json`. `inside` and `outside` are the pictures shown on the page; the PDF is what people download.
 
-**The pea plant on the home page.** Drawn by `src/main.js` from wherever the sections happen to be, so it adjusts itself when you add or remove one. It ends at the pea in the Donate section. The leaves, flower and pods are the six `assets/img/vine-*.webp` pictures (AI-generated, transparent). To change one, keep its stalk pointing left and update its line in `PIECES`.
+**The pea plant on the home page.** Drawn by `src/main.js` from wherever the sections happen to be, so it adjusts itself when you add or remove one. It ends at the pea in the Donate section. The leaves, flower and pods are the five `assets/img/vine-*.webp` pictures (AI-generated, transparent). To change one, keep its stalk pointing left and update its line in `PIECES`.
+
+**The picture that shows when you text the home page link.** `assets/root/share.jpg`, 1200 by 630. To change it, edit `share-card.html`, open it in a browser, and save a screenshot of the card at that size.
 
 **Photos in frames** always show the whole picture, whatever its shape.
 
